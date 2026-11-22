@@ -33,6 +33,7 @@
 | [DataXAPI](https://dataxapi.com/zh/?ref=linktre) | 远程 MCP 加 HTTP 接口，读取抖音、小红书、公众号、视频号、微博、B站、知乎，以及 TikTok、X、YouTube 等平台的公开数据。在 Claude、Cursor 等支持 MCP 的客户端里能直接用。按次付费，失败不收费，免费试用最多 333 次。|
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/) | YouTube 视频转文字工具：粘贴链接约一秒获取带时间戳的字幕文本（支持视频自带的所有字幕语言），可复制、搜索，导出 TXT、SRT、VTT、JSON、Markdown、CSV，并支持 AI 总结和针对视频提问。|
 | [资料星球「视频与设计」栏目](https://resources.packscena.com/categories/creation/) | 初学剪辑时，可以从剪辑教程或音效与模板等主题开始，用关键词筛选，先打开详情看目录预览，再决定是否领取。也可以把想稍后看的条目收藏在当前浏览器。网站当前可以免费浏览和领取，具体领取方式显示在每条详情页。|
+| [Waffo Pancake](https://waffo.ai?ref=KEVIN1) | 蚂蚁集团核⼼成员创立的收款渠道，对国内开发者更友好。1、收款和提现都⽀持⼈⺠币；2、响应速度快，专属客服团队支持；3、接⼊也很简单，通过skill一句话的事情交给agent搞定；4、费率固定 3.9% + $0.50，没有额外国际卡和订阅附加。免费为大家提供“2026.12.31 前满1000刀免流水”的优惠|
 
 
 
@@ -172,9 +173,11 @@
 
 | 站点 | 简介 |
 | --- | --- |
+| [Waffo Pancake](https://waffo.ai?ref=KEVIN1) | 蚂蚁集团核⼼成员创立的收款渠道，对国内开发者更友好。1、收款和提现都⽀持⼈⺠币；2、响应速度快，专属客服团队支持；3、接⼊也很简单，通过skill一句话的事情交给agent搞定；4、费率固定 3.9% + $0.50，没有额外国际卡和订阅附加。免费为大家提供“2026.12.31 前满1000刀免流水”的优惠|
 | [Lemon Squeezy](https://www.linktre.cc/siteDetails/269) | 支持个人香港卡、虚拟卡，国内开发者首选 |
 | [Stripe](https://www.linktre.cc/siteDetails/270) | 企业出海首选,全面的在线支付平台 |
 | [Paddle](https://www.linktre.cc/siteDetails/271) | 手续费低，一体化支付基础设施，可简化和自动化您的计费操作，因此您可以专注于增长 |
+
 
 
 ## 独立开发出海--部署与托管
