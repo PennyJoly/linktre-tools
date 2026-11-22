@@ -30,8 +30,9 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [红鸦 AI](https://hy.ithinkai.cn) | 帮助运营人员把选题和商品实拍图做成小红书图文。以一组商品照片为例，可以先生成标题、正文和每页拍什么的大纲，再逐页指定使用哪张素材，确认后批量生成配图。成稿可检查敏感词，也可以交给发布插件带入平台编辑器。|
-| [Ebb](https://ebbapp.top) | [Ebb 把你的 Mac 一整天的处理器、内存、网络和能耗记在一个时间环上。哪里忙了、是谁、该不该管，往回拖一下就知道]。|
+| [DataXAPI](https://dataxapi.com/zh/?ref=linktre) | 远程 MCP 加 HTTP 接口，读取抖音、小红书、公众号、视频号、微博、B站、知乎，以及 TikTok、X、YouTube 等平台的公开数据。在 Claude、Cursor 等支持 MCP 的客户端里能直接用。按次付费，失败不收费，免费试用最多 333 次。|
+| [GetYouTubeTranscript](https://getyoutubetranscript.com/) | YouTube 视频转文字工具：粘贴链接约一秒获取带时间戳的字幕文本（支持视频自带的所有字幕语言），可复制、搜索，导出 TXT、SRT、VTT、JSON、Markdown、CSV，并支持 AI 总结和针对视频提问。|
+| [资料星球「视频与设计」栏目](https://resources.packscena.com/categories/creation/) | 初学剪辑时，可以从剪辑教程或音效与模板等主题开始，用关键词筛选，先打开详情看目录预览，再决定是否领取。也可以把想稍后看的条目收藏在当前浏览器。网站当前可以免费浏览和领取，具体领取方式显示在每条详情页。|
 
 
 
@@ -109,6 +110,8 @@
 | [MomentRescue Remove Person from Photo](https://momentrescue.com/remove-person-from-photo) | 在线 AI 照片人物移除工具。上传照片后，用画笔标记想移除的人物，可添加简短说明；AI 尝试补全背景，生成后可对比原图与结果。支持 JPG、PNG、WebP，单张不超过 10 MB|
 | [Sammi: AI Girlfriend](https://sammiai.app/) | Joy Fun 发布的安卓 AI 陪伴应用，提供与虚构角色的文字聊天、语音互动、角色定制和剧情扮演。Google Play 可免费下载，含应用内购买。|
 | [imgpilot](https://imgpilot.app/) | 在线 AI 图片生成与编辑工具。可从文字生成图片，也可上传参考图并用文字描述修改；同一提示词最多可并排比较三个模型，再选一张继续编辑。另有抠图、图片增强和老照片修复等工具。新账号可用入门积分试用。|
+| [DataXAPI](https://dataxapi.com/zh/?ref=linktre) | 远程 MCP 加 HTTP 接口，读取抖音、小红书、公众号、视频号、微博、B站、知乎，以及 TikTok、X、YouTube 等平台的公开数据。在 Claude、Cursor 等支持 MCP 的客户端里能直接用。按次付费，失败不收费，免费试用最多 333 次。|
+| [GetYouTubeTranscript](https://getyoutubetranscript.com/) | YouTube 视频转文字工具：粘贴链接约一秒获取带时间戳的字幕文本（支持视频自带的所有字幕语言），可复制、搜索，导出 TXT、SRT、VTT、JSON、Markdown、CSV，并支持 AI 总结和针对视频提问。|
 
 
 
@@ -383,9 +386,10 @@
 | [法定退休& 养老金资格计算器](https://www.linktre.cc/siteDetails/430) | 在线计算法定退休年龄及养老金 |
 | [房贷利率调整计算器](https://www.linktre.cc/siteDetails/431) | 轻松计算月供变化 |
 | [投资策略模拟器](https://www.linktre.cc/siteDetails/438) | 协助用户模拟投资分析 |
-| [HumanizeAI](https://www.humanizeaiwork.com) | 把 ChatGPT 等英文草稿改得更自然好读；免费多风格，不用注册。
-| [FaviconDL](https://favicondl.com) | 输入网址下载网站全部图标（ICO/PNG/SVG），附免 Key API；免费，不用注册。
-| [SiftingIO Market Data API](https://sifting.io/) | 通过统一的 REST 和 WebSocket 接口获取美国股票与 ETF、外汇、大宗商品及加密货币的实时行情，并通过 REST 查询历史 OHLCV 数据。
+| [HumanizeAI](https://www.humanizeaiwork.com) | 把 ChatGPT 等英文草稿改得更自然好读；免费多风格，不用注册。|
+| [FaviconDL](https://favicondl.com) | 输入网址下载网站全部图标（ICO/PNG/SVG），附免 Key API；免费，不用注册。|
+| [SiftingIO Market Data API](https://sifting.io/) | 通过统一的 REST 和 WebSocket 接口获取美国股票与 ETF、外汇、大宗商品及加密货币的实时行情，并通过 REST 查询历史 OHLCV 数据。|
+| [资料星球「视频与设计」栏目](https://resources.packscena.com/categories/creation/) | 初学剪辑时，可以从剪辑教程或音效与模板等主题开始，用关键词筛选，先打开详情看目录预览，再决定是否领取。也可以把想稍后看的条目收藏在当前浏览器。网站当前可以免费浏览和领取，具体领取方式显示在每条详情页。|
 
 
 
