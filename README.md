@@ -30,10 +30,9 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [DataXAPI](https://dataxapi.com/zh/?ref=linktre) | 远程 MCP 加 HTTP 接口，读取抖音、小红书、公众号、视频号、微博、B站、知乎，以及 TikTok、X、YouTube 等平台的公开数据。在 Claude、Cursor 等支持 MCP 的客户端里能直接用。按次付费，失败不收费，免费试用最多 333 次。|
-| [GetYouTubeTranscript](https://getyoutubetranscript.com/) | YouTube 视频转文字工具：粘贴链接约一秒获取带时间戳的字幕文本（支持视频自带的所有字幕语言），可复制、搜索，导出 TXT、SRT、VTT、JSON、Markdown、CSV，并支持 AI 总结和针对视频提问。|
-| [资料星球「视频与设计」栏目](https://resources.packscena.com/categories/creation/) | 初学剪辑时，可以从剪辑教程或音效与模板等主题开始，用关键词筛选，先打开详情看目录预览，再决定是否领取。也可以把想稍后看的条目收藏在当前浏览器。网站当前可以免费浏览和领取，具体领取方式显示在每条详情页。|
-| [Waffo Pancake](https://waffo.ai?ref=KEVIN1) | 蚂蚁集团核⼼成员创立的收款渠道，对国内开发者更友好。1、收款和提现都⽀持⼈⺠币；2、响应速度快，专属客服团队支持；3、接⼊也很简单，通过skill一句话的事情交给agent搞定；4、费率固定 3.9% + $0.50，没有额外国际卡和订阅附加。免费为大家提供“2026.12.31 前满1000刀免流水”的优惠|
+| [HSKWin](https://hskwin.com/) | HSK 3.0 1-9级限时模拟测试：即时出分，每题附解析，AI作文批改与HSKK口语评分。|
+| [书童 Pagekin](https://github.com/EthanYoQ/Pagekin) | Pagekin 是面向长篇小说作者的开源桌面应用，支持 Windows 和 macOS。作者可以在一个工程里维护大纲、人物和章节，按章制定写作计划，并在前文改动后参考相关上下文修改后续章节。中文实录用独立样例《灰灯客栈》展示了这套流程。|
+
 
 
 
@@ -113,6 +112,7 @@
 | [imgpilot](https://imgpilot.app/) | 在线 AI 图片生成与编辑工具。可从文字生成图片，也可上传参考图并用文字描述修改；同一提示词最多可并排比较三个模型，再选一张继续编辑。另有抠图、图片增强和老照片修复等工具。新账号可用入门积分试用。|
 | [DataXAPI](https://dataxapi.com/zh/?ref=linktre) | 远程 MCP 加 HTTP 接口，读取抖音、小红书、公众号、视频号、微博、B站、知乎，以及 TikTok、X、YouTube 等平台的公开数据。在 Claude、Cursor 等支持 MCP 的客户端里能直接用。按次付费，失败不收费，免费试用最多 333 次。|
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/) | YouTube 视频转文字工具：粘贴链接约一秒获取带时间戳的字幕文本（支持视频自带的所有字幕语言），可复制、搜索，导出 TXT、SRT、VTT、JSON、Markdown、CSV，并支持 AI 总结和针对视频提问。|
+| [HSKWin](https://hskwin.com/) | HSK 3.0 1-9级限时模拟测试：即时出分，每题附解析，AI作文批改与HSKK口语评分。|
 
 
 
@@ -167,6 +167,7 @@
 | [HumanPen](https://humanpen.net) | 面向学术文档的在线 AI 工具，提供文档改写、引用格式校正、精简与翻译，并提供文档处理 API；服务按积分计费。|
 | [红鸦 AI](https://hy.ithinkai.cn) | 帮助运营人员把选题和商品实拍图做成小红书图文。以一组商品照片为例，可以先生成标题、正文和每页拍什么的大纲，再逐页指定使用哪张素材，确认后批量生成配图。成稿可检查敏感词，也可以交给发布插件带入平台编辑器。|
 | [Ebb](https://ebbapp.top) | [Ebb 把你的 Mac 一整天的处理器、内存、网络和能耗记在一个时间环上。哪里忙了、是谁、该不该管，往回拖一下就知道]。|
+| [书童 Pagekin](https://github.com/EthanYoQ/Pagekin) | Pagekin 是面向长篇小说作者的开源桌面应用，支持 Windows 和 macOS。作者可以在一个工程里维护大纲、人物和章节，按章制定写作计划，并在前文改动后参考相关上下文修改后续章节。中文实录用独立样例《灰灯客栈》展示了这套流程。|
 
 
 ## 独立开发出海--支付工具
