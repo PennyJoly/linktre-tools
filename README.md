@@ -22,6 +22,7 @@
 | [FreeTempMail](https://mail.aitre.cc) |开源免费临时邮箱,获取临时邮箱地址，保护您的隐私。无需注册，即时生成，自动接收邮件。 |
 | [节点导航站(开源版本)](https://github.com/PennyJoly/linktre.cc) | 节点导航站开源版本具备完整的前后台且模块化友好支持SEO的导航站点 |
 | [NuxtPro开源版](https://github.com/PennyJoly/NuxtPro) | 基于Nuxt3的国内开发者友好的SaaS出海模板，预集成Stripe/Cream支付、谷歌登录、多语言路由和SEO工具。快速构建SSR的全球化Web应用，开箱即用 |
+| [GuGuChat](https://github.com/Espboxx/gugachat) | GuGuChat（com.gugachat.app）是一款基于 Kotlin + Jetpack Compose 开发的原生 Android AI 客户端，集 多协议 AI 对话、互动文游（RP）、长篇小说创作工坊、多平台历史导入、在线生图与精修 于一体。支持 咕咕嘎（sub2api-auto）账号登录，也支持 完全脱离后端的自定义 API 直连模式（兼容 4 大主流 AI 协议），所有本地会话、记忆与密钥均安全保存在本机。|
 
 
 
@@ -30,8 +31,10 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [HSKWin](https://hskwin.com/) | HSK 3.0 1-9级限时模拟测试：即时出分，每题附解析，AI作文批改与HSKK口语评分。|
-| [书童 Pagekin](https://github.com/EthanYoQ/Pagekin) | Pagekin 是面向长篇小说作者的开源桌面应用，支持 Windows 和 macOS。作者可以在一个工程里维护大纲、人物和章节，按章制定写作计划，并在前文改动后参考相关上下文修改后续章节。中文实录用独立样例《灰灯客栈》展示了这套流程。|
+| [LinkAGI](https://16871233.github.io/linkagi-api-starter/catalog-titles.html) | 做英文商品目录的人用的小工具。|
+| [Kliv](https://kliv.dev) | 用自己的话描述你的应用，Kliv 负责构建和托管：自带数据库、用户登录、通过 Stripe 付款、邮件发送和自有域名。界面为简体中文，免费开始。|
+| [StagePeek](https://stagepeek.live) | 覆盖全球 201 座演唱会体育场/体育馆/巨蛋的 2D 座位图与 3D 舞台视野模拟器，支持 End / 延伸台 / 360° 四面台及 1x–10x 手机变焦 framing 预览，支持五语与免登录免费使用。|
+| [GuGuChat](https://github.com/Espboxx/gugachat) | GuGuChat（com.gugachat.app）是一款基于 Kotlin + Jetpack Compose 开发的原生 Android AI 客户端，集 多协议 AI 对话、互动文游（RP）、长篇小说创作工坊、多平台历史导入、在线生图与精修 于一体。支持 咕咕嘎（sub2api-auto）账号登录，也支持 完全脱离后端的自定义 API 直连模式（兼容 4 大主流 AI 协议），所有本地会话、记忆与密钥均安全保存在本机。|
 
 
 
@@ -113,6 +116,7 @@
 | [DataXAPI](https://dataxapi.com/zh/?ref=linktre) | 远程 MCP 加 HTTP 接口，读取抖音、小红书、公众号、视频号、微博、B站、知乎，以及 TikTok、X、YouTube 等平台的公开数据。在 Claude、Cursor 等支持 MCP 的客户端里能直接用。按次付费，失败不收费，免费试用最多 333 次。|
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/) | YouTube 视频转文字工具：粘贴链接约一秒获取带时间戳的字幕文本（支持视频自带的所有字幕语言），可复制、搜索，导出 TXT、SRT、VTT、JSON、Markdown、CSV，并支持 AI 总结和针对视频提问。|
 | [HSKWin](https://hskwin.com/) | HSK 3.0 1-9级限时模拟测试：即时出分，每题附解析，AI作文批改与HSKK口语评分。|
+| [Kliv](https://kliv.dev) | 用自己的话描述你的应用，Kliv 负责构建和托管：自带数据库、用户登录、通过 Stripe 付款、邮件发送和自有域名。界面为简体中文，免费开始。|
 
 
 
@@ -394,6 +398,8 @@
 | [FaviconDL](https://favicondl.com) | 输入网址下载网站全部图标（ICO/PNG/SVG），附免 Key API；免费，不用注册。|
 | [SiftingIO Market Data API](https://sifting.io/) | 通过统一的 REST 和 WebSocket 接口获取美国股票与 ETF、外汇、大宗商品及加密货币的实时行情，并通过 REST 查询历史 OHLCV 数据。|
 | [资料星球「视频与设计」栏目](https://resources.packscena.com/categories/creation/) | 初学剪辑时，可以从剪辑教程或音效与模板等主题开始，用关键词筛选，先打开详情看目录预览，再决定是否领取。也可以把想稍后看的条目收藏在当前浏览器。网站当前可以免费浏览和领取，具体领取方式显示在每条详情页。|
+| [StagePeek](https://stagepeek.live) | 覆盖全球 201 座演唱会体育场/体育馆/巨蛋的 2D 座位图与 3D 舞台视野模拟器，支持 End / 延伸台 / 360° 四面台及 1x–10x 手机变焦 framing 预览，支持五语与免登录免费使用。|
+| [LinkAGI](https://16871233.github.io/linkagi-api-starter/catalog-titles.html) | 做英文商品目录的人用的小工具。|
 
 
 
