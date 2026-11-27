@@ -31,10 +31,9 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [LinkAGI](https://16871233.github.io/linkagi-api-starter/catalog-titles.html) | 做英文商品目录的人用的小工具。|
-| [Kliv](https://kliv.dev) | 用自己的话描述你的应用，Kliv 负责构建和托管：自带数据库、用户登录、通过 Stripe 付款、邮件发送和自有域名。界面为简体中文，免费开始。|
-| [StagePeek](https://stagepeek.live) | 覆盖全球 201 座演唱会体育场/体育馆/巨蛋的 2D 座位图与 3D 舞台视野模拟器，支持 End / 延伸台 / 360° 四面台及 1x–10x 手机变焦 framing 预览，支持五语与免登录免费使用。|
-| [GuGuChat](https://github.com/Espboxx/gugachat) | GuGuChat（com.gugachat.app）是一款基于 Kotlin + Jetpack Compose 开发的原生 Android AI 客户端，集 多协议 AI 对话、互动文游（RP）、长篇小说创作工坊、多平台历史导入、在线生图与精修 于一体。支持 咕咕嘎（sub2api-auto）账号登录，也支持 完全脱离后端的自定义 API 直连模式（兼容 4 大主流 AI 协议），所有本地会话、记忆与密钥均安全保存在本机。|
+| [各省历年高考录取分数线查询](https://www.790221.xyz/gaokao-scores.html) | 免费查询全国各省历年高考录取分数线，按省份和年份查，不用注册。|
+| [进口化妆品批号查询](https://www.790221.xyz/cosmetics-batch-check.html) | 免费查化妆品生产批号和生产日期，帮你判断是否过期，不用注册。|
+| [心理自测合集](https://www.790221.xyz/self-test.html) | 免费心理自测合集，含焦虑、抑郁、依恋、压力等自测，不用注册，结果仅供参考，不能替代专业诊断。|
 
 
 
@@ -400,6 +399,9 @@
 | [资料星球「视频与设计」栏目](https://resources.packscena.com/categories/creation/) | 初学剪辑时，可以从剪辑教程或音效与模板等主题开始，用关键词筛选，先打开详情看目录预览，再决定是否领取。也可以把想稍后看的条目收藏在当前浏览器。网站当前可以免费浏览和领取，具体领取方式显示在每条详情页。|
 | [StagePeek](https://stagepeek.live) | 覆盖全球 201 座演唱会体育场/体育馆/巨蛋的 2D 座位图与 3D 舞台视野模拟器，支持 End / 延伸台 / 360° 四面台及 1x–10x 手机变焦 framing 预览，支持五语与免登录免费使用。|
 | [LinkAGI](https://16871233.github.io/linkagi-api-starter/catalog-titles.html) | 做英文商品目录的人用的小工具。|
+| [各省历年高考录取分数线查询](https://www.790221.xyz/gaokao-scores.html) | 免费查询全国各省历年高考录取分数线，按省份和年份查，不用注册。|
+| [进口化妆品批号查询](https://www.790221.xyz/cosmetics-batch-check.html) | 免费查化妆品生产批号和生产日期，帮你判断是否过期，不用注册。|
+| [心理自测合集](https://www.790221.xyz/self-test.html) | 免费心理自测合集，含焦虑、抑郁、依恋、压力等自测，不用注册，结果仅供参考，不能替代专业诊断。|
 
 
 
