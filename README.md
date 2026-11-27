@@ -23,6 +23,7 @@
 | [节点导航站(开源版本)](https://github.com/PennyJoly/linktre.cc) | 节点导航站开源版本具备完整的前后台且模块化友好支持SEO的导航站点 |
 | [NuxtPro开源版](https://github.com/PennyJoly/NuxtPro) | 基于Nuxt3的国内开发者友好的SaaS出海模板，预集成Stripe/Cream支付、谷歌登录、多语言路由和SEO工具。快速构建SSR的全球化Web应用，开箱即用 |
 | [GuGuChat](https://github.com/Espboxx/gugachat) | GuGuChat（com.gugachat.app）是一款基于 Kotlin + Jetpack Compose 开发的原生 Android AI 客户端，集 多协议 AI 对话、互动文游（RP）、长篇小说创作工坊、多平台历史导入、在线生图与精修 于一体。支持 咕咕嘎（sub2api-auto）账号登录，也支持 完全脱离后端的自定义 API 直连模式（兼容 4 大主流 AI 协议），所有本地会话、记忆与密钥均安全保存在本机。|
+| [Rpapi](https://rpapi.cc) | RpApi 为 AI 文游与角色扮演创作提供多模型 API 接入和用量管理，可连接 AirP、UUgame、酒馆（SillyTavern）等兼容客户端，体验角色卡、世界书、长期记忆与互动剧情。|
 
 
 
@@ -34,7 +35,7 @@
 | [各省历年高考录取分数线查询](https://www.790221.xyz/gaokao-scores.html) | 免费查询全国各省历年高考录取分数线，按省份和年份查，不用注册。|
 | [进口化妆品批号查询](https://www.790221.xyz/cosmetics-batch-check.html) | 免费查化妆品生产批号和生产日期，帮你判断是否过期，不用注册。|
 | [心理自测合集](https://www.790221.xyz/self-test.html) | 免费心理自测合集，含焦虑、抑郁、依恋、压力等自测，不用注册，结果仅供参考，不能替代专业诊断。|
-
+| [Rpapi](https://rpapi.cc) | RpApi 为 AI 文游与角色扮演创作提供多模型 API 接入和用量管理，可连接 AirP、UUgame、酒馆（SillyTavern）等兼容客户端，体验角色卡、世界书、长期记忆与互动剧情。|
 
 
 
