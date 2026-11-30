@@ -32,10 +32,10 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [各省历年高考录取分数线查询](https://www.790221.xyz/gaokao-scores.html) | 免费查询全国各省历年高考录取分数线，按省份和年份查，不用注册。|
-| [进口化妆品批号查询](https://www.790221.xyz/cosmetics-batch-check.html) | 免费查化妆品生产批号和生产日期，帮你判断是否过期，不用注册。|
-| [心理自测合集](https://www.790221.xyz/self-test.html) | 免费心理自测合集，含焦虑、抑郁、依恋、压力等自测，不用注册，结果仅供参考，不能替代专业诊断。|
-| [Rpapi](https://rpapi.cc) | RpApi 为 AI 文游与角色扮演创作提供多模型 API 接入和用量管理，可连接 AirP、UUgame、酒馆（SillyTavern）等兼容客户端，体验角色卡、世界书、长期记忆与互动剧情。|
+| [Freepost](https://freepost.io/) | AI 社媒运营助手：一次对话为小红书、抖音、X、Instagram 等 22 个国内外平台分别起草，你审核后统一排期发布；目前已开通发布的有小红书、抖音、Instagram、X 等 20 个平台，Pinterest 和 Reddit 可先存草稿；账号在平台自己的页面登录、不保存密码；免费版无需信用卡，付费版 39 元/月起。|
+| [Anagnoraxis 会话凭据转换器](https://anagnoraxis.com/tools/session-cookie/) | 把使用者本人已经取得、仍然有效且有权使用的 ChatGPT 会话内容，整理为 Cookie-Editor 可导入的 JSON，减少逐项手工编辑。当前工具页说明仅在浏览器本地处理；项目说明不上传输入、不要求额外注册本工具账号。它只整理格式，不创建订阅权益，也不生成供订阅代理使用的 OAuth 授权。|
+| [Doodle to Art](https://doodletoart.site/zh/tools/magic) | 每个登录账号可免费画一张草图，生成插画并下载无额外水印的原图。做一张配图有时已经想好了元素的位置，比如要把帆船放在画面的左下角；在浏览器里用画布摆好位置、选画风和比例即可生成，无需靠文字反复描述构图。生成失败会保留免费次数，后续成功生图使用预付积分。|
+
 
 
 
@@ -364,8 +364,9 @@
 | [wideo](https://www.linktre.cc/siteDetails/264) | 广告创意视频制作工具 |
 | [explodingtopics](https://www.linktre.cc/siteDetails/412) | 根据关键词追踪话题热度趋势的工具 |
 | [吉光卡片](https://www.linktre.cc/siteDetails/415) | 社媒运营卡片化制作工具 |
-| [JuzPost](https://www.juzpost.com) | AI 优先的社交媒体排期工具，一次排期发布到 X、LinkedIn、Instagram、Facebook、TikTok、YouTube、Threads、Bluesky、Pinterest、Tumblr、WordPress 共 11 个平台。 
-
+| [JuzPost](https://www.juzpost.com) | AI 优先的社交媒体排期工具，一次排期发布到 X、LinkedIn、Instagram、Facebook、TikTok、YouTube、Threads、Bluesky、Pinterest、Tumblr、WordPress 共 11 个平台。 |
+| [Freepost](https://freepost.io/) | AI 社媒运营助手：一次对话为小红书、抖音、X、Instagram 等 22 个国内外平台分别起草，你审核后统一排期发布；目前已开通发布的有小红书、抖音、Instagram、X 等 20 个平台，Pinterest 和 Reddit 可先存草稿；账号在平台自己的页面登录、不保存密码；免费版无需信用卡，付费版 39 元/月起。|
+| [Doodle to Art](https://doodletoart.site/zh/tools/magic) | 每个登录账号可免费画一张草图，生成插画并下载无额外水印的原图。做一张配图有时已经想好了元素的位置，比如要把帆船放在画面的左下角；在浏览器里用画布摆好位置、选画风和比例即可生成，无需靠文字反复描述构图。生成失败会保留免费次数，后续成功生图使用预付积分。|
 
 
 ## 在线工具
@@ -403,7 +404,7 @@
 | [各省历年高考录取分数线查询](https://www.790221.xyz/gaokao-scores.html) | 免费查询全国各省历年高考录取分数线，按省份和年份查，不用注册。|
 | [进口化妆品批号查询](https://www.790221.xyz/cosmetics-batch-check.html) | 免费查化妆品生产批号和生产日期，帮你判断是否过期，不用注册。|
 | [心理自测合集](https://www.790221.xyz/self-test.html) | 免费心理自测合集，含焦虑、抑郁、依恋、压力等自测，不用注册，结果仅供参考，不能替代专业诊断。|
-
+| [Anagnoraxis 会话凭据转换器](https://anagnoraxis.com/tools/session-cookie/) | 把使用者本人已经取得、仍然有效且有权使用的 ChatGPT 会话内容，整理为 Cookie-Editor 可导入的 JSON，减少逐项手工编辑。当前工具页说明仅在浏览器本地处理；项目说明不上传输入、不要求额外注册本工具账号。它只整理格式，不创建订阅权益，也不生成供订阅代理使用的 OAuth 授权。|
 
 
 
