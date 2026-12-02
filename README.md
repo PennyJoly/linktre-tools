@@ -35,6 +35,7 @@
 | [精选副业 · 免费副业方向测评](https://jingxuan-fuye.pages.dev/tools/sidehustle-check/) | 中文浏览器工具，不用登录。用五道题把每周可投入时间、首轮预算、现有技能、能接触的客户和近期目标放在一起比较，给出三个可先验证的副业方向，并链接相关案例与风险提示。|
 | [SharkFoto](https://sharkfoto.com/) | 在线处理商品图和日常图片，支持 AI 去背景、生成商品图，也提供单独的图片压缩、尺寸调整和格式转换工具。|
 | [TheoremOS 的 Lean 4 证明检查练习](https://github.com/HuggingMath/theorem-os) | TheoremOS 给想学 Lean 4 的开发者做了一个免登录练习。打开中文页面后，可以沿着两条自然数加零命题，看第一条怎样通过，第二条报什么错，再用 Nat.zero_add 修复并查看对两条原命题的验收结果。练习使用预设候选，适合第一次看 Lean 报错的人。|
+| [SRT 字幕预检（SRT Timing Check）](https://srt-preflight-preview.pages.dev/) | 在浏览器本机按片长和行长检查 .srt 文件，定位字幕重叠、超长和越界，并导出带源行号的 CSV。网页可免登录试用，中英双语，有自带的虚构样例|
 
 
 
