@@ -32,9 +32,9 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [Freepost](https://freepost.io/) | AI 社媒运营助手：一次对话为小红书、抖音、X、Instagram 等 22 个国内外平台分别起草，你审核后统一排期发布；目前已开通发布的有小红书、抖音、Instagram、X 等 20 个平台，Pinterest 和 Reddit 可先存草稿；账号在平台自己的页面登录、不保存密码；免费版无需信用卡，付费版 39 元/月起。|
-| [Anagnoraxis 会话凭据转换器](https://anagnoraxis.com/tools/session-cookie/) | 把使用者本人已经取得、仍然有效且有权使用的 ChatGPT 会话内容，整理为 Cookie-Editor 可导入的 JSON，减少逐项手工编辑。当前工具页说明仅在浏览器本地处理；项目说明不上传输入、不要求额外注册本工具账号。它只整理格式，不创建订阅权益，也不生成供订阅代理使用的 OAuth 授权。|
-| [Doodle to Art](https://doodletoart.site/zh/tools/magic) | 每个登录账号可免费画一张草图，生成插画并下载无额外水印的原图。做一张配图有时已经想好了元素的位置，比如要把帆船放在画面的左下角；在浏览器里用画布摆好位置、选画风和比例即可生成，无需靠文字反复描述构图。生成失败会保留免费次数，后续成功生图使用预付积分。|
+| [精选副业 · 免费副业方向测评](https://jingxuan-fuye.pages.dev/tools/sidehustle-check/) | 中文浏览器工具，不用登录。用五道题把每周可投入时间、首轮预算、现有技能、能接触的客户和近期目标放在一起比较，给出三个可先验证的副业方向，并链接相关案例与风险提示。|
+| [SharkFoto](https://sharkfoto.com/) | 在线处理商品图和日常图片，支持 AI 去背景、生成商品图，也提供单独的图片压缩、尺寸调整和格式转换工具。|
+| [TheoremOS 的 Lean 4 证明检查练习](https://github.com/HuggingMath/theorem-os) | TheoremOS 给想学 Lean 4 的开发者做了一个免登录练习。打开中文页面后，可以沿着两条自然数加零命题，看第一条怎样通过，第二条报什么错，再用 Nat.zero_add 修复并查看对两条原命题的验收结果。练习使用预设候选，适合第一次看 Lean 报错的人。|
 
 
 
@@ -349,6 +349,7 @@
 | [QuantDinger](https://github.com/OpenByteInc/QuantDinger) | QuantDinger 是一个 AI 原生开源量化研究与自动交易平台，支持通过自然语言生成交易策略，并完成回测分析、策略优化和实盘交易。|
 | [giffgaff 保号提醒器 (Keep Number Reminder)](https://github.com/siuserxiaowei/keep-number-reminder) | 专为境外手机卡用户设计的防过期保号提醒工具，纯前端在浏览器本地计算并导出 .ics 日历提醒。|
 | [dyz-gongwen-skills](https://github.com/duyunzhoudyz/dyz-gongwen-skills) | 面向机关、事业单位、国企文字工作者的开源公文写作 Skills，22 个 skill 覆盖起草、改稿、核稿和 GB/T 9704 一键排版；事实只取自用户材料，不编造；支持 Claude Code、Codex、Cursor 等 Agent 工具，也有可直接粘贴到网页大模型的提示词版。|
+| [TheoremOS 的 Lean 4 证明检查练习](https://github.com/HuggingMath/theorem-os) | TheoremOS 给想学 Lean 4 的开发者做了一个免登录练习。打开中文页面后，可以沿着两条自然数加零命题，看第一条怎样通过，第二条报什么错，再用 Nat.zero_add 修复并查看对两条原命题的验收结果。练习使用预设候选，适合第一次看 Lean 报错的人。|
 
 
 
@@ -405,6 +406,8 @@
 | [进口化妆品批号查询](https://www.790221.xyz/cosmetics-batch-check.html) | 免费查化妆品生产批号和生产日期，帮你判断是否过期，不用注册。|
 | [心理自测合集](https://www.790221.xyz/self-test.html) | 免费心理自测合集，含焦虑、抑郁、依恋、压力等自测，不用注册，结果仅供参考，不能替代专业诊断。|
 | [Anagnoraxis 会话凭据转换器](https://anagnoraxis.com/tools/session-cookie/) | 把使用者本人已经取得、仍然有效且有权使用的 ChatGPT 会话内容，整理为 Cookie-Editor 可导入的 JSON，减少逐项手工编辑。当前工具页说明仅在浏览器本地处理；项目说明不上传输入、不要求额外注册本工具账号。它只整理格式，不创建订阅权益，也不生成供订阅代理使用的 OAuth 授权。|
+| [SharkFoto](https://sharkfoto.com/) | 在线处理商品图和日常图片，支持 AI 去背景、生成商品图，也提供单独的图片压缩、尺寸调整和格式转换工具。|
+| [精选副业 · 免费副业方向测评](https://jingxuan-fuye.pages.dev/tools/sidehustle-check/) | 中文浏览器工具，不用登录。用五道题把每周可投入时间、首轮预算、现有技能、能接触的客户和近期目标放在一起比较，给出三个可先验证的副业方向，并链接相关案例与风险提示。|
 
 
 
