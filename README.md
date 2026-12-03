@@ -38,6 +38,9 @@
 | [ShopEDown）](https://shopedown.com/) | ShopEDown 是一款 Chrome 扩展程序，可保存 Shopee 商品视频（无水印）、每张图片的原始尺寸以及评论到 Excel，每个商品一个文件夹。|
 | [PdfWord](https://pdfwordtools.pages.dev/) | PdfWord — 免费的 61 个 PDF 工具，100% 在浏览器中运行，无需安装、上传或注册。|
 | [DragonTraveler.gg](https://dragontraveler.gg/) | Chrome 和 Edge 扩展程序，可批量将 Gmail 邮件保存为 PDF，最多可将 50 封合并为一个 PDF 以便保存或打印，并保留附件。不会上传任何内容。|
+| [在美国注册公司的逐州真实费用](https://LLCformation.cc) | 讲海外创业者在美国注册 LLC 或 C-corp 第一年和之后每年实际要花多少钱。|
+| [Traductor Total](https://traductortotal.com/) | 一个免费网站，提供西班牙语界面，无需注册，使用人工智能将所有非文字内容——图片、文档——转换为西班牙语。|
+| [Queens Answer Today](https://queensanswertoday.org/) | 今日的LinkedIn Queens答案，附图解分步解答、每一步背后的推理，以及过往谜题的存档。|
 
 
 
@@ -416,6 +419,9 @@
 | [PdfWord](https://pdfwordtools.pages.dev/) | PdfWord — 免费的 61 个 PDF 工具，100% 在浏览器中运行，无需安装、上传或注册。|
 | [DragonTraveler.gg](https://dragontraveler.gg/) | Chrome 和 Edge 扩展程序，可批量将 Gmail 邮件保存为 PDF，最多可将 50 封合并为一个 PDF 以便保存或打印，并保留附件。不会上传任何内容。|
 | [InsFonts](https://insfonts.com/) | 一个免费的英文网页工具，可以预览并复制粗体、手写体等 Unicode 文字样式，适合 Instagram 简介、显示名和说明文字。Font Maker 还可以逐字符自定义映射，用链接分享样式。无需登录.|
+| [在美国注册公司的逐州真实费用](https://LLCformation.cc) | 讲海外创业者在美国注册 LLC 或 C-corp 第一年和之后每年实际要花多少钱。|
+| [Traductor Total](https://traductortotal.com/) | 一个免费网站，提供西班牙语界面，无需注册，使用人工智能将所有非文字内容——图片、文档——转换为西班牙语。|
+| [Queens Answer Today](https://queensanswertoday.org/) | 今日的LinkedIn Queens答案，附图解分步解答、每一步背后的推理，以及过往谜题的存档。|
 
 
 
