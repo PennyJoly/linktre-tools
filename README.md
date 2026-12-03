@@ -32,11 +32,12 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [精选副业 · 免费副业方向测评](https://jingxuan-fuye.pages.dev/tools/sidehustle-check/) | 中文浏览器工具，不用登录。用五道题把每周可投入时间、首轮预算、现有技能、能接触的客户和近期目标放在一起比较，给出三个可先验证的副业方向，并链接相关案例与风险提示。|
-| [SharkFoto](https://sharkfoto.com/) | 在线处理商品图和日常图片，支持 AI 去背景、生成商品图，也提供单独的图片压缩、尺寸调整和格式转换工具。|
-| [TheoremOS 的 Lean 4 证明检查练习](https://github.com/HuggingMath/theorem-os) | TheoremOS 给想学 Lean 4 的开发者做了一个免登录练习。打开中文页面后，可以沿着两条自然数加零命题，看第一条怎样通过，第二条报什么错，再用 Nat.zero_add 修复并查看对两条原命题的验收结果。练习使用预设候选，适合第一次看 Lean 报错的人。|
-| [SRT 字幕预检（SRT Timing Check）](https://srt-preflight-preview.pages.dev/) | 在浏览器本机按片长和行长检查 .srt 文件，定位字幕重叠、超长和越界，并导出带源行号的 CSV。网页可免登录试用，中英双语，有自带的虚构样例|
-
+| [InsFonts](https://insfonts.com/) | 一个免费的英文网页工具，可以预览并复制粗体、手写体等 Unicode 文字样式，适合 Instagram 简介、显示名和说明文字。Font Maker 还可以逐字符自定义映射，用链接分享样式。无需登录.|
+| [AmzDL](https://amzdl.com/) | Chrome和Edge扩展，一键将亚马逊商品视频保存为源质量MP4、高达3000px的高清图片以及完整评论到Excel。|
+| [Save Gmail Emails as PDF in Bulk](https://save-email-as-pdf.com/) | Chrome 和 Edge 扩展程序，可批量将 Gmail 邮件保存为 PDF，最多可将 50 封合并为一个 PDF 以便保存或打印，并保留附件。不会上传任何内容。|
+| [ShopEDown）](https://shopedown.com/) | ShopEDown 是一款 Chrome 扩展程序，可保存 Shopee 商品视频（无水印）、每张图片的原始尺寸以及评论到 Excel，每个商品一个文件夹。|
+| [PdfWord](https://pdfwordtools.pages.dev/) | PdfWord — 免费的 61 个 PDF 工具，100% 在浏览器中运行，无需安装、上传或注册。|
+| [DragonTraveler.gg](https://dragontraveler.gg/) | Chrome 和 Edge 扩展程序，可批量将 Gmail 邮件保存为 PDF，最多可将 50 封合并为一个 PDF 以便保存或打印，并保留附件。不会上传任何内容。|
 
 
 
@@ -410,6 +411,11 @@
 | [SharkFoto](https://sharkfoto.com/) | 在线处理商品图和日常图片，支持 AI 去背景、生成商品图，也提供单独的图片压缩、尺寸调整和格式转换工具。|
 | [精选副业 · 免费副业方向测评](https://jingxuan-fuye.pages.dev/tools/sidehustle-check/) | 中文浏览器工具，不用登录。用五道题把每周可投入时间、首轮预算、现有技能、能接触的客户和近期目标放在一起比较，给出三个可先验证的副业方向，并链接相关案例与风险提示。|
 | [SRT 字幕预检（SRT Timing Check）](https://srt-preflight-preview.pages.dev/) | 在浏览器本机按片长和行长检查 .srt 文件，定位字幕重叠、超长和越界，并导出带源行号的 CSV。网页可免登录试用，中英双语，有自带的虚构样例|
+| [Save Gmail Emails as PDF in Bulk](https://save-email-as-pdf.com/) | Chrome 和 Edge 扩展程序，可批量将 Gmail 邮件保存为 PDF，最多可将 50 封合并为一个 PDF 以便保存或打印，并保留附件。不会上传任何内容。|
+| [ShopEDown）](https://shopedown.com/) | ShopEDown 是一款 Chrome 扩展程序，可保存 Shopee 商品视频（无水印）、每张图片的原始尺寸以及评论到 Excel，每个商品一个文件夹。|
+| [PdfWord](https://pdfwordtools.pages.dev/) | PdfWord — 免费的 61 个 PDF 工具，100% 在浏览器中运行，无需安装、上传或注册。|
+| [DragonTraveler.gg](https://dragontraveler.gg/) | Chrome 和 Edge 扩展程序，可批量将 Gmail 邮件保存为 PDF，最多可将 50 封合并为一个 PDF 以便保存或打印，并保留附件。不会上传任何内容。|
+| [InsFonts](https://insfonts.com/) | 一个免费的英文网页工具，可以预览并复制粗体、手写体等 Unicode 文字样式，适合 Instagram 简介、显示名和说明文字。Font Maker 还可以逐字符自定义映射，用链接分享样式。无需登录.|
 
 
 
@@ -432,6 +438,7 @@
 | [fastmoss](https://www.linktre.cc/siteDetails/418) | tiktok数据分析工具 |
 | [adsmoss](https://www.linktre.cc/siteDetails/419) | TikTok广告监控工具 |
 | [TKMetrics](https://tkmetrics.com/) | TikTok 达人数据查询：粉丝数、互动率、视频表现。
+| [AmzDL](https://amzdl.com/) | Chrome和Edge扩展，一键将亚马逊商品视频保存为源质量MP4、高达3000px的高清图片以及完整评论到Excel。|
 
 
 
