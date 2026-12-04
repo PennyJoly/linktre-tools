@@ -32,21 +32,22 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [InsFonts](https://insfonts.com/) | 一个免费的英文网页工具，可以预览并复制粗体、手写体等 Unicode 文字样式，适合 Instagram 简介、显示名和说明文字。Font Maker 还可以逐字符自定义映射，用链接分享样式。无需登录.|
-| [AmzDL](https://amzdl.com/) | Chrome和Edge扩展，一键将亚马逊商品视频保存为源质量MP4、高达3000px的高清图片以及完整评论到Excel。|
-| [Save Gmail Emails as PDF in Bulk](https://save-email-as-pdf.com/) | Chrome 和 Edge 扩展程序，可批量将 Gmail 邮件保存为 PDF，最多可将 50 封合并为一个 PDF 以便保存或打印，并保留附件。不会上传任何内容。|
-| [ShopEDown）](https://shopedown.com/) | ShopEDown 是一款 Chrome 扩展程序，可保存 Shopee 商品视频（无水印）、每张图片的原始尺寸以及评论到 Excel，每个商品一个文件夹。|
-| [PdfWord](https://pdfwordtools.pages.dev/) | PdfWord — 免费的 61 个 PDF 工具，100% 在浏览器中运行，无需安装、上传或注册。|
-| [DragonTraveler.gg](https://dragontraveler.gg/) | Chrome 和 Edge 扩展程序，可批量将 Gmail 邮件保存为 PDF，最多可将 50 封合并为一个 PDF 以便保存或打印，并保留附件。不会上传任何内容。|
-| [在美国注册公司的逐州真实费用](https://LLCformation.cc) | 讲海外创业者在美国注册 LLC 或 C-corp 第一年和之后每年实际要花多少钱。|
-| [Traductor Total](https://traductortotal.com/) | 一个免费网站，提供西班牙语界面，无需注册，使用人工智能将所有非文字内容——图片、文档——转换为西班牙语。|
-| [Queens Answer Today](https://queensanswertoday.org/) | 今日的LinkedIn Queens答案，附图解分步解答、每一步背后的推理，以及过往谜题的存档。|
+| [Hanzilla Local-First B2B Tools](https://github.com/hanzili/local-first-b2b-tools) | 面向小微企业、财务顾问与出海独立开发者的本地优先浏览器工具集。|
+| [MiniMax H3 Image](https://minimaxh3img.com/) | 用文字提示词或参考图，在浏览器里生成和编辑图片。支持最高约 2000 万像素，最多 16 张参考图，以及 Highspeed / Standard 两种生成模式。新账户有免费额度。|
+| [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | 这个免费插件面向网站开发者和维护者。它在 Claude Code 中检查抓取、索引、损坏链接和内部链接，也可以生成结构化数据。插件能根据公开信号评估 AI 搜索可见性，并说明判断依据和局限。|
+| [ImageToPrompts）](https://imagetoprompts.io/) | 把参考图转成可编辑的 AI 绘图提示词。可上传图片或粘贴公开图片 URL，分析构图、主体、光线和风格。每天无需登录可免费生成 3 条。|
+| [LiveBridge](https://play.google.com/store/apps/details?id=local.livebridge.free) | 看外语产品演示或直播时，兼容的播放器如果没有现成字幕，LiveBridge 可以识别正在播放的语音并叠加翻译。遇到陌生的术语，也可以对照刚刚识别出的原文。需要 Android 11 及以上、网络连接，以及允许捕获音频的应用；识别结果和延迟会因环境而异。可免费下载，有自选激励广告和应用内购买。|
+| [TipKay](https://www.tipkay.com/) | TipKay 企业版，给新媒体和电商团队共用的 AI 员工，带着同一份品牌资料准备文案、图文和视频脚本。支持 Windows、macOS。创建企业免费，不收席位费，AI 使用按量计费。|
 
 
 
 
 
 
+## Skills
+
+| 站点 | 简介 |
+| --- | --- |
 
 
 
@@ -122,6 +123,8 @@
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/) | YouTube 视频转文字工具：粘贴链接约一秒获取带时间戳的字幕文本（支持视频自带的所有字幕语言），可复制、搜索，导出 TXT、SRT、VTT、JSON、Markdown、CSV，并支持 AI 总结和针对视频提问。|
 | [HSKWin](https://hskwin.com/) | HSK 3.0 1-9级限时模拟测试：即时出分，每题附解析，AI作文批改与HSKK口语评分。|
 | [Kliv](https://kliv.dev) | 用自己的话描述你的应用，Kliv 负责构建和托管：自带数据库、用户登录、通过 Stripe 付款、邮件发送和自有域名。界面为简体中文，免费开始。|
+| [ImageToPrompts）](https://imagetoprompts.io/) | 把参考图转成可编辑的 AI 绘图提示词。可上传图片或粘贴公开图片 URL，分析构图、主体、光线和风格。每天无需登录可免费生成 3 条。|
+| [MiniMax H3 Image](https://minimaxh3img.com/) | 用文字提示词或参考图，在浏览器里生成和编辑图片。支持最高约 2000 万像素，最多 16 张参考图，以及 Highspeed / Standard 两种生成模式。新账户有免费额度。|
 
 
 
@@ -177,6 +180,7 @@
 | [红鸦 AI](https://hy.ithinkai.cn) | 帮助运营人员把选题和商品实拍图做成小红书图文。以一组商品照片为例，可以先生成标题、正文和每页拍什么的大纲，再逐页指定使用哪张素材，确认后批量生成配图。成稿可检查敏感词，也可以交给发布插件带入平台编辑器。|
 | [Ebb](https://ebbapp.top) | [Ebb 把你的 Mac 一整天的处理器、内存、网络和能耗记在一个时间环上。哪里忙了、是谁、该不该管，往回拖一下就知道]。|
 | [书童 Pagekin](https://github.com/EthanYoQ/Pagekin) | Pagekin 是面向长篇小说作者的开源桌面应用，支持 Windows 和 macOS。作者可以在一个工程里维护大纲、人物和章节，按章制定写作计划，并在前文改动后参考相关上下文修改后续章节。中文实录用独立样例《灰灯客栈》展示了这套流程。|
+| [TipKay](https://www.tipkay.com/) | TipKay 企业版，给新媒体和电商团队共用的 AI 员工，带着同一份品牌资料准备文案、图文和视频脚本。支持 Windows、macOS。创建企业免费，不收席位费，AI 使用按量计费。|
 
 
 ## 独立开发出海--支付工具
@@ -355,6 +359,8 @@
 | [giffgaff 保号提醒器 (Keep Number Reminder)](https://github.com/siuserxiaowei/keep-number-reminder) | 专为境外手机卡用户设计的防过期保号提醒工具，纯前端在浏览器本地计算并导出 .ics 日历提醒。|
 | [dyz-gongwen-skills](https://github.com/duyunzhoudyz/dyz-gongwen-skills) | 面向机关、事业单位、国企文字工作者的开源公文写作 Skills，22 个 skill 覆盖起草、改稿、核稿和 GB/T 9704 一键排版；事实只取自用户材料，不编造；支持 Claude Code、Codex、Cursor 等 Agent 工具，也有可直接粘贴到网页大模型的提示词版。|
 | [TheoremOS 的 Lean 4 证明检查练习](https://github.com/HuggingMath/theorem-os) | TheoremOS 给想学 Lean 4 的开发者做了一个免登录练习。打开中文页面后，可以沿着两条自然数加零命题，看第一条怎样通过，第二条报什么错，再用 Nat.zero_add 修复并查看对两条原命题的验收结果。练习使用预设候选，适合第一次看 Lean 报错的人。|
+| [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | 这个免费插件面向网站开发者和维护者。它在 Claude Code 中检查抓取、索引、损坏链接和内部链接，也可以生成结构化数据。插件能根据公开信号评估 AI 搜索可见性，并说明判断依据和局限。|
+| [Hanzilla Local-First B2B Tools](https://github.com/hanzili/local-first-b2b-tools) | 面向小微企业、财务顾问与出海独立开发者的本地优先浏览器工具集。|
 
 
 
@@ -446,6 +452,17 @@
 | [TKMetrics](https://tkmetrics.com/) | TikTok 达人数据查询：粉丝数、互动率、视频表现。
 | [AmzDL](https://amzdl.com/) | Chrome和Edge扩展，一键将亚马逊商品视频保存为源质量MP4、高达3000px的高清图片以及完整评论到Excel。|
 
+## Android应用
+
+| 站点 | 简介 |
+| --- | --- |
+| [LiveBridge](https://play.google.com/store/apps/details?id=local.livebridge.free) | 看外语产品演示或直播时，兼容的播放器如果没有现成字幕，LiveBridge 可以识别正在播放的语音并叠加翻译。遇到陌生的术语，也可以对照刚刚识别出的原文。需要 Android 11 及以上、网络连接，以及允许捕获音频的应用；识别结果和延迟会因环境而异。可免费下载，有自选激励广告和应用内购买。|
+
+
+## Ios应用
+
+| 站点 | 简介 |
+| --- | --- |
 
 
 
