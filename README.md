@@ -34,12 +34,10 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [Hanzilla Local-First B2B Tools](https://github.com/hanzili/local-first-b2b-tools) | 面向小微企业、财务顾问与出海独立开发者的本地优先浏览器工具集。|
-| [MiniMax H3 Image](https://minimaxh3img.com/) | 用文字提示词或参考图，在浏览器里生成和编辑图片。支持最高约 2000 万像素，最多 16 张参考图，以及 Highspeed / Standard 两种生成模式。新账户有免费额度。|
-| [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | 这个免费插件面向网站开发者和维护者。它在 Claude Code 中检查抓取、索引、损坏链接和内部链接，也可以生成结构化数据。插件能根据公开信号评估 AI 搜索可见性，并说明判断依据和局限。|
-| [ImageToPrompts）](https://imagetoprompts.io/) | 把参考图转成可编辑的 AI 绘图提示词。可上传图片或粘贴公开图片 URL，分析构图、主体、光线和风格。每天无需登录可免费生成 3 条。|
-| [LiveBridge](https://play.google.com/store/apps/details?id=local.livebridge.free) | 看外语产品演示或直播时，兼容的播放器如果没有现成字幕，LiveBridge 可以识别正在播放的语音并叠加翻译。遇到陌生的术语，也可以对照刚刚识别出的原文。需要 Android 11 及以上、网络连接，以及允许捕获音频的应用；识别结果和延迟会因环境而异。可免费下载，有自选激励广告和应用内购买。|
-| [TipKay](https://www.tipkay.com/) | TipKay 企业版，给新媒体和电商团队共用的 AI 员工，带着同一份品牌资料准备文案、图文和视频脚本。支持 Windows、macOS。创建企业免费，不收席位费，AI 使用按量计费。|
+| [Orkas](https://orkas.ai/?lang=zh&source=gh_linktre_tools) | Orkas 是适用于 macOS 和 Windows 的开源 AI 桌面工作台。跨境电商卖家可以把导出的订单表和广告费用表交给内置的 OfficeWorker，整理成可编辑的 Excel 周报，并检查汇总和公式。适合每周复盘前做数据整理。|
+| [海拔众筹首批发货核对](https://hbgsc.com/guides/kickstarter-first-batch-check/#reconcile-first-batch) | 给准备向美国支持者交付实物的众筹团队使用。输入同一批次的订单数和各环节累计数量，可查出待放行、待拣配、待交运以及暂缓的单量，也可下载空白 Excel 核对表。网页工具免费、无需登录，不用填写姓名、地址或订单号。|
+| [apichensi 沉思工具站](https://www.apichensi.xyz/) | 138 个免费在线工具（开发工具、数据处理、图片处理、日常工具、绘图白板），纯前端在浏览器本地运行，免登录，数据不上传。站长个人维护，持续更新。|
+
 
 
 
@@ -127,6 +125,7 @@
 | [Kliv](https://kliv.dev) | 用自己的话描述你的应用，Kliv 负责构建和托管：自带数据库、用户登录、通过 Stripe 付款、邮件发送和自有域名。界面为简体中文，免费开始。|
 | [ImageToPrompts）](https://imagetoprompts.io/) | 把参考图转成可编辑的 AI 绘图提示词。可上传图片或粘贴公开图片 URL，分析构图、主体、光线和风格。每天无需登录可免费生成 3 条。|
 | [MiniMax H3 Image](https://minimaxh3img.com/) | 用文字提示词或参考图，在浏览器里生成和编辑图片。支持最高约 2000 万像素，最多 16 张参考图，以及 Highspeed / Standard 两种生成模式。新账户有免费额度。|
+| [Orkas](https://orkas.ai/?lang=zh&source=gh_linktre_tools) | Orkas 是适用于 macOS 和 Windows 的开源 AI 桌面工作台。跨境电商卖家可以把导出的订单表和广告费用表交给内置的 OfficeWorker，整理成可编辑的 Excel 周报，并检查汇总和公式。适合每周复盘前做数据整理。|
 
 
 
@@ -430,6 +429,7 @@
 | [在美国注册公司的逐州真实费用](https://LLCformation.cc) | 讲海外创业者在美国注册 LLC 或 C-corp 第一年和之后每年实际要花多少钱。|
 | [Traductor Total](https://traductortotal.com/) | 一个免费网站，提供西班牙语界面，无需注册，使用人工智能将所有非文字内容——图片、文档——转换为西班牙语。|
 | [Queens Answer Today](https://queensanswertoday.org/) | 今日的LinkedIn Queens答案，附图解分步解答、每一步背后的推理，以及过往谜题的存档。|
+| [apichensi 沉思工具站](https://www.apichensi.xyz/) | 138 个免费在线工具（开发工具、数据处理、图片处理、日常工具、绘图白板），纯前端在浏览器本地运行，免登录，数据不上传。站长个人维护，持续更新。|
 
 
 
@@ -453,6 +453,7 @@
 | [adsmoss](https://www.linktre.cc/siteDetails/419) | TikTok广告监控工具 |
 | [TKMetrics](https://tkmetrics.com/) | TikTok 达人数据查询：粉丝数、互动率、视频表现。
 | [AmzDL](https://amzdl.com/) | Chrome和Edge扩展，一键将亚马逊商品视频保存为源质量MP4、高达3000px的高清图片以及完整评论到Excel。|
+| [海拔众筹首批发货核对](https://hbgsc.com/guides/kickstarter-first-batch-check/#reconcile-first-batch) | 给准备向美国支持者交付实物的众筹团队使用。输入同一批次的订单数和各环节累计数量，可查出待放行、待拣配、待交运以及暂缓的单量，也可下载空白 Excel 核对表。网页工具免费、无需登录，不用填写姓名、地址或订单号。|
 
 ## Android应用
 
