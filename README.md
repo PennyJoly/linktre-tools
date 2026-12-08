@@ -34,9 +34,12 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [Orkas](https://orkas.ai/?lang=zh&source=gh_linktre_tools) | Orkas 是适用于 macOS 和 Windows 的开源 AI 桌面工作台。跨境电商卖家可以把导出的订单表和广告费用表交给内置的 OfficeWorker，整理成可编辑的 Excel 周报，并检查汇总和公式。适合每周复盘前做数据整理。|
-| [海拔众筹首批发货核对](https://hbgsc.com/guides/kickstarter-first-batch-check/#reconcile-first-batch) | 给准备向美国支持者交付实物的众筹团队使用。输入同一批次的订单数和各环节累计数量，可查出待放行、待拣配、待交运以及暂缓的单量，也可下载空白 Excel 核对表。网页工具免费、无需登录，不用填写姓名、地址或订单号。|
-| [apichensi 沉思工具站](https://www.apichensi.xyz/) | 138 个免费在线工具（开发工具、数据处理、图片处理、日常工具、绘图白板），纯前端在浏览器本地运行，免登录，数据不上传。站长个人维护，持续更新。|
+| [VGift.us](https://vgift.us/fmQMpw9RqA/?utm_source=linktre_tools&utm_medium=community&utm_campaign=china_newyear_2027) | 收件人点开链接，就能在浏览器里拆开红色信封，看到祝福和照片。贺卡里有入口可以做一张自己的，发给家人或朋友。免费使用，收件人无需安装 App。|
+| [交付核对台](https://m8500321.github.io/delivery-evidence-check/) | 适合代运营或独立站团队在周报交付、商品页上架前核对。把每条拟交付内容对应到规格、客户确认单或付款记录，标记来源冲突、缺失证据和下一步，再导出 TSV 交给同事复核。|
+| [TronixRent](https://tronix.rent/zh/tron-energy-api) | 开发钱包时，同样是转一笔 USDT，界面上不宜只显示一个固定的 TRX 手续费。Energy 对应合约执行，Bandwidth 对应交易数据。我们的公开接口按场景分别给出两项资源的估算，便于在确认页面解释费用。估算不是链上最终扣费，实际消耗以交易回执为准。|
+| [HappyWan](https://happywan4.video/) | HappyWan（happywan4.video）是一个在线多模态 AI 视频生成工作台，支持单次直出 2–45 秒连续长镜头 MP4 视频并同步生成原生对白与环境音效（可一键切换静音）。支持文生视频（Text-to-Video）、首帧图生视频（Image-to-Video）、首尾帧过渡（First + Last Frame）以及仅尾帧落版（Last-Frame-Only，适合电商产品定格画面倒推运镜），涵盖 21:9 电影宽画幅、16:9、9:16 等 7 种画幅与 480p / 720p / 1080p 三档分辨率，免配置 Python 与云端 API 即可在网页直接生成。|
+| [Yesaas](https://yesaas.com/) | 刚发布网站的开发者，输入域名就能免费创建一个带官网直链的资料页，把这个页面分享给读者，邀请他们在实际试用后留下评论。|
+
 
 
 
@@ -126,6 +129,7 @@
 | [ImageToPrompts）](https://imagetoprompts.io/) | 把参考图转成可编辑的 AI 绘图提示词。可上传图片或粘贴公开图片 URL，分析构图、主体、光线和风格。每天无需登录可免费生成 3 条。|
 | [MiniMax H3 Image](https://minimaxh3img.com/) | 用文字提示词或参考图，在浏览器里生成和编辑图片。支持最高约 2000 万像素，最多 16 张参考图，以及 Highspeed / Standard 两种生成模式。新账户有免费额度。|
 | [Orkas](https://orkas.ai/?lang=zh&source=gh_linktre_tools) | Orkas 是适用于 macOS 和 Windows 的开源 AI 桌面工作台。跨境电商卖家可以把导出的订单表和广告费用表交给内置的 OfficeWorker，整理成可编辑的 Excel 周报，并检查汇总和公式。适合每周复盘前做数据整理。|
+| [HappyWan](https://happywan4.video/) | HappyWan（happywan4.video）是一个在线多模态 AI 视频生成工作台，支持单次直出 2–45 秒连续长镜头 MP4 视频并同步生成原生对白与环境音效（可一键切换静音）。支持文生视频（Text-to-Video）、首帧图生视频（Image-to-Video）、首尾帧过渡（First + Last Frame）以及仅尾帧落版（Last-Frame-Only，适合电商产品定格画面倒推运镜），涵盖 21:9 电影宽画幅、16:9、9:16 等 7 种画幅与 480p / 720p / 1080p 三档分辨率，免配置 Python 与云端 API 即可在网页直接生成。|
 
 
 
@@ -192,6 +196,7 @@
 | [Lemon Squeezy](https://www.linktre.cc/siteDetails/269) | 支持个人香港卡、虚拟卡，国内开发者首选 |
 | [Stripe](https://www.linktre.cc/siteDetails/270) | 企业出海首选,全面的在线支付平台 |
 | [Paddle](https://www.linktre.cc/siteDetails/271) | 手续费低，一体化支付基础设施，可简化和自动化您的计费操作，因此您可以专注于增长 |
+| [TronixRent](https://tronix.rent/zh/tron-energy-api) | 开发钱包时，同样是转一笔 USDT，界面上不宜只显示一个固定的 TRX 手续费。Energy 对应合约执行，Bandwidth 对应交易数据。我们的公开接口按场景分别给出两项资源的估算，便于在确认页面解释费用。估算不是链上最终扣费，实际消耗以交易回执为准。|
 
 
 
@@ -263,8 +268,9 @@
 | [so0000软件目录](https://www.linktre.cc/siteDetails/441) | 精品Windows免费软件下载 |
 | [一个朋友](https://www.linktre.cc/siteDetails/444) | 每日免费机场推荐 |
 | [巨浪 AI](https://jvlangai.com/guides/codex) | 按模型查看API服务商公开报价和原始来源，并阅读Codex配置失效与401排查指南；当前查询与指南免费，无需登录。
-| [RespawnStack](https://respawnstack.com) | AI 游戏开发工具导航（免费浏览） 
-| [听说了吗？（AnyMesgs）](https://anymesgs.com) | 用人话讲明白 AI 热点；中英日，附原文与 RSS，文章免费读。
+| [RespawnStack](https://respawnstack.com) | AI 游戏开发工具导航（免费浏览） |
+| [听说了吗？（AnyMesgs）](https://anymesgs.com) | 用人话讲明白 AI 热点；中英日，附原文与 RSS，文章免费读。|
+| [Yesaas](https://yesaas.com/) | 刚发布网站的开发者，输入域名就能免费创建一个带官网直链的资料页，把这个页面分享给读者，邀请他们在实际试用后留下评论。|
 
 
 ## 独立开发出海--数据库
@@ -430,6 +436,7 @@
 | [Traductor Total](https://traductortotal.com/) | 一个免费网站，提供西班牙语界面，无需注册，使用人工智能将所有非文字内容——图片、文档——转换为西班牙语。|
 | [Queens Answer Today](https://queensanswertoday.org/) | 今日的LinkedIn Queens答案，附图解分步解答、每一步背后的推理，以及过往谜题的存档。|
 | [apichensi 沉思工具站](https://www.apichensi.xyz/) | 138 个免费在线工具（开发工具、数据处理、图片处理、日常工具、绘图白板），纯前端在浏览器本地运行，免登录，数据不上传。站长个人维护，持续更新。|
+| [VGift.us](https://vgift.us/fmQMpw9RqA/?utm_source=linktre_tools&utm_medium=community&utm_campaign=china_newyear_2027) | 收件人点开链接，就能在浏览器里拆开红色信封，看到祝福和照片。贺卡里有入口可以做一张自己的，发给家人或朋友。免费使用，收件人无需安装 App。|
 
 
 
@@ -454,6 +461,7 @@
 | [TKMetrics](https://tkmetrics.com/) | TikTok 达人数据查询：粉丝数、互动率、视频表现。
 | [AmzDL](https://amzdl.com/) | Chrome和Edge扩展，一键将亚马逊商品视频保存为源质量MP4、高达3000px的高清图片以及完整评论到Excel。|
 | [海拔众筹首批发货核对](https://hbgsc.com/guides/kickstarter-first-batch-check/#reconcile-first-batch) | 给准备向美国支持者交付实物的众筹团队使用。输入同一批次的订单数和各环节累计数量，可查出待放行、待拣配、待交运以及暂缓的单量，也可下载空白 Excel 核对表。网页工具免费、无需登录，不用填写姓名、地址或订单号。|
+| [交付核对台](https://m8500321.github.io/delivery-evidence-check/) | 适合代运营或独立站团队在周报交付、商品页上架前核对。把每条拟交付内容对应到规格、客户确认单或付款记录，标记来源冲突、缺失证据和下一步，再导出 TSV 交给同事复核。|
 
 ## Android应用
 
