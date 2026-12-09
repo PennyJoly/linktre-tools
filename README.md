@@ -26,6 +26,7 @@
 | [NuxtPro开源版](https://github.com/PennyJoly/NuxtPro) | 基于Nuxt3的国内开发者友好的SaaS出海模板，预集成Stripe/Cream支付、谷歌登录、多语言路由和SEO工具。快速构建SSR的全球化Web应用，开箱即用 |
 | [GuGuChat](https://github.com/Espboxx/gugachat) | GuGuChat（com.gugachat.app）是一款基于 Kotlin + Jetpack Compose 开发的原生 Android AI 客户端，集 多协议 AI 对话、互动文游（RP）、长篇小说创作工坊、多平台历史导入、在线生图与精修 于一体。支持 咕咕嘎（sub2api-auto）账号登录，也支持 完全脱离后端的自定义 API 直连模式（兼容 4 大主流 AI 协议），所有本地会话、记忆与密钥均安全保存在本机。|
 | [Rpapi](https://rpapi.cc) | RpApi 为 AI 文游与角色扮演创作提供多模型 API 接入和用量管理，可连接 AirP、UUgame、酒馆（SillyTavern）等兼容客户端，体验角色卡、世界书、长期记忆与互动剧情。|
+| [GeoHi](https://github.com/geohi-ai/geohi) | GeoHi 是一个轻量、可自托管的**生成式引擎优化（GEO）**与 AI 搜索可见度平台。你可以查看 AI 回答是否提到你的品牌、引用了哪些来源，以及竞品在相同问题下的表现。|
 
 
 
@@ -34,11 +35,11 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [VGift.us](https://vgift.us/fmQMpw9RqA/?utm_source=linktre_tools&utm_medium=community&utm_campaign=china_newyear_2027) | 收件人点开链接，就能在浏览器里拆开红色信封，看到祝福和照片。贺卡里有入口可以做一张自己的，发给家人或朋友。免费使用，收件人无需安装 App。|
-| [交付核对台](https://m8500321.github.io/delivery-evidence-check/) | 适合代运营或独立站团队在周报交付、商品页上架前核对。把每条拟交付内容对应到规格、客户确认单或付款记录，标记来源冲突、缺失证据和下一步，再导出 TSV 交给同事复核。|
-| [TronixRent](https://tronix.rent/zh/tron-energy-api) | 开发钱包时，同样是转一笔 USDT，界面上不宜只显示一个固定的 TRX 手续费。Energy 对应合约执行，Bandwidth 对应交易数据。我们的公开接口按场景分别给出两项资源的估算，便于在确认页面解释费用。估算不是链上最终扣费，实际消耗以交易回执为准。|
-| [HappyWan](https://happywan4.video/) | HappyWan（happywan4.video）是一个在线多模态 AI 视频生成工作台，支持单次直出 2–45 秒连续长镜头 MP4 视频并同步生成原生对白与环境音效（可一键切换静音）。支持文生视频（Text-to-Video）、首帧图生视频（Image-to-Video）、首尾帧过渡（First + Last Frame）以及仅尾帧落版（Last-Frame-Only，适合电商产品定格画面倒推运镜），涵盖 21:9 电影宽画幅、16:9、9:16 等 7 种画幅与 480p / 720p / 1080p 三档分辨率，免配置 Python 与云端 API 即可在网页直接生成。|
-| [Yesaas](https://yesaas.com/) | 刚发布网站的开发者，输入域名就能免费创建一个带官网直链的资料页，把这个页面分享给读者，邀请他们在实际试用后留下评论。|
+| [Imagera](https://imagera.ai) | Imagera 是一个 AI 创作工作台：在 Sandbox 里并排使用多款主流图片和视频模型生成、编辑图片和视频，生成前显示积分价格，结果保存在作品库；Character ID 让同一张脸或同一个产品在每个镜头里保持一致；还提供配音、声音克隆和音乐生成。适合电商产品图、营销视频、短视频和社媒内容。|
+| [Knovum](https://github.com/madebyzan/knovum) | 收录文案可以直接用这一句。把 PDF、Word、图片、音频丢进一个 Space，转写、OCR、说话人分离与向量索引全在本机跑，问答结果逐句标出处并可跳回原文，内置只监听 127.0.0.1 的 MCP 服务供外部 Agent 连接，界面含简中在内共 11 种语言。|
+| [Telo Health by BlynkAI](https://telo.blynkai.app/zh/) | Telo 从 Apple 健康同步用户选择共享的睡眠、心率变异性（HRV）和运动记录，用于查看每日状态和回顾健康日志。用户也可以通过 OAuth 授权兼容的 AI 助手，查询已同步的记录，并在 Telo 中撤销授权。|
+| [CrestGeo](https://crestgeo.com) | 帮你检查中文 AI 助手会怎么谈一家店或一个品牌：先看分数，完整报告看豆包、DeepSeek、Kimi 等真实回答。只做白帽建议，不承诺收录或排名。|
+| [GeoHi](https://github.com/geohi-ai/geohi) | GeoHi 是一个轻量、可自托管的**生成式引擎优化（GEO）**与 AI 搜索可见度平台。你可以查看 AI 回答是否提到你的品牌、引用了哪些来源，以及竞品在相同问题下的表现。|
 
 
 
@@ -130,6 +131,8 @@
 | [MiniMax H3 Image](https://minimaxh3img.com/) | 用文字提示词或参考图，在浏览器里生成和编辑图片。支持最高约 2000 万像素，最多 16 张参考图，以及 Highspeed / Standard 两种生成模式。新账户有免费额度。|
 | [Orkas](https://orkas.ai/?lang=zh&source=gh_linktre_tools) | Orkas 是适用于 macOS 和 Windows 的开源 AI 桌面工作台。跨境电商卖家可以把导出的订单表和广告费用表交给内置的 OfficeWorker，整理成可编辑的 Excel 周报，并检查汇总和公式。适合每周复盘前做数据整理。|
 | [HappyWan](https://happywan4.video/) | HappyWan（happywan4.video）是一个在线多模态 AI 视频生成工作台，支持单次直出 2–45 秒连续长镜头 MP4 视频并同步生成原生对白与环境音效（可一键切换静音）。支持文生视频（Text-to-Video）、首帧图生视频（Image-to-Video）、首尾帧过渡（First + Last Frame）以及仅尾帧落版（Last-Frame-Only，适合电商产品定格画面倒推运镜），涵盖 21:9 电影宽画幅、16:9、9:16 等 7 种画幅与 480p / 720p / 1080p 三档分辨率，免配置 Python 与云端 API 即可在网页直接生成。|
+| [Imagera](https://imagera.ai) | Imagera 是一个 AI 创作工作台：在 Sandbox 里并排使用多款主流图片和视频模型生成、编辑图片和视频，生成前显示积分价格，结果保存在作品库；Character ID 让同一张脸或同一个产品在每个镜头里保持一致；还提供配音、声音克隆和音乐生成。适合电商产品图、营销视频、短视频和社媒内容。|
+| [GeoHi](https://github.com/geohi-ai/geohi) | GeoHi 是一个轻量、可自托管的**生成式引擎优化（GEO）**与 AI 搜索可见度平台。你可以查看 AI 回答是否提到你的品牌、引用了哪些来源，以及竞品在相同问题下的表现。|
 
 
 
@@ -186,7 +189,7 @@
 | [Ebb](https://ebbapp.top) | [Ebb 把你的 Mac 一整天的处理器、内存、网络和能耗记在一个时间环上。哪里忙了、是谁、该不该管，往回拖一下就知道]。|
 | [书童 Pagekin](https://github.com/EthanYoQ/Pagekin) | Pagekin 是面向长篇小说作者的开源桌面应用，支持 Windows 和 macOS。作者可以在一个工程里维护大纲、人物和章节，按章制定写作计划，并在前文改动后参考相关上下文修改后续章节。中文实录用独立样例《灰灯客栈》展示了这套流程。|
 | [TipKay](https://www.tipkay.com/) | TipKay 企业版，给新媒体和电商团队共用的 AI 员工，带着同一份品牌资料准备文案、图文和视频脚本。支持 Windows、macOS。创建企业免费，不收席位费，AI 使用按量计费。|
-
+| [CrestGeo](https://crestgeo.com) | 帮你检查中文 AI 助手会怎么谈一家店或一个品牌：先看分数，完整报告看豆包、DeepSeek、Kimi 等真实回答。只做白帽建议，不承诺收录或排名。|
 
 ## 独立开发出海--支付工具
 
@@ -368,6 +371,7 @@
 | [TheoremOS 的 Lean 4 证明检查练习](https://github.com/HuggingMath/theorem-os) | TheoremOS 给想学 Lean 4 的开发者做了一个免登录练习。打开中文页面后，可以沿着两条自然数加零命题，看第一条怎样通过，第二条报什么错，再用 Nat.zero_add 修复并查看对两条原命题的验收结果。练习使用预设候选，适合第一次看 Lean 报错的人。|
 | [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | 这个免费插件面向网站开发者和维护者。它在 Claude Code 中检查抓取、索引、损坏链接和内部链接，也可以生成结构化数据。插件能根据公开信号评估 AI 搜索可见性，并说明判断依据和局限。|
 | [Hanzilla Local-First B2B Tools](https://github.com/hanzili/local-first-b2b-tools) | 面向小微企业、财务顾问与出海独立开发者的本地优先浏览器工具集。|
+| [Knovum](https://github.com/madebyzan/knovum) | 收录文案可以直接用这一句。把 PDF、Word、图片、音频丢进一个 Space，转写、OCR、说话人分离与向量索引全在本机跑，问答结果逐句标出处并可跳回原文，内置只监听 127.0.0.1 的 MCP 服务供外部 Agent 连接，界面含简中在内共 11 种语言。|
 
 
 
@@ -474,6 +478,7 @@
 
 | 站点 | 简介 |
 | --- | --- |
+| [Telo Health by BlynkAI](https://telo.blynkai.app/zh/) | Telo 从 Apple 健康同步用户选择共享的睡眠、心率变异性（HRV）和运动记录，用于查看每日状态和回顾健康日志。用户也可以通过 OAuth 授权兼容的 AI 助手，查询已同步的记录，并在 Telo 中撤销授权。|
 
 
 
