@@ -26,7 +26,7 @@
 | [NuxtPro开源版](https://github.com/PennyJoly/NuxtPro) | 基于Nuxt3的国内开发者友好的SaaS出海模板，预集成Stripe/Cream支付、谷歌登录、多语言路由和SEO工具。快速构建SSR的全球化Web应用，开箱即用 |
 | [GuGuChat](https://github.com/Espboxx/gugachat) | GuGuChat（com.gugachat.app）是一款基于 Kotlin + Jetpack Compose 开发的原生 Android AI 客户端，集 多协议 AI 对话、互动文游（RP）、长篇小说创作工坊、多平台历史导入、在线生图与精修 于一体。支持 咕咕嘎（sub2api-auto）账号登录，也支持 完全脱离后端的自定义 API 直连模式（兼容 4 大主流 AI 协议），所有本地会话、记忆与密钥均安全保存在本机。|
 | [Rpapi](https://rpapi.cc) | RpApi 为 AI 文游与角色扮演创作提供多模型 API 接入和用量管理，可连接 AirP、UUgame、酒馆（SillyTavern）等兼容客户端，体验角色卡、世界书、长期记忆与互动剧情。|
-| [GeoHi](https://github.com/geohi-ai/geohi) | GeoHi 是一个轻量、可自托管的**生成式引擎优化（GEO）**与 AI 搜索可见度平台。你可以查看 AI 回答是否提到你的品牌、引用了哪些来源，以及竞品在相同问题下的表现。|
+| [GeoHi](https://github.com/geohi-ai/geohi) | GeoHi 是一个开源轻量、可自托管的**生成式引擎优化（GEO）**与 AI 搜索可见度平台。你可以查看 AI 回答是否提到你的品牌、引用了哪些来源，以及竞品在相同问题下的表现。|
 
 
 
@@ -39,7 +39,7 @@
 | [Knovum](https://github.com/madebyzan/knovum) | 收录文案可以直接用这一句。把 PDF、Word、图片、音频丢进一个 Space，转写、OCR、说话人分离与向量索引全在本机跑，问答结果逐句标出处并可跳回原文，内置只监听 127.0.0.1 的 MCP 服务供外部 Agent 连接，界面含简中在内共 11 种语言。|
 | [Telo Health by BlynkAI](https://telo.blynkai.app/zh/) | Telo 从 Apple 健康同步用户选择共享的睡眠、心率变异性（HRV）和运动记录，用于查看每日状态和回顾健康日志。用户也可以通过 OAuth 授权兼容的 AI 助手，查询已同步的记录，并在 Telo 中撤销授权。|
 | [CrestGeo](https://crestgeo.com) | 帮你检查中文 AI 助手会怎么谈一家店或一个品牌：先看分数，完整报告看豆包、DeepSeek、Kimi 等真实回答。只做白帽建议，不承诺收录或排名。|
-| [GeoHi](https://github.com/geohi-ai/geohi) | GeoHi 是一个轻量、可自托管的**生成式引擎优化（GEO）**与 AI 搜索可见度平台。你可以查看 AI 回答是否提到你的品牌、引用了哪些来源，以及竞品在相同问题下的表现。|
+| [GeoHi](https://github.com/geohi-ai/geohi) | GeoHi 是一个开源轻量、可自托管的**生成式引擎优化（GEO）**与 AI 搜索可见度平台。你可以查看 AI 回答是否提到你的品牌、引用了哪些来源，以及竞品在相同问题下的表现。|
 
 
 
