@@ -39,6 +39,7 @@
 | [Pixsolo](https://www.pixsolo.com) | 在浏览器里用的图片设计平台。核心工具做 App Store 和 Google Play 上架截图：上传截图后自动匹配设备外壳（150+ 款），选模板、加文案，按两家商店的官方尺寸导出，目前免费导出。另有 AI 抠图、AI 消除、AI 替换、AI 生图等 8 个 AI 图片工具，以及图片工具箱、设备样机、视频转GIF 等免费的基础工具。|
 | [4TEEN Wallet](https://4teen.me/app) | 面向 iPhone、iPad 和 Android 的 TRON 自托管钱包。用户可以创建或导入用于签名的钱包、管理 TRX 和支持的 TRC-20 资产，也可以添加只读地址查看余额和交易记录。应用支持扫码填写收款地址，并在签名前展示转账确认信息。|
 | [LyricCut](https://lyriccut.app/) | LyricCut 的浏览器编辑器能用歌词定位音频片段，适合截取练唱用的副歌。使用已有 LRC，或边播放边给歌词打时间点，选中对应行就可以导出音频。|
+| [Klakk](https://tryklakk.com/zh/windows/) | Klakk 给 Windows 10/11 的日常打字加上可调音量的键盘音效，官网可以先试听，安装后首次启动可试用三天，之后为 US$6.99 一次性购买（另计适用税）。|
 
 
 
@@ -188,7 +189,6 @@
 | [TokenMost](https://tokenmost.com/) | token 折扣与免费额度情报导航站。|
 | [HumanPen](https://humanpen.net) | 面向学术文档的在线 AI 工具，提供文档改写、引用格式校正、精简与翻译，并提供文档处理 API；服务按积分计费。|
 | [红鸦 AI](https://hy.ithinkai.cn) | 帮助运营人员把选题和商品实拍图做成小红书图文。以一组商品照片为例，可以先生成标题、正文和每页拍什么的大纲，再逐页指定使用哪张素材，确认后批量生成配图。成稿可检查敏感词，也可以交给发布插件带入平台编辑器。|
-| [Ebb](https://ebbapp.top) | [Ebb 把你的 Mac 一整天的处理器、内存、网络和能耗记在一个时间环上。哪里忙了、是谁、该不该管，往回拖一下就知道]。|
 | [书童 Pagekin](https://github.com/EthanYoQ/Pagekin) | Pagekin 是面向长篇小说作者的开源桌面应用，支持 Windows 和 macOS。作者可以在一个工程里维护大纲、人物和章节，按章制定写作计划，并在前文改动后参考相关上下文修改后续章节。中文实录用独立样例《灰灯客栈》展示了这套流程。|
 | [TipKay](https://www.tipkay.com/) | TipKay 企业版，给新媒体和电商团队共用的 AI 员工，带着同一份品牌资料准备文案、图文和视频脚本。支持 Windows、macOS。创建企业免费，不收席位费，AI 使用按量计费。|
 | [CrestGeo](https://crestgeo.com) | 帮你检查中文 AI 助手会怎么谈一家店或一个品牌：先看分数，完整报告看豆包、DeepSeek、Kimi 等真实回答。只做白帽建议，不承诺收录或排名。|
@@ -485,6 +485,17 @@
 | [Telo Health by BlynkAI](https://telo.blynkai.app/zh/) | Telo 从 Apple 健康同步用户选择共享的睡眠、心率变异性（HRV）和运动记录，用于查看每日状态和回顾健康日志。用户也可以通过 OAuth 授权兼容的 AI 助手，查询已同步的记录，并在 Telo 中撤销授权。|
 | [4TEEN Wallet](https://4teen.me/app) | 面向 iPhone、iPad 和 Android 的 TRON 自托管钱包。用户可以创建或导入用于签名的钱包、管理 TRX 和支持的 TRC-20 资产，也可以添加只读地址查看余额和交易记录。应用支持扫码填写收款地址，并在签名前展示转账确认信息。|
 
+## Windows桌面应用
+
+| 站点 | 简介 |
+| --- | --- |
+| [Klakk](https://tryklakk.com/zh/windows/) | Klakk 给 Windows 10/11 的日常打字加上可调音量的键盘音效，官网可以先试听，安装后首次启动可试用三天，之后为 US$6.99 一次性购买（另计适用税）。|
+
+## Mac桌面应用
+
+| 站点 | 简介 |
+| --- | --- |
+| [Ebb](https://ebbapp.top) | [Ebb 把你的 Mac 一整天的处理器、内存、网络和能耗记在一个时间环上。哪里忙了、是谁、该不该管，往回拖一下就知道]。|
 
 
 
