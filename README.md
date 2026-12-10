@@ -26,7 +26,7 @@
 | [NuxtPro开源版](https://github.com/PennyJoly/NuxtPro) | 基于Nuxt3的国内开发者友好的SaaS出海模板，预集成Stripe/Cream支付、谷歌登录、多语言路由和SEO工具。快速构建SSR的全球化Web应用，开箱即用 |
 | [GuGuChat](https://github.com/Espboxx/gugachat) | GuGuChat（com.gugachat.app）是一款基于 Kotlin + Jetpack Compose 开发的原生 Android AI 客户端，集 多协议 AI 对话、互动文游（RP）、长篇小说创作工坊、多平台历史导入、在线生图与精修 于一体。支持 咕咕嘎（sub2api-auto）账号登录，也支持 完全脱离后端的自定义 API 直连模式（兼容 4 大主流 AI 协议），所有本地会话、记忆与密钥均安全保存在本机。|
 | [Rpapi](https://rpapi.cc) | RpApi 为 AI 文游与角色扮演创作提供多模型 API 接入和用量管理，可连接 AirP、UUgame、酒馆（SillyTavern）等兼容客户端，体验角色卡、世界书、长期记忆与互动剧情。|
-| [GeoHi](https://github.com/geohi-ai/geohi) | GeoHi 是一个开源轻量、可自托管的**生成式引擎优化（GEO）**与 AI 搜索可见度平台。你可以查看 AI 回答是否提到你的品牌、引用了哪些来源，以及竞品在相同问题下的表现。|
+| [GeoHi](https://github.com/geohi-ai/geohi) | GeoHi 是一个开源轻量、可自托管的生成式引擎优化（GEO）与 AI 搜索可见度平台。你可以查看 AI 回答是否提到你的品牌、引用了哪些来源，以及竞品在相同问题下的表现。|
 
 
 
@@ -35,11 +35,11 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [Imagera](https://imagera.ai) | Imagera 是一个 AI 创作工作台：在 Sandbox 里并排使用多款主流图片和视频模型生成、编辑图片和视频，生成前显示积分价格，结果保存在作品库；Character ID 让同一张脸或同一个产品在每个镜头里保持一致；还提供配音、声音克隆和音乐生成。适合电商产品图、营销视频、短视频和社媒内容。|
-| [Knovum](https://github.com/madebyzan/knovum) | 收录文案可以直接用这一句。把 PDF、Word、图片、音频丢进一个 Space，转写、OCR、说话人分离与向量索引全在本机跑，问答结果逐句标出处并可跳回原文，内置只监听 127.0.0.1 的 MCP 服务供外部 Agent 连接，界面含简中在内共 11 种语言。|
-| [Telo Health by BlynkAI](https://telo.blynkai.app/zh/) | Telo 从 Apple 健康同步用户选择共享的睡眠、心率变异性（HRV）和运动记录，用于查看每日状态和回顾健康日志。用户也可以通过 OAuth 授权兼容的 AI 助手，查询已同步的记录，并在 Telo 中撤销授权。|
-| [CrestGeo](https://crestgeo.com) | 帮你检查中文 AI 助手会怎么谈一家店或一个品牌：先看分数，完整报告看豆包、DeepSeek、Kimi 等真实回答。只做白帽建议，不承诺收录或排名。|
-| [GeoHi](https://github.com/geohi-ai/geohi) | GeoHi 是一个开源轻量、可自托管的**生成式引擎优化（GEO）**与 AI 搜索可见度平台。你可以查看 AI 回答是否提到你的品牌、引用了哪些来源，以及竞品在相同问题下的表现。|
+| [Poptin MCP](https://github.com/Poptin-LTD/Poptin-MCP) | Poptin MCP 可帮助独立站运营者通过 AI 助手起草营销邮件、按条件筛选受众，并比较现有弹窗和表单的转化表现。营销邮件可先预览和审核，确认后再发送或定时发送。|
+| [Pixsolo](https://www.pixsolo.com) | 在浏览器里用的图片设计平台。核心工具做 App Store 和 Google Play 上架截图：上传截图后自动匹配设备外壳（150+ 款），选模板、加文案，按两家商店的官方尺寸导出，目前免费导出。另有 AI 抠图、AI 消除、AI 替换、AI 生图等 8 个 AI 图片工具，以及图片工具箱、设备样机、视频转GIF 等免费的基础工具。|
+| [4TEEN Wallet](https://4teen.me/app) | 面向 iPhone、iPad 和 Android 的 TRON 自托管钱包。用户可以创建或导入用于签名的钱包、管理 TRX 和支持的 TRC-20 资产，也可以添加只读地址查看余额和交易记录。应用支持扫码填写收款地址，并在签名前展示转账确认信息。|
+| [LyricCut](https://lyriccut.app/) | LyricCut 的浏览器编辑器能用歌词定位音频片段，适合截取练唱用的副歌。使用已有 LRC，或边播放边给歌词打时间点，选中对应行就可以导出音频。|
+
 
 
 
@@ -133,6 +133,8 @@
 | [HappyWan](https://happywan4.video/) | HappyWan（happywan4.video）是一个在线多模态 AI 视频生成工作台，支持单次直出 2–45 秒连续长镜头 MP4 视频并同步生成原生对白与环境音效（可一键切换静音）。支持文生视频（Text-to-Video）、首帧图生视频（Image-to-Video）、首尾帧过渡（First + Last Frame）以及仅尾帧落版（Last-Frame-Only，适合电商产品定格画面倒推运镜），涵盖 21:9 电影宽画幅、16:9、9:16 等 7 种画幅与 480p / 720p / 1080p 三档分辨率，免配置 Python 与云端 API 即可在网页直接生成。|
 | [Imagera](https://imagera.ai) | Imagera 是一个 AI 创作工作台：在 Sandbox 里并排使用多款主流图片和视频模型生成、编辑图片和视频，生成前显示积分价格，结果保存在作品库；Character ID 让同一张脸或同一个产品在每个镜头里保持一致；还提供配音、声音克隆和音乐生成。适合电商产品图、营销视频、短视频和社媒内容。|
 | [GeoHi](https://github.com/geohi-ai/geohi) | GeoHi 是一个轻量、可自托管的**生成式引擎优化（GEO）**与 AI 搜索可见度平台。你可以查看 AI 回答是否提到你的品牌、引用了哪些来源，以及竞品在相同问题下的表现。|
+| [LyricCut](https://lyriccut.app/) | LyricCut 的浏览器编辑器能用歌词定位音频片段，适合截取练唱用的副歌。使用已有 LRC，或边播放边给歌词打时间点，选中对应行就可以导出音频。|
+| [Pixsolo](https://www.pixsolo.com) | 在浏览器里用的图片设计平台。核心工具做 App Store 和 Google Play 上架截图：上传截图后自动匹配设备外壳（150+ 款），选模板、加文案，按两家商店的官方尺寸导出，目前免费导出。另有 AI 抠图、AI 消除、AI 替换、AI 生图等 8 个 AI 图片工具，以及图片工具箱、设备样机、视频转GIF 等免费的基础工具。|
 
 
 
@@ -466,12 +468,14 @@
 | [AmzDL](https://amzdl.com/) | Chrome和Edge扩展，一键将亚马逊商品视频保存为源质量MP4、高达3000px的高清图片以及完整评论到Excel。|
 | [海拔众筹首批发货核对](https://hbgsc.com/guides/kickstarter-first-batch-check/#reconcile-first-batch) | 给准备向美国支持者交付实物的众筹团队使用。输入同一批次的订单数和各环节累计数量，可查出待放行、待拣配、待交运以及暂缓的单量，也可下载空白 Excel 核对表。网页工具免费、无需登录，不用填写姓名、地址或订单号。|
 | [交付核对台](https://m8500321.github.io/delivery-evidence-check/) | 适合代运营或独立站团队在周报交付、商品页上架前核对。把每条拟交付内容对应到规格、客户确认单或付款记录，标记来源冲突、缺失证据和下一步，再导出 TSV 交给同事复核。|
+| [Poptin MCP](https://github.com/Poptin-LTD/Poptin-MCP) | Poptin MCP 可帮助独立站运营者通过 AI 助手起草营销邮件、按条件筛选受众，并比较现有弹窗和表单的转化表现。营销邮件可先预览和审核，确认后再发送或定时发送。|
 
 ## Android应用
 
 | 站点 | 简介 |
 | --- | --- |
 | [LiveBridge](https://play.google.com/store/apps/details?id=local.livebridge.free) | 看外语产品演示或直播时，兼容的播放器如果没有现成字幕，LiveBridge 可以识别正在播放的语音并叠加翻译。遇到陌生的术语，也可以对照刚刚识别出的原文。需要 Android 11 及以上、网络连接，以及允许捕获音频的应用；识别结果和延迟会因环境而异。可免费下载，有自选激励广告和应用内购买。|
+| [4TEEN Wallet](https://4teen.me/app) | 面向 iPhone、iPad 和 Android 的 TRON 自托管钱包。用户可以创建或导入用于签名的钱包、管理 TRX 和支持的 TRC-20 资产，也可以添加只读地址查看余额和交易记录。应用支持扫码填写收款地址，并在签名前展示转账确认信息。|
 
 
 ## Ios应用
@@ -479,6 +483,7 @@
 | 站点 | 简介 |
 | --- | --- |
 | [Telo Health by BlynkAI](https://telo.blynkai.app/zh/) | Telo 从 Apple 健康同步用户选择共享的睡眠、心率变异性（HRV）和运动记录，用于查看每日状态和回顾健康日志。用户也可以通过 OAuth 授权兼容的 AI 助手，查询已同步的记录，并在 Telo 中撤销授权。|
+| [4TEEN Wallet](https://4teen.me/app) | 面向 iPhone、iPad 和 Android 的 TRON 自托管钱包。用户可以创建或导入用于签名的钱包、管理 TRX 和支持的 TRC-20 资产，也可以添加只读地址查看余额和交易记录。应用支持扫码填写收款地址，并在签名前展示转账确认信息。|
 
 
 
