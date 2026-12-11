@@ -35,11 +35,11 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [Poptin MCP](https://github.com/Poptin-LTD/Poptin-MCP) | Poptin MCP 可帮助独立站运营者通过 AI 助手起草营销邮件、按条件筛选受众，并比较现有弹窗和表单的转化表现。营销邮件可先预览和审核，确认后再发送或定时发送。|
-| [Pixsolo](https://www.pixsolo.com) | 在浏览器里用的图片设计平台。核心工具做 App Store 和 Google Play 上架截图：上传截图后自动匹配设备外壳（150+ 款），选模板、加文案，按两家商店的官方尺寸导出，目前免费导出。另有 AI 抠图、AI 消除、AI 替换、AI 生图等 8 个 AI 图片工具，以及图片工具箱、设备样机、视频转GIF 等免费的基础工具。|
-| [4TEEN Wallet](https://4teen.me/app) | 面向 iPhone、iPad 和 Android 的 TRON 自托管钱包。用户可以创建或导入用于签名的钱包、管理 TRX 和支持的 TRC-20 资产，也可以添加只读地址查看余额和交易记录。应用支持扫码填写收款地址，并在签名前展示转账确认信息。|
-| [LyricCut](https://lyriccut.app/) | LyricCut 的浏览器编辑器能用歌词定位音频片段，适合截取练唱用的副歌。使用已有 LRC，或边播放边给歌词打时间点，选中对应行就可以导出音频。|
-| [Klakk](https://tryklakk.com/zh/windows/) | Klakk 给 Windows 10/11 的日常打字加上可调音量的键盘音效，官网可以先试听，安装后首次启动可试用三天，之后为 US$6.99 一次性购买（另计适用税）。|
+| [TinyMusic](https://tinymusic.ai) | An AI song generator that turns a text prompt or lyrics into a complete song with vocals or instrumentals (intro, verses, chorus, outro), and lets you revise a verse, change the vocal style or extend the outro inside the same project. Also includes an 8-bit chiptune generator, 1-15 second sound effects and a vocal remover, with watermark-free MP3/WAV export. Free to start with 20 credits, no card required.|
+| [PDF极速转换工具](http://xiaogongju68.cn/) | 在 Windows 本地处理日常 PDF 工作：转换、合并、压缩等，全部本地处理、不上传文件。免费试用处理每个文件的前 3 页。。|
+| [音频转文字](http://xiaogongju68.cn/) | 在 Windows 本地把录音、会议和课程音频转成文字，不上传文件。免费试用转写每个文件的前 2 分钟；歌曲可生成带时间的 SRT 歌词字幕。|
+| [轻点工具箱的 JSON 差异对比](https://qdcto.com/pages/json_compare.html) | JSON 差异对比允许在左右两栏粘贴接口返回值，查看新增、删除和修改的字段。适合联调时比较测试与生产环境的两份样本。中文界面，免费使用。|
+|
 
 
 
@@ -136,6 +136,7 @@
 | [GeoHi](https://github.com/geohi-ai/geohi) | GeoHi 是一个轻量、可自托管的**生成式引擎优化（GEO）**与 AI 搜索可见度平台。你可以查看 AI 回答是否提到你的品牌、引用了哪些来源，以及竞品在相同问题下的表现。|
 | [LyricCut](https://lyriccut.app/) | LyricCut 的浏览器编辑器能用歌词定位音频片段，适合截取练唱用的副歌。使用已有 LRC，或边播放边给歌词打时间点，选中对应行就可以导出音频。|
 | [Pixsolo](https://www.pixsolo.com) | 在浏览器里用的图片设计平台。核心工具做 App Store 和 Google Play 上架截图：上传截图后自动匹配设备外壳（150+ 款），选模板、加文案，按两家商店的官方尺寸导出，目前免费导出。另有 AI 抠图、AI 消除、AI 替换、AI 生图等 8 个 AI 图片工具，以及图片工具箱、设备样机、视频转GIF 等免费的基础工具。|
+| [TinyMusic](https://tinymusic.ai) | An AI song generator that turns a text prompt or lyrics into a complete song with vocals or instrumentals (intro, verses, chorus, outro), and lets you revise a verse, change the vocal style or extend the outro inside the same project. Also includes an 8-bit chiptune generator, 1-15 second sound effects and a vocal remover, with watermark-free MP3/WAV export. Free to start with 20 credits, no card required.|
 
 
 
@@ -443,6 +444,7 @@
 | [Queens Answer Today](https://queensanswertoday.org/) | 今日的LinkedIn Queens答案，附图解分步解答、每一步背后的推理，以及过往谜题的存档。|
 | [apichensi 沉思工具站](https://www.apichensi.xyz/) | 138 个免费在线工具（开发工具、数据处理、图片处理、日常工具、绘图白板），纯前端在浏览器本地运行，免登录，数据不上传。站长个人维护，持续更新。|
 | [VGift.us](https://vgift.us/fmQMpw9RqA/?utm_source=linktre_tools&utm_medium=community&utm_campaign=china_newyear_2027) | 收件人点开链接，就能在浏览器里拆开红色信封，看到祝福和照片。贺卡里有入口可以做一张自己的，发给家人或朋友。免费使用，收件人无需安装 App。|
+| [轻点工具箱的 JSON 差异对比](https://qdcto.com/pages/json_compare.html) | JSON 差异对比允许在左右两栏粘贴接口返回值，查看新增、删除和修改的字段。适合联调时比较测试与生产环境的两份样本。中文界面，免费使用。|
 
 
 
@@ -490,6 +492,8 @@
 | 站点 | 简介 |
 | --- | --- |
 | [Klakk](https://tryklakk.com/zh/windows/) | Klakk 给 Windows 10/11 的日常打字加上可调音量的键盘音效，官网可以先试听，安装后首次启动可试用三天，之后为 US$6.99 一次性购买（另计适用税）。|
+| [PDF极速转换工具](http://xiaogongju68.cn/) | 在 Windows 本地处理日常 PDF 工作：转换、合并、压缩等，全部本地处理、不上传文件。免费试用处理每个文件的前 3 页。。|
+| [音频转文字](http://xiaogongju68.cn/) | 在 Windows 本地把录音、会议和课程音频转成文字，不上传文件。免费试用转写每个文件的前 2 分钟；歌曲可生成带时间的 SRT 歌词字幕。|
 
 ## Mac桌面应用
 
