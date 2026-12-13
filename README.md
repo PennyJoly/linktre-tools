@@ -35,11 +35,13 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [TinyMusic](https://tinymusic.ai) | An AI song generator that turns a text prompt or lyrics into a complete song with vocals or instrumentals (intro, verses, chorus, outro), and lets you revise a verse, change the vocal style or extend the outro inside the same project. Also includes an 8-bit chiptune generator, 1-15 second sound effects and a vocal remover, with watermark-free MP3/WAV export. Free to start with 20 credits, no card required.|
-| [PDF极速转换工具](http://xiaogongju68.cn/) | 在 Windows 本地处理日常 PDF 工作：转换、合并、压缩等，全部本地处理、不上传文件。免费试用处理每个文件的前 3 页。。|
-| [音频转文字](http://xiaogongju68.cn/) | 在 Windows 本地把录音、会议和课程音频转成文字，不上传文件。免费试用转写每个文件的前 2 分钟；歌曲可生成带时间的 SRT 歌词字幕。|
-| [轻点工具箱的 JSON 差异对比](https://qdcto.com/pages/json_compare.html) | JSON 差异对比允许在左右两栏粘贴接口返回值，查看新增、删除和修改的字段。适合联调时比较测试与生产环境的两份样本。中文界面，免费使用。|
-|
+| [BeardStyles](https://beardstyles.org/) | BeardStyles 用自拍照预览不同的胡须、八字胡造型。用户选定款式后可以看看它在自己脸上的效果，适合在留胡须、修剪或和理发师沟通之前使用。还提供一个单独的脸型问答，不上传照片也能先筛选造型.|
+| [订单表合并器](https://xiaostarfire.com/creators/chenchen-tools/products/excel-order-merge/) | 在本机合并多份 Excel 订单表，按订单号和 SKU 去重。同一商品在两份表里的金额不一致时，单列两笔金额、来源文件和行号，方便回查。¥9.90 一次购买。|
+| [Super Agent](https://super-agent.team/) | 常驻在线的 AI 智能体，在所有电脑上调度 Claude Code 或 Codex 干活，可从网页、手机、微信、Telegram 发需求，只在需要审批时问你 。|
+| [微信指数研究工作室](https://wxindex.pages.dev/) | 做公众号选题时，把“骑行路线”“骑行装备”等候选词粘贴到页面，先去重，再到微信里逐词核对。可以分别记录“有读数”“未收录”“暂无数据”和“入口或网络异常”，下载 CSV，下一次再导回继续核对。这样复盘时能分清哪些词确实查过，哪些词只是当时没查到。|
+| [AutoHorse](https://autohorse.top/) | 免登录 2026 GitHub 年度开源凭条、README 动态 SVG 卡片与 13 款离线开发者工具。用 30 秒测算你今年的真实自动化段位，或输入 GitHub ID 生成可嵌入主页的战力工单徽章。下方收录 36 个经过实战检验的零成本工具与脱水指令。|
+| [InvoiceMerge](https://dreamt-deer-waking-fish.github.io/invoice-merge/) | 发票合合 InvoiceMerge — 纯本地零上传电子发票 A4 排版合并打印 & 报销台账导出工具（MIT 开源免费）。|
+| [账单体检官 2026](https://dreamt-deer-waking-fish.github.io/billwrapped-2026/) | 账单体检官 2026 (BillWrapped 2026) — 100% 浏览器本地零上传合并微信/支付宝年度账单，3 秒生成 9:16 消费人格体检长图（MIT 开源）。|
 
 
 
@@ -137,7 +139,8 @@
 | [LyricCut](https://lyriccut.app/) | LyricCut 的浏览器编辑器能用歌词定位音频片段，适合截取练唱用的副歌。使用已有 LRC，或边播放边给歌词打时间点，选中对应行就可以导出音频。|
 | [Pixsolo](https://www.pixsolo.com) | 在浏览器里用的图片设计平台。核心工具做 App Store 和 Google Play 上架截图：上传截图后自动匹配设备外壳（150+ 款），选模板、加文案，按两家商店的官方尺寸导出，目前免费导出。另有 AI 抠图、AI 消除、AI 替换、AI 生图等 8 个 AI 图片工具，以及图片工具箱、设备样机、视频转GIF 等免费的基础工具。|
 | [TinyMusic](https://tinymusic.ai) | An AI song generator that turns a text prompt or lyrics into a complete song with vocals or instrumentals (intro, verses, chorus, outro), and lets you revise a verse, change the vocal style or extend the outro inside the same project. Also includes an 8-bit chiptune generator, 1-15 second sound effects and a vocal remover, with watermark-free MP3/WAV export. Free to start with 20 credits, no card required.|
-
+| [Super Agent](https://super-agent.team/) | 常驻在线的 AI 智能体，在所有电脑上调度 Claude Code 或 Codex 干活，可从网页、手机、微信、Telegram 发需求，只在需要审批时问你 。|
+| [BeardStyles](https://beardstyles.org/) | BeardStyles 用自拍照预览不同的胡须、八字胡造型。用户选定款式后可以看看它在自己脸上的效果，适合在留胡须、修剪或和理发师沟通之前使用。还提供一个单独的脸型问答，不上传照片也能先筛选造型.|
 
 
 
@@ -375,6 +378,9 @@
 | [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | 这个免费插件面向网站开发者和维护者。它在 Claude Code 中检查抓取、索引、损坏链接和内部链接，也可以生成结构化数据。插件能根据公开信号评估 AI 搜索可见性，并说明判断依据和局限。|
 | [Hanzilla Local-First B2B Tools](https://github.com/hanzili/local-first-b2b-tools) | 面向小微企业、财务顾问与出海独立开发者的本地优先浏览器工具集。|
 | [Knovum](https://github.com/madebyzan/knovum) | 收录文案可以直接用这一句。把 PDF、Word、图片、音频丢进一个 Space，转写、OCR、说话人分离与向量索引全在本机跑，问答结果逐句标出处并可跳回原文，内置只监听 127.0.0.1 的 MCP 服务供外部 Agent 连接，界面含简中在内共 11 种语言。|
+| [AutoHorse](https://autohorse.top/) | 免登录 2026 GitHub 年度开源凭条、README 动态 SVG 卡片与 13 款离线开发者工具。用 30 秒测算你今年的真实自动化段位，或输入 GitHub ID 生成可嵌入主页的战力工单徽章。下方收录 36 个经过实战检验的零成本工具与脱水指令。|
+| [InvoiceMerge](https://dreamt-deer-waking-fish.github.io/invoice-merge/) | 发票合合 InvoiceMerge — 纯本地零上传电子发票 A4 排版合并打印 & 报销台账导出工具（MIT 开源免费）。|
+| [账单体检官 2026](https://dreamt-deer-waking-fish.github.io/billwrapped-2026/) | 账单体检官 2026 (BillWrapped 2026) — 100% 浏览器本地零上传合并微信/支付宝年度账单，3 秒生成 9:16 消费人格体检长图（MIT 开源）。|
 
 
 
@@ -393,6 +399,7 @@
 | [JuzPost](https://www.juzpost.com) | AI 优先的社交媒体排期工具，一次排期发布到 X、LinkedIn、Instagram、Facebook、TikTok、YouTube、Threads、Bluesky、Pinterest、Tumblr、WordPress 共 11 个平台。 |
 | [Freepost](https://freepost.io/) | AI 社媒运营助手：一次对话为小红书、抖音、X、Instagram 等 22 个国内外平台分别起草，你审核后统一排期发布；目前已开通发布的有小红书、抖音、Instagram、X 等 20 个平台，Pinterest 和 Reddit 可先存草稿；账号在平台自己的页面登录、不保存密码；免费版无需信用卡，付费版 39 元/月起。|
 | [Doodle to Art](https://doodletoart.site/zh/tools/magic) | 每个登录账号可免费画一张草图，生成插画并下载无额外水印的原图。做一张配图有时已经想好了元素的位置，比如要把帆船放在画面的左下角；在浏览器里用画布摆好位置、选画风和比例即可生成，无需靠文字反复描述构图。生成失败会保留免费次数，后续成功生图使用预付积分。|
+| [微信指数研究工作室](https://wxindex.pages.dev/) | 做公众号选题时，把“骑行路线”“骑行装备”等候选词粘贴到页面，先去重，再到微信里逐词核对。可以分别记录“有读数”“未收录”“暂无数据”和“入口或网络异常”，下载 CSV，下一次再导回继续核对。这样复盘时能分清哪些词确实查过，哪些词只是当时没查到。|
 
 
 ## 在线工具
@@ -494,6 +501,7 @@
 | [Klakk](https://tryklakk.com/zh/windows/) | Klakk 给 Windows 10/11 的日常打字加上可调音量的键盘音效，官网可以先试听，安装后首次启动可试用三天，之后为 US$6.99 一次性购买（另计适用税）。|
 | [PDF极速转换工具](http://xiaogongju68.cn/) | 在 Windows 本地处理日常 PDF 工作：转换、合并、压缩等，全部本地处理、不上传文件。免费试用处理每个文件的前 3 页。。|
 | [音频转文字](http://xiaogongju68.cn/) | 在 Windows 本地把录音、会议和课程音频转成文字，不上传文件。免费试用转写每个文件的前 2 分钟；歌曲可生成带时间的 SRT 歌词字幕。|
+| [订单表合并器](https://xiaostarfire.com/creators/chenchen-tools/products/excel-order-merge/) | 在本机合并多份 Excel 订单表，按订单号和 SKU 去重。同一商品在两份表里的金额不一致时，单列两笔金额、来源文件和行号，方便回查。¥9.90 一次购买。|
 
 ## Mac桌面应用
 
