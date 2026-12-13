@@ -42,6 +42,8 @@
 | [AutoHorse](https://autohorse.top/) | 免登录 2026 GitHub 年度开源凭条、README 动态 SVG 卡片与 13 款离线开发者工具。用 30 秒测算你今年的真实自动化段位，或输入 GitHub ID 生成可嵌入主页的战力工单徽章。下方收录 36 个经过实战检验的零成本工具与脱水指令。|
 | [InvoiceMerge](https://dreamt-deer-waking-fish.github.io/invoice-merge/) | 发票合合 InvoiceMerge — 纯本地零上传电子发票 A4 排版合并打印 & 报销台账导出工具（MIT 开源免费）。|
 | [账单体检官 2026](https://dreamt-deer-waking-fish.github.io/billwrapped-2026/) | 账单体检官 2026 (BillWrapped 2026) — 100% 浏览器本地零上传合并微信/支付宝年度账单，3 秒生成 9:16 消费人格体检长图（MIT 开源）。|
+| [坐一会儿](https://kismets.ai/zuo/?room=rain&from=linktre) | 免注册进入雨亭，选三分钟，听到雨停、看到月亮出来就结束。想一起坐，可以建小院发链接给朋友，晚到的人也能自己选时长，不用开摄像头。|
+| [TikAce](https://tikace.com/zh-cn) | 创作者把自己发布或获授权的公开 TikTok 图集链接粘贴进来，就能勾选需要的照片，单张直接保存，多张按原贴顺序打包成 ZIP。|
 
 
 
