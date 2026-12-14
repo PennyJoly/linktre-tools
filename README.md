@@ -476,6 +476,7 @@
 | [fastmoss](https://www.linktre.cc/siteDetails/418) | tiktok数据分析工具 |
 | [adsmoss](https://www.linktre.cc/siteDetails/419) | TikTok广告监控工具 |
 | [TKMetrics](https://tkmetrics.com/) | TikTok 达人数据查询：粉丝数、互动率、视频表现。
+| [IGDataHub](https://igdatahub.com/) | Instagram 账号数据查询：粉丝数、关注数、互动率，公开主页免费查看。|
 | [AmzDL](https://amzdl.com/) | Chrome和Edge扩展，一键将亚马逊商品视频保存为源质量MP4、高达3000px的高清图片以及完整评论到Excel。|
 | [海拔众筹首批发货核对](https://hbgsc.com/guides/kickstarter-first-batch-check/#reconcile-first-batch) | 给准备向美国支持者交付实物的众筹团队使用。输入同一批次的订单数和各环节累计数量，可查出待放行、待拣配、待交运以及暂缓的单量，也可下载空白 Excel 核对表。网页工具免费、无需登录，不用填写姓名、地址或订单号。|
 | [交付核对台](https://m8500321.github.io/delivery-evidence-check/) | 适合代运营或独立站团队在周报交付、商品页上架前核对。把每条拟交付内容对应到规格、客户确认单或付款记录，标记来源冲突、缺失证据和下一步，再导出 TSV 交给同事复核。|
