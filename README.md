@@ -35,18 +35,22 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [BeardStyles](https://beardstyles.org/) | BeardStyles 用自拍照预览不同的胡须、八字胡造型。用户选定款式后可以看看它在自己脸上的效果，适合在留胡须、修剪或和理发师沟通之前使用。还提供一个单独的脸型问答，不上传照片也能先筛选造型.|
-| [订单表合并器](https://xiaostarfire.com/creators/chenchen-tools/products/excel-order-merge/) | 在本机合并多份 Excel 订单表，按订单号和 SKU 去重。同一商品在两份表里的金额不一致时，单列两笔金额、来源文件和行号，方便回查。¥9.90 一次购买。|
-| [Super Agent](https://super-agent.team/) | 常驻在线的 AI 智能体，在所有电脑上调度 Claude Code 或 Codex 干活，可从网页、手机、微信、Telegram 发需求，只在需要审批时问你 。|
-| [微信指数研究工作室](https://wxindex.pages.dev/) | 做公众号选题时，把“骑行路线”“骑行装备”等候选词粘贴到页面，先去重，再到微信里逐词核对。可以分别记录“有读数”“未收录”“暂无数据”和“入口或网络异常”，下载 CSV，下一次再导回继续核对。这样复盘时能分清哪些词确实查过，哪些词只是当时没查到。|
-| [AutoHorse](https://autohorse.top/) | 免登录 2026 GitHub 年度开源凭条、README 动态 SVG 卡片与 13 款离线开发者工具。用 30 秒测算你今年的真实自动化段位，或输入 GitHub ID 生成可嵌入主页的战力工单徽章。下方收录 36 个经过实战检验的零成本工具与脱水指令。|
-| [InvoiceMerge](https://dreamt-deer-waking-fish.github.io/invoice-merge/) | 发票合合 InvoiceMerge — 纯本地零上传电子发票 A4 排版合并打印 & 报销台账导出工具（MIT 开源免费）。|
-| [账单体检官 2026](https://dreamt-deer-waking-fish.github.io/billwrapped-2026/) | 账单体检官 2026 (BillWrapped 2026) — 100% 浏览器本地零上传合并微信/支付宝年度账单，3 秒生成 9:16 消费人格体检长图（MIT 开源）。|
-| [坐一会儿](https://kismets.ai/zuo/?room=rain&from=linktre) | 免注册进入雨亭，选三分钟，听到雨停、看到月亮出来就结束。想一起坐，可以建小院发链接给朋友，晚到的人也能自己选时长，不用开摄像头。|
-| [TikAce](https://tikace.com/zh-cn) | 创作者把自己发布或获授权的公开 TikTok 图集链接粘贴进来，就能勾选需要的照片，单张直接保存，多张按原贴顺序打包成 ZIP。|
-
-
-
+| [Ant Games](https://antgames.ai/) | 总部位于新加坡的免费浏览器游戏站点，无需下载即可在网页中直接游玩.|
+| [SciPlot Studio](https://dreamt-deer-waking-fish.github.io/sciplot-studio/) | 免费在线顶刊科研绘图规范配色、中英宋体+Times 混排与 600 DPI Python 源码生成器（MIT 开源）。|
+| [SeedTopic](https://seedtopic.com/home) | 面向独立开发者、出海 SaaS/AI 产品与跨境电商的自助 Reddit 营销与版规预检平台，发帖前自动检查目标 Subreddit 版规、Flair 与报价，提供独立登出态公网可见性核验与 48 小时删帖自动退分，按次积分无订阅。|
+| [Vaneform](https://vaneform.com/) | Vaneform 提供网站月访问量估算、流量来源和主要访问国家查询。已有报告可直接查看，访客每天可主动查询 3 次。|
+| [PixelArtHive](https://pixelarthive.com/) | 把普通图片转成像素画，也可以按倍数或指定尺寸放大像素画和游戏精灵图。制作动效时，还能把 GIF 拆成透明 PNG 精灵图，方便导入游戏引擎。工具免费使用，无需注册，图片在浏览器本地处理。|
+| [LumiFortune](https://lumifortune.com/zh-CN) | 提供八字、塔罗、紫微斗数和星座内容，支持简繁中文、韩语、日语和英语。2027 丁未年运势、日柱角色测试和印度占星月亮星座计算免费，无需注册；万年历排盘、今日运势和 AI 解梦需要登录。|
+| [gh-pull](https://github.com/shiqicao/gh-pull) | 同时审几个相互依赖的 PR 时，可以先在 gh-pull 的本地浏览器面板里看清哪个是基础 PR，再沿依赖关系逐个审查。每个 PR 旁边会显示 CI 状态，以及已解决的讨论数和讨论总数。跨仓库维护项目时，也可以把常用的 GitHub 搜索保存下来，按仓库分组查看待审 PR。|
+| [BayDL](https://baydl.com/) | Chrome 和 Edge 扩展程序：保存任意 eBay 商品刊登的全尺寸照片和 MP4 视频，导出带 AI 情感分析的反馈，并为其 SEO 评分。|
+| [Agenterm](https://github.com/Heming9/agenterm) | 用已有 AI Agent 临时帮同事查另一台电脑的启动日志。对方运行一条邀请命令即可下载并启动 Rust CLI，在客户端确认授权后才建立连接。|
+| [AntiDetect Rank](https://bestantidetectbrowser.com/) | 英文指纹浏览器（antidetect browser）比较目录，对比 67 款产品的功能、价格、API/RPA 与数据导出，供跨境电商、社媒营销和多账号运营团队选型参考。比较内容基于各厂商公开文档，不是实测；部分 Visit 链接可能产生联盟佣金，站内已披露。|
+| [MaxGrowth](https://maxgrowth.ai/services/geo.html) | 面向出海品牌与 B2B/消费电子/游戏团队的 GEO（AI 搜索优化）与海外社区营销服务，提供 MaxGrowth Answers 免费免登录诊断与每周 6 大 AI 引擎（ChatGPT、Perplexity、Gemini、豆包、千问、DeepSeek）品牌提及与引用监测（首月 1 站免费免绑卡，公开透明定价）。|
+| [合幕改版清单](https://lengzhan-tools.lolouloudyloudy.chatgpt.site/) | 视频重剪后，在本机比较两版 SRT 或 VTT，把数字改动、台词增删和拆合句标出来。只调过时间的单独列出。可将需要复核的内容和新旧时码导出为 CSV。免登录，字幕不上传。|
+| [InvisiCopilot 隐翼](https://invisicopilot.com/) | 桌面 AI 面试助手。练习项目介绍时，可以把要点写在本地便签里，让同伴用英语追问，再对照双方的转写记录找出漏答的部分。|
+| [头程运费分摊计算器](https://dapetpet.github.io/skillpay-free-tools/freight-allocation/) | 适合多种货物拼一票出运、需要算出每件头程运费的卖家。填整票人民币运费、各行件数以及整行体积或重量，切换两种分摊方式即可对比。计算按分找平，结果可导出 XLSX。|
+| [IGDataHub](https://igdatahub.com/) | 免费查询任意公开 Instagram 账号的粉丝数、关注数和互动率，适合做海外达人筛选。|
+| [Cove](https://github.com/murongg/cove) | 轻量级纯 Go 原生桌面工作区，在隔离的 Git Worktree 中并行运行与审查多个 AI 编程 Agent。|
 
 
 
@@ -143,6 +147,7 @@
 | [TinyMusic](https://tinymusic.ai) | An AI song generator that turns a text prompt or lyrics into a complete song with vocals or instrumentals (intro, verses, chorus, outro), and lets you revise a verse, change the vocal style or extend the outro inside the same project. Also includes an 8-bit chiptune generator, 1-15 second sound effects and a vocal remover, with watermark-free MP3/WAV export. Free to start with 20 credits, no card required.|
 | [Super Agent](https://super-agent.team/) | 常驻在线的 AI 智能体，在所有电脑上调度 Claude Code 或 Codex 干活，可从网页、手机、微信、Telegram 发需求，只在需要审批时问你 。|
 | [BeardStyles](https://beardstyles.org/) | BeardStyles 用自拍照预览不同的胡须、八字胡造型。用户选定款式后可以看看它在自己脸上的效果，适合在留胡须、修剪或和理发师沟通之前使用。还提供一个单独的脸型问答，不上传照片也能先筛选造型.|
+| [Cove](https://github.com/murongg/cove) | 轻量级纯 Go 原生桌面工作区，在隔离的 Git Worktree 中并行运行与审查多个 AI 编程 Agent。|
 
 
 
@@ -255,6 +260,7 @@
 
 | 站点 | 简介 |
 | --- | --- |
+| [GeoHi](https://github.com/geohi-ai/geohi) | GeoHi 是一个轻量、可自托管的**生成式引擎优化（GEO）**与 AI 搜索可见度平台。你可以查看 AI 回答是否提到你的品牌、引用了哪些来源，以及竞品在相同问题下的表现。|
 | [AITDK Extension](https://www.linktre.cc/siteDetails/285) | Chrome 插件。网站 SEO 分析工具,强烈安利 |
 | [Umami](https://www.linktre.cc/siteDetails/286) | 一个简单、易用的开源网站分析工具，它提供用户隐私尊重的方式来跟踪网站访问者的活动和数据 |
 | [Google Analytics](https://www.linktre.cc/siteDetails/287) | 一个强大的网站分析服务，它可以帮助网站所有者理解访客行为，评估营销活动的效果，并改善网站性能 |
@@ -262,6 +268,7 @@
 | [流沙SEO](https://www.linktre.cc/siteDetails/405) | 免费且高质量出海、SEO优化博客 |
 | [Sitemap Generator](https://www.linktre.cc/siteDetails/402) | 专注于网站地图生成与数据可视化分析工具 |
 | [出海网站经验总结](https://www.linktre.cc/siteDetails/414) | 从搭建到上线的出海手册全流程指南 |
+| [Vaneform](https://vaneform.com/) | Vaneform 提供网站月访问量估算、流量来源和主要访问国家查询。已有报告可直接查看，访客每天可主动查询 3 次。|
 
 
 
@@ -282,7 +289,7 @@
 | [RespawnStack](https://respawnstack.com) | AI 游戏开发工具导航（免费浏览） |
 | [听说了吗？（AnyMesgs）](https://anymesgs.com) | 用人话讲明白 AI 热点；中英日，附原文与 RSS，文章免费读。|
 | [Yesaas](https://yesaas.com/) | 刚发布网站的开发者，输入域名就能免费创建一个带官网直链的资料页，把这个页面分享给读者，邀请他们在实际试用后留下评论。|
-
+| [SeedTopic](https://seedtopic.com/home) | 面向独立开发者、出海 SaaS/AI 产品与跨境电商的自助 Reddit 营销与版规预检平台，发帖前自动检查目标 Subreddit 版规、Flair 与报价，提供独立登出态公网可见性核验与 48 小时删帖自动退分，按次积分无订阅。|
 
 ## 独立开发出海--数据库
 
@@ -383,7 +390,9 @@
 | [AutoHorse](https://autohorse.top/) | 免登录 2026 GitHub 年度开源凭条、README 动态 SVG 卡片与 13 款离线开发者工具。用 30 秒测算你今年的真实自动化段位，或输入 GitHub ID 生成可嵌入主页的战力工单徽章。下方收录 36 个经过实战检验的零成本工具与脱水指令。|
 | [InvoiceMerge](https://dreamt-deer-waking-fish.github.io/invoice-merge/) | 发票合合 InvoiceMerge — 纯本地零上传电子发票 A4 排版合并打印 & 报销台账导出工具（MIT 开源免费）。|
 | [账单体检官 2026](https://dreamt-deer-waking-fish.github.io/billwrapped-2026/) | 账单体检官 2026 (BillWrapped 2026) — 100% 浏览器本地零上传合并微信/支付宝年度账单，3 秒生成 9:16 消费人格体检长图（MIT 开源）。|
-
+| [Agenterm](https://github.com/Heming9/agenterm) | 用已有 AI Agent 临时帮同事查另一台电脑的启动日志。对方运行一条邀请命令即可下载并启动 Rust CLI，在客户端确认授权后才建立连接。|
+| [gh-pull](https://github.com/shiqicao/gh-pull) | 同时审几个相互依赖的 PR 时，可以先在 gh-pull 的本地浏览器面板里看清哪个是基础 PR，再沿依赖关系逐个审查。每个 PR 旁边会显示 CI 状态，以及已解决的讨论数和讨论总数。跨仓库维护项目时，也可以把常用的 GitHub 搜索保存下来，按仓库分组查看待审 PR。|
+| [SciPlot Studio](https://dreamt-deer-waking-fish.github.io/sciplot-studio/) | 免费在线顶刊科研绘图规范配色、中英宋体+Times 混排与 600 DPI Python 源码生成器（MIT 开源）。|
 
 
 
@@ -402,6 +411,8 @@
 | [Freepost](https://freepost.io/) | AI 社媒运营助手：一次对话为小红书、抖音、X、Instagram 等 22 个国内外平台分别起草，你审核后统一排期发布；目前已开通发布的有小红书、抖音、Instagram、X 等 20 个平台，Pinterest 和 Reddit 可先存草稿；账号在平台自己的页面登录、不保存密码；免费版无需信用卡，付费版 39 元/月起。|
 | [Doodle to Art](https://doodletoart.site/zh/tools/magic) | 每个登录账号可免费画一张草图，生成插画并下载无额外水印的原图。做一张配图有时已经想好了元素的位置，比如要把帆船放在画面的左下角；在浏览器里用画布摆好位置、选画风和比例即可生成，无需靠文字反复描述构图。生成失败会保留免费次数，后续成功生图使用预付积分。|
 | [微信指数研究工作室](https://wxindex.pages.dev/) | 做公众号选题时，把“骑行路线”“骑行装备”等候选词粘贴到页面，先去重，再到微信里逐词核对。可以分别记录“有读数”“未收录”“暂无数据”和“入口或网络异常”，下载 CSV，下一次再导回继续核对。这样复盘时能分清哪些词确实查过，哪些词只是当时没查到。|
+| [合幕改版清单](https://lengzhan-tools.lolouloudyloudy.chatgpt.site/) | 视频重剪后，在本机比较两版 SRT 或 VTT，把数字改动、台词增删和拆合句标出来。只调过时间的单独列出。可将需要复核的内容和新旧时码导出为 CSV。免登录，字幕不上传。|
+| [MaxGrowth](https://maxgrowth.ai/services/geo.html) | 面向出海品牌与 B2B/消费电子/游戏团队的 GEO（AI 搜索优化）与海外社区营销服务，提供 MaxGrowth Answers 免费免登录诊断与每周 6 大 AI 引擎（ChatGPT、Perplexity、Gemini、豆包、千问、DeepSeek）品牌提及与引用监测（首月 1 站免费免绑卡，公开透明定价）。|
 
 
 ## 在线工具
@@ -454,8 +465,17 @@
 | [apichensi 沉思工具站](https://www.apichensi.xyz/) | 138 个免费在线工具（开发工具、数据处理、图片处理、日常工具、绘图白板），纯前端在浏览器本地运行，免登录，数据不上传。站长个人维护，持续更新。|
 | [VGift.us](https://vgift.us/fmQMpw9RqA/?utm_source=linktre_tools&utm_medium=community&utm_campaign=china_newyear_2027) | 收件人点开链接，就能在浏览器里拆开红色信封，看到祝福和照片。贺卡里有入口可以做一张自己的，发给家人或朋友。免费使用，收件人无需安装 App。|
 | [轻点工具箱的 JSON 差异对比](https://qdcto.com/pages/json_compare.html) | JSON 差异对比允许在左右两栏粘贴接口返回值，查看新增、删除和修改的字段。适合联调时比较测试与生产环境的两份样本。中文界面，免费使用。|
+| [头程运费分摊计算器](https://dapetpet.github.io/skillpay-free-tools/freight-allocation/) | 适合多种货物拼一票出运、需要算出每件头程运费的卖家。填整票人民币运费、各行件数以及整行体积或重量，切换两种分摊方式即可对比。计算按分找平，结果可导出 XLSX。|
+| [LumiFortune](https://lumifortune.com/zh-CN) | 提供八字、塔罗、紫微斗数和星座内容，支持简繁中文、韩语、日语和英语。2027 丁未年运势、日柱角色测试和印度占星月亮星座计算免费，无需注册；万年历排盘、今日运势和 AI 解梦需要登录。|
+| [Vaneform](https://vaneform.com/) | Vaneform 提供网站月访问量估算、流量来源和主要访问国家查询。已有报告可直接查看，访客每天可主动查询 3 次。|
+| [PixelArtHive](https://pixelarthive.com/) | 把普通图片转成像素画，也可以按倍数或指定尺寸放大像素画和游戏精灵图。制作动效时，还能把 GIF 拆成透明 PNG 精灵图，方便导入游戏引擎。工具免费使用，无需注册，图片在浏览器本地处理。|
+| [IGDataHub](https://igdatahub.com/) | 免费查询任意公开 Instagram 账号的粉丝数、关注数和互动率，适合做海外达人筛选。|
 
+## 在线游戏🎮
 
+| 站点 | 简介 |
+| --- | --- |
+| [Ant Games](https://antgames.ai/) | 总部位于新加坡的免费浏览器游戏站点，无需下载即可在网页中直接游玩.|
 
 ## 跨境电商
 
@@ -480,6 +500,8 @@
 | [海拔众筹首批发货核对](https://hbgsc.com/guides/kickstarter-first-batch-check/#reconcile-first-batch) | 给准备向美国支持者交付实物的众筹团队使用。输入同一批次的订单数和各环节累计数量，可查出待放行、待拣配、待交运以及暂缓的单量，也可下载空白 Excel 核对表。网页工具免费、无需登录，不用填写姓名、地址或订单号。|
 | [交付核对台](https://m8500321.github.io/delivery-evidence-check/) | 适合代运营或独立站团队在周报交付、商品页上架前核对。把每条拟交付内容对应到规格、客户确认单或付款记录，标记来源冲突、缺失证据和下一步，再导出 TSV 交给同事复核。|
 | [Poptin MCP](https://github.com/Poptin-LTD/Poptin-MCP) | Poptin MCP 可帮助独立站运营者通过 AI 助手起草营销邮件、按条件筛选受众，并比较现有弹窗和表单的转化表现。营销邮件可先预览和审核，确认后再发送或定时发送。|
+| [AntiDetect Rank](https://bestantidetectbrowser.com/) | 英文指纹浏览器（antidetect browser）比较目录，对比 67 款产品的功能、价格、API/RPA 与数据导出，供跨境电商、社媒营销和多账号运营团队选型参考。比较内容基于各厂商公开文档，不是实测；部分 Visit 链接可能产生联盟佣金，站内已披露。|
+| [BayDL](https://baydl.com/) | Chrome 和 Edge 扩展程序：保存任意 eBay 商品刊登的全尺寸照片和 MP4 视频，导出带 AI 情感分析的反馈，并为其 SEO 评分。|
 
 ## Android应用
 
@@ -504,12 +526,14 @@
 | [PDF极速转换工具](http://xiaogongju68.cn/) | 在 Windows 本地处理日常 PDF 工作：转换、合并、压缩等，全部本地处理、不上传文件。免费试用处理每个文件的前 3 页。。|
 | [音频转文字](http://xiaogongju68.cn/) | 在 Windows 本地把录音、会议和课程音频转成文字，不上传文件。免费试用转写每个文件的前 2 分钟；歌曲可生成带时间的 SRT 歌词字幕。|
 | [订单表合并器](https://xiaostarfire.com/creators/chenchen-tools/products/excel-order-merge/) | 在本机合并多份 Excel 订单表，按订单号和 SKU 去重。同一商品在两份表里的金额不一致时，单列两笔金额、来源文件和行号，方便回查。¥9.90 一次购买。|
+| [InvisiCopilot 隐翼](https://invisicopilot.com/) | 桌面 AI 面试助手。练习项目介绍时，可以把要点写在本地便签里，让同伴用英语追问，再对照双方的转写记录找出漏答的部分。|
 
 ## Mac桌面应用
 
 | 站点 | 简介 |
 | --- | --- |
 | [Ebb](https://ebbapp.top) | [Ebb 把你的 Mac 一整天的处理器、内存、网络和能耗记在一个时间环上。哪里忙了、是谁、该不该管，往回拖一下就知道]。|
+| [InvisiCopilot 隐翼](https://invisicopilot.com/) | 桌面 AI 面试助手。练习项目介绍时，可以把要点写在本地便签里，让同伴用英语追问，再对照双方的转写记录找出漏答的部分。|
 
 
 
