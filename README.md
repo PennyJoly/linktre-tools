@@ -386,7 +386,7 @@
 | [TheoremOS 的 Lean 4 证明检查练习](https://github.com/HuggingMath/theorem-os) | TheoremOS 给想学 Lean 4 的开发者做了一个免登录练习。打开中文页面后，可以沿着两条自然数加零命题，看第一条怎样通过，第二条报什么错，再用 Nat.zero_add 修复并查看对两条原命题的验收结果。练习使用预设候选，适合第一次看 Lean 报错的人。|
 | [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | 这个免费插件面向网站开发者和维护者。它在 Claude Code 中检查抓取、索引、损坏链接和内部链接，也可以生成结构化数据。插件能根据公开信号评估 AI 搜索可见性，并说明判断依据和局限。|
 | [Hanzilla Local-First B2B Tools](https://github.com/hanzili/local-first-b2b-tools) | 面向小微企业、财务顾问与出海独立开发者的本地优先浏览器工具集。|
-| [Knovum](https://github.com/madebyzan/knovum) | 收录文案可以直接用这一句。把 PDF、Word、图片、音频丢进一个 Space，转写、OCR、说话人分离与向量索引全在本机跑，问答结果逐句标出处并可跳回原文，内置只监听 127.0.0.1 的 MCP 服务供外部 Agent 连接，界面含简中在内共 11 种语言。|
+| [Knovum](https://github.com/madebyzan/knovum) | 把 PDF、Word、图片、音频丢进一个 Space，转写、OCR、说话人分离与向量索引全在本机跑，问答结果逐句标出处并可跳回原文，内置只监听 127.0.0.1 的 MCP 服务供外部 Agent 连接，界面含简中在内共 11 种语言。转写、OCR 和索引确实都在本机跑，但问答要用户自己配模型，接云端模型时那道问题需要的段落会发过去，正式构建还默认每天发一次匿名启动统计，可以在 设置 → About 里关掉。内置的 MCP 服务从 v0.6.0（12 月 11 日）起随正式版发布，当前版本 v0.6.1，不再是只有源码里才有的能力。|
 | [AutoHorse](https://autohorse.top/) | 免登录 2026 GitHub 年度开源凭条、README 动态 SVG 卡片与 13 款离线开发者工具。用 30 秒测算你今年的真实自动化段位，或输入 GitHub ID 生成可嵌入主页的战力工单徽章。下方收录 36 个经过实战检验的零成本工具与脱水指令。|
 | [InvoiceMerge](https://dreamt-deer-waking-fish.github.io/invoice-merge/) | 发票合合 InvoiceMerge — 纯本地零上传电子发票 A4 排版合并打印 & 报销台账导出工具（MIT 开源免费）。|
 | [账单体检官 2026](https://dreamt-deer-waking-fish.github.io/billwrapped-2026/) | 账单体检官 2026 (BillWrapped 2026) — 100% 浏览器本地零上传合并微信/支付宝年度账单，3 秒生成 9:16 消费人格体检长图（MIT 开源）。|
