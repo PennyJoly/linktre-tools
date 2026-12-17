@@ -35,22 +35,15 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [Ant Games](https://antgames.ai/) | 总部位于新加坡的免费浏览器游戏站点，无需下载即可在网页中直接游玩.|
-| [SciPlot Studio](https://dreamt-deer-waking-fish.github.io/sciplot-studio/) | 免费在线顶刊科研绘图规范配色、中英宋体+Times 混排与 600 DPI Python 源码生成器（MIT 开源）。|
-| [SeedTopic](https://seedtopic.com/home) | 面向独立开发者、出海 SaaS/AI 产品与跨境电商的自助 Reddit 营销与版规预检平台，发帖前自动检查目标 Subreddit 版规、Flair 与报价，提供独立登出态公网可见性核验与 48 小时删帖自动退分，按次积分无订阅。|
-| [Vaneform](https://vaneform.com/) | Vaneform 提供网站月访问量估算、流量来源和主要访问国家查询。已有报告可直接查看，访客每天可主动查询 3 次。|
-| [PixelArtHive](https://pixelarthive.com/) | 把普通图片转成像素画，也可以按倍数或指定尺寸放大像素画和游戏精灵图。制作动效时，还能把 GIF 拆成透明 PNG 精灵图，方便导入游戏引擎。工具免费使用，无需注册，图片在浏览器本地处理。|
-| [LumiFortune](https://lumifortune.com/zh-CN) | 提供八字、塔罗、紫微斗数和星座内容，支持简繁中文、韩语、日语和英语。2027 丁未年运势、日柱角色测试和印度占星月亮星座计算免费，无需注册；万年历排盘、今日运势和 AI 解梦需要登录。|
-| [gh-pull](https://github.com/shiqicao/gh-pull) | 同时审几个相互依赖的 PR 时，可以先在 gh-pull 的本地浏览器面板里看清哪个是基础 PR，再沿依赖关系逐个审查。每个 PR 旁边会显示 CI 状态，以及已解决的讨论数和讨论总数。跨仓库维护项目时，也可以把常用的 GitHub 搜索保存下来，按仓库分组查看待审 PR。|
-| [BayDL](https://baydl.com/) | Chrome 和 Edge 扩展程序：保存任意 eBay 商品刊登的全尺寸照片和 MP4 视频，导出带 AI 情感分析的反馈，并为其 SEO 评分。|
-| [Agenterm](https://github.com/Heming9/agenterm) | 用已有 AI Agent 临时帮同事查另一台电脑的启动日志。对方运行一条邀请命令即可下载并启动 Rust CLI，在客户端确认授权后才建立连接。|
-| [AntiDetect Rank](https://bestantidetectbrowser.com/) | 英文指纹浏览器（antidetect browser）比较目录，对比 67 款产品的功能、价格、API/RPA 与数据导出，供跨境电商、社媒营销和多账号运营团队选型参考。比较内容基于各厂商公开文档，不是实测；部分 Visit 链接可能产生联盟佣金，站内已披露。|
-| [MaxGrowth](https://maxgrowth.ai/services/geo.html) | 面向出海品牌与 B2B/消费电子/游戏团队的 GEO（AI 搜索优化）与海外社区营销服务，提供 MaxGrowth Answers 免费免登录诊断与每周 6 大 AI 引擎（ChatGPT、Perplexity、Gemini、豆包、千问、DeepSeek）品牌提及与引用监测（首月 1 站免费免绑卡，公开透明定价）。|
-| [合幕改版清单](https://lengzhan-tools.lolouloudyloudy.chatgpt.site/) | 视频重剪后，在本机比较两版 SRT 或 VTT，把数字改动、台词增删和拆合句标出来。只调过时间的单独列出。可将需要复核的内容和新旧时码导出为 CSV。免登录，字幕不上传。|
-| [InvisiCopilot 隐翼](https://invisicopilot.com/) | 桌面 AI 面试助手。练习项目介绍时，可以把要点写在本地便签里，让同伴用英语追问，再对照双方的转写记录找出漏答的部分。|
-| [头程运费分摊计算器](https://dapetpet.github.io/skillpay-free-tools/freight-allocation/) | 适合多种货物拼一票出运、需要算出每件头程运费的卖家。填整票人民币运费、各行件数以及整行体积或重量，切换两种分摊方式即可对比。计算按分找平，结果可导出 XLSX。|
-| [IGDataHub](https://igdatahub.com/) | 免费查询任意公开 Instagram 账号的粉丝数、关注数和互动率，适合做海外达人筛选。|
-| [Cove](https://github.com/murongg/cove) | 轻量级纯 Go 原生桌面工作区，在隔离的 Git Worktree 中并行运行与审查多个 AI 编程 Agent。|
+| [vivyTV](https://vivyv.com) | 自己做的一个看番小站，不打广告，没弹窗，打开就能看。|
+| [Anagnoraxis 网络检测](https://net.anagnoraxis.com/) | 有时同一台电脑连 Wi-Fi 打不开某个页面，切到手机热点又能用。报障前可以先在两种网络下各做一次快速检查，比较四个站点各自看到的出口，再看五次 HTTPS 响应采样有没有明显波动。需要时再选择 DNS 查询、IPv4 和 IPv6 对照，缩小排查范围。|
+| [Hang a Masterpiece](https://hangamasterpiece.com/) | 上传一张墙面照片，AI 助手 Alba 会识别家具和配色、测量墙面空余空间，推荐公有领域名画以及尺寸、画框和按比例绘制的组合挂画布局，并在你自己的墙上透视预览；没有照片也能用，回答几个问题或向 Alba 描述需求即可。|
+| [SkillHubs](https://skillhubs.cc) | SkillHubs 是面向各行业、各职业的 AI 工作流集合站，收录结构化的 Markdown Skill，教 Claude Code、Cursor、ChatGPT 等 AI Agent 完成具体任务。|
+| [Hearl](https://hearl.org/) | 监听 X、Reddit、HN 的产品讨论并跟进到闭环：AI 判断是否相关、是否需要回复和紧急程度，每条对话可指定负责人和截止时间，有免费版，代码 MIT 开源。|
+| [Inplain](https://inplain.app) | 把 AI 输出变成可编辑、可分享链接的报告与 PPT；支持导出 PPTX、DOCX、XLSX、PDF，CLI 和 MCP server 开源。|
+| [Web2MD](https://web2md.org) | 一键把网页转成干净 Markdown 的 AI 浏览器插件，可发送到 ChatGPT、Claude 等或保存到 Obsidian，支持 Chrome 和 Firefox，免费版每天 3 次。|
+| [ChatTable](https://github.com/Garyxie-ing/chattable) | 把 GPT、DeepSeek、Claude 等多个 AI 拉上同一张桌子群聊讨论，开完会出结果（会议模式 + 自动纪要/投票）。|
+| [iAgent](https://ai.iagent.dev/) | 为 Codex 和 Claude Code 提供 API 接入，可用 CC Switch 导入配置，按模型与令牌核对请求用量和扣费。|
 
 
 
@@ -61,7 +54,7 @@
 
 | 站点 | 简介 |
 | --- | --- |
-
+ [SkillHubs](https://skillhubs.cc) | SkillHubs 是面向各行业、各职业的 AI 工作流集合站，收录结构化的 Markdown Skill，教 Claude Code、Cursor、ChatGPT 等 AI Agent 完成具体任务。|
 
 
 
@@ -148,6 +141,9 @@
 | [Super Agent](https://super-agent.team/) | 常驻在线的 AI 智能体，在所有电脑上调度 Claude Code 或 Codex 干活，可从网页、手机、微信、Telegram 发需求，只在需要审批时问你 。|
 | [BeardStyles](https://beardstyles.org/) | BeardStyles 用自拍照预览不同的胡须、八字胡造型。用户选定款式后可以看看它在自己脸上的效果，适合在留胡须、修剪或和理发师沟通之前使用。还提供一个单独的脸型问答，不上传照片也能先筛选造型.|
 | [Cove](https://github.com/murongg/cove) | 轻量级纯 Go 原生桌面工作区，在隔离的 Git Worktree 中并行运行与审查多个 AI 编程 Agent。|
+| [iAgent](https://ai.iagent.dev/) | 为 Codex 和 Claude Code 提供 API 接入，可用 CC Switch 导入配置，按模型与令牌核对请求用量和扣费。|
+| [Hang a Masterpiece](https://hangamasterpiece.com/) | 上传一张墙面照片，AI 助手 Alba 会识别家具和配色、测量墙面空余空间，推荐公有领域名画以及尺寸、画框和按比例绘制的组合挂画布局，并在你自己的墙上透视预览；没有照片也能用，回答几个问题或向 Alba 描述需求即可。|
+
 
 
 
@@ -202,7 +198,9 @@
 | [红鸦 AI](https://hy.ithinkai.cn) | 帮助运营人员把选题和商品实拍图做成小红书图文。以一组商品照片为例，可以先生成标题、正文和每页拍什么的大纲，再逐页指定使用哪张素材，确认后批量生成配图。成稿可检查敏感词，也可以交给发布插件带入平台编辑器。|
 | [书童 Pagekin](https://github.com/EthanYoQ/Pagekin) | Pagekin 是面向长篇小说作者的开源桌面应用，支持 Windows 和 macOS。作者可以在一个工程里维护大纲、人物和章节，按章制定写作计划，并在前文改动后参考相关上下文修改后续章节。中文实录用独立样例《灰灯客栈》展示了这套流程。|
 | [TipKay](https://www.tipkay.com/) | TipKay 企业版，给新媒体和电商团队共用的 AI 员工，带着同一份品牌资料准备文案、图文和视频脚本。支持 Windows、macOS。创建企业免费，不收席位费，AI 使用按量计费。|
-| [CrestGeo](https://crestgeo.com) | 帮你检查中文 AI 助手会怎么谈一家店或一个品牌：先看分数，完整报告看豆包、DeepSeek、Kimi 等真实回答。只做白帽建议，不承诺收录或排名。|
+| [CrestGeo](https://crestgeo.com) | 帮你检查中文 AI 助手会怎么谈一家店或一个品牌：先看分数，完整报告看豆包、DeepSeek、Kimi 等真实回答。只做白帽建议，不承诺收录或排名。
+| [Web2MD](https://web2md.org) | 一键把网页转成干净 Markdown 的 AI 浏览器插件，可发送到 ChatGPT、Claude 等或保存到 Obsidian，支持 Chrome 和 Firefox，免费版每天 3 次。|
+| [Inplain](https://inplain.app) | 把 AI 输出变成可编辑、可分享链接的报告与 PPT；支持导出 PPTX、DOCX、XLSX、PDF，CLI 和 MCP server 开源。|
 
 ## 独立开发出海--支付工具
 
@@ -393,7 +391,8 @@
 | [Agenterm](https://github.com/Heming9/agenterm) | 用已有 AI Agent 临时帮同事查另一台电脑的启动日志。对方运行一条邀请命令即可下载并启动 Rust CLI，在客户端确认授权后才建立连接。|
 | [gh-pull](https://github.com/shiqicao/gh-pull) | 同时审几个相互依赖的 PR 时，可以先在 gh-pull 的本地浏览器面板里看清哪个是基础 PR，再沿依赖关系逐个审查。每个 PR 旁边会显示 CI 状态，以及已解决的讨论数和讨论总数。跨仓库维护项目时，也可以把常用的 GitHub 搜索保存下来，按仓库分组查看待审 PR。|
 | [SciPlot Studio](https://dreamt-deer-waking-fish.github.io/sciplot-studio/) | 免费在线顶刊科研绘图规范配色、中英宋体+Times 混排与 600 DPI Python 源码生成器（MIT 开源）。|
-
+| [ChatTable](https://github.com/Garyxie-ing/chattable) | 把 GPT、DeepSeek、Claude 等多个 AI 拉上同一张桌子群聊讨论，开完会出结果（会议模式 + 自动纪要/投票）。|
+| [Hearl](https://hearl.org/) | 监听 X、Reddit、HN 的产品讨论并跟进到闭环：AI 判断是否相关、是否需要回复和紧急程度，每条对话可指定负责人和截止时间，有免费版，代码 MIT 开源。|
 
 
 ## 媒体运营
@@ -470,6 +469,8 @@
 | [Vaneform](https://vaneform.com/) | Vaneform 提供网站月访问量估算、流量来源和主要访问国家查询。已有报告可直接查看，访客每天可主动查询 3 次。|
 | [PixelArtHive](https://pixelarthive.com/) | 把普通图片转成像素画，也可以按倍数或指定尺寸放大像素画和游戏精灵图。制作动效时，还能把 GIF 拆成透明 PNG 精灵图，方便导入游戏引擎。工具免费使用，无需注册，图片在浏览器本地处理。|
 | [IGDataHub](https://igdatahub.com/) | 免费查询任意公开 Instagram 账号的粉丝数、关注数和互动率，适合做海外达人筛选。|
+| [Anagnoraxis 网络检测](https://net.anagnoraxis.com/) | 有时同一台电脑连 Wi-Fi 打不开某个页面，切到手机热点又能用。报障前可以先在两种网络下各做一次快速检查，比较四个站点各自看到的出口，再看五次 HTTPS 响应采样有没有明显波动。需要时再选择 DNS 查询、IPv4 和 IPv6 对照，缩小排查范围。|
+| [vivyTV](https://vivyv.com) | 自己做的一个看番小站，不打广告，没弹窗，打开就能看。|
 
 ## 在线游戏🎮
 
