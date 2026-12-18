@@ -35,16 +35,16 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [vivyTV](https://vivyv.com) | 自己做的一个看番小站，不打广告，没弹窗，打开就能看。|
-| [Anagnoraxis 网络检测](https://net.anagnoraxis.com/) | 有时同一台电脑连 Wi-Fi 打不开某个页面，切到手机热点又能用。报障前可以先在两种网络下各做一次快速检查，比较四个站点各自看到的出口，再看五次 HTTPS 响应采样有没有明显波动。需要时再选择 DNS 查询、IPv4 和 IPv6 对照，缩小排查范围。|
-| [Hang a Masterpiece](https://hangamasterpiece.com/) | 上传一张墙面照片，AI 助手 Alba 会识别家具和配色、测量墙面空余空间，推荐公有领域名画以及尺寸、画框和按比例绘制的组合挂画布局，并在你自己的墙上透视预览；没有照片也能用，回答几个问题或向 Alba 描述需求即可。|
-| [SkillHubs](https://skillhubs.cc) | SkillHubs 是面向各行业、各职业的 AI 工作流集合站，收录结构化的 Markdown Skill，教 Claude Code、Cursor、ChatGPT 等 AI Agent 完成具体任务。|
-| [Hearl](https://hearl.org/) | 监听 X、Reddit、HN 的产品讨论并跟进到闭环：AI 判断是否相关、是否需要回复和紧急程度，每条对话可指定负责人和截止时间，有免费版，代码 MIT 开源。|
-| [Inplain](https://inplain.app) | 把 AI 输出变成可编辑、可分享链接的报告与 PPT；支持导出 PPTX、DOCX、XLSX、PDF，CLI 和 MCP server 开源。|
-| [Web2MD](https://web2md.org) | 一键把网页转成干净 Markdown 的 AI 浏览器插件，可发送到 ChatGPT、Claude 等或保存到 Obsidian，支持 Chrome 和 Firefox，免费版每天 3 次。|
-| [ChatTable](https://github.com/Garyxie-ing/chattable) | 把 GPT、DeepSeek、Claude 等多个 AI 拉上同一张桌子群聊讨论，开完会出结果（会议模式 + 自动纪要/投票）。|
-| [iAgent](https://ai.iagent.dev/) | 为 Codex 和 Claude Code 提供 API 接入，可用 CC Switch 导入配置，按模型与令牌核对请求用量和扣费。|
-
+| [以色列HS编码关税查询](https://siteflys.com/store/zh/free-tools/hs-duty-lookup.html?utm_source=github-linktre-tools) | 发货到以色列前，输入HS编码即可查看以色列关税和购买税，数据实时来自以色列政府开放数据（data.gov.il），可带入到岸成本计算器估算CIF、关税和18%增值税。浏览器本地运行，免注册，不上传数据，结果仅供参考。|
+| [First Sale Arena](https://d349gmtlk3a606.cloudfront.net/five.html?lang=zh&src=linktre&demo=dev&plan=1) | 适合独立开发者录产品演示前用的小工具，先盲测两句产品开场，再用四个镜头拍完 30 秒演示。选 A、B，或者都划走。免费测试两句产品开场，不用注册。|
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 开源 15 语言医疗健康知识目录、5 套临床/营养 SKILL.md 智能体技能（适配 Claude Code/Cursor/Codex）、41 款浏览器本地隐私计算器，以及免鉴权只读 Remote MCP 服务（https://healthvietnam.com/mcp）。|
+| [字幕核对台](https://srt-review-desk.supcon-fde-9613.chatgpt.site/) | 在浏览器本地对照原文和译文 SRT，按时间码标出数字、单位、专名差异和未配对的字幕。适合做双语产品演示、教程和短视频的创作者。|
+| [猛男相册](https://www.escapinggravity.ltd/machoroll/) | 旅行拍了十几张同一片日落，留哪张？猛男相册 MachoRoll 帮你在本机选片、自动裁切，保存后可选择清理备选。一次最多 100 张，支持 iPhone、iPad、Mac 和 Android。|
+| [Piⁿ](https://github.com/zhexusun10/Pi-n) | 基于 Pi 的本地 AI 编程工作台。修 bug 时在对话旁看代码差异，拉开底部终端就能复跑测试。切到 Compile 后，多个 Pi 可以并行开发接口、页面和后台任务。|
+| [白日梦想家 Story](https://hidaydream.com/?from=linktre) | 写下人物关系和故事开头，自己决定主角的行动，让 AI 接着写其他人的反应，随时存档，换设备也能继续。|
+| [Seoul Shelf](https://seoulshelf-tools.pages.dev/?lang=cn) | 韩国自由行行程规划：AI / 随机 / 自己排三种用法，8 个城市现成路线，按天行程板含每站时间、交通时间与车费、天气、预估花费，7 种语言，免费免注册。|
+| [TripShelf](https://tripshelf.pages.dev/?lang=zh-CN) | 14 个国家的一页式行程规划：每国 5 个据点，3–14 天推荐行程，酒店每晚价格估算，最佳旅行月份，免费免注册。|
+| [IAP Break-Even](https://dot1226.github.io/iap-break-even/payback/zh/) | 输入 App 的安装成本、订阅定价、转化率、流失率和商店回款周期，对照单月盈利与现金回本的时间，估算资金缺口。适合开发者在定价、立项和加大投放前做预算。|
 
 
 
@@ -55,6 +55,7 @@
 | 站点 | 简介 |
 | --- | --- |
  [SkillHubs](https://skillhubs.cc) | SkillHubs 是面向各行业、各职业的 AI 工作流集合站，收录结构化的 Markdown Skill，教 Claude Code、Cursor、ChatGPT 等 AI Agent 完成具体任务。|
+ | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 开源 15 语言医疗健康知识目录、5 套临床/营养 SKILL.md 智能体技能（适配 Claude Code/Cursor/Codex）、41 款浏览器本地隐私计算器，以及免鉴权只读 Remote MCP 服务。|
 
 
 
@@ -201,6 +202,8 @@
 | [CrestGeo](https://crestgeo.com) | 帮你检查中文 AI 助手会怎么谈一家店或一个品牌：先看分数，完整报告看豆包、DeepSeek、Kimi 等真实回答。只做白帽建议，不承诺收录或排名。
 | [Web2MD](https://web2md.org) | 一键把网页转成干净 Markdown 的 AI 浏览器插件，可发送到 ChatGPT、Claude 等或保存到 Obsidian，支持 Chrome 和 Firefox，免费版每天 3 次。|
 | [Inplain](https://inplain.app) | 把 AI 输出变成可编辑、可分享链接的报告与 PPT；支持导出 PPTX、DOCX、XLSX、PDF，CLI 和 MCP server 开源。|
+| [白日梦想家 Story](https://hidaydream.com/?from=linktre) | 写下人物关系和故事开头，自己决定主角的行动，让 AI 接着写其他人的反应，随时存档，换设备也能继续。|
+| [Piⁿ](https://github.com/zhexusun10/Pi-n) | 基于 Pi 的本地 AI 编程工作台。修 bug 时在对话旁看代码差异，拉开底部终端就能复跑测试。切到 Compile 后，多个 Pi 可以并行开发接口、页面和后台任务。|
 
 ## 独立开发出海--支付工具
 
@@ -412,6 +415,8 @@
 | [微信指数研究工作室](https://wxindex.pages.dev/) | 做公众号选题时，把“骑行路线”“骑行装备”等候选词粘贴到页面，先去重，再到微信里逐词核对。可以分别记录“有读数”“未收录”“暂无数据”和“入口或网络异常”，下载 CSV，下一次再导回继续核对。这样复盘时能分清哪些词确实查过，哪些词只是当时没查到。|
 | [合幕改版清单](https://lengzhan-tools.lolouloudyloudy.chatgpt.site/) | 视频重剪后，在本机比较两版 SRT 或 VTT，把数字改动、台词增删和拆合句标出来。只调过时间的单独列出。可将需要复核的内容和新旧时码导出为 CSV。免登录，字幕不上传。|
 | [MaxGrowth](https://maxgrowth.ai/services/geo.html) | 面向出海品牌与 B2B/消费电子/游戏团队的 GEO（AI 搜索优化）与海外社区营销服务，提供 MaxGrowth Answers 免费免登录诊断与每周 6 大 AI 引擎（ChatGPT、Perplexity、Gemini、豆包、千问、DeepSeek）品牌提及与引用监测（首月 1 站免费免绑卡，公开透明定价）。|
+| [字幕核对台](https://srt-review-desk.supcon-fde-9613.chatgpt.site/) | 在浏览器本地对照原文和译文 SRT，按时间码标出数字、单位、专名差异和未配对的字幕。适合做双语产品演示、教程和短视频的创作者。|
+| [First Sale Arena](https://d349gmtlk3a606.cloudfront.net/five.html?lang=zh&src=linktre&demo=dev&plan=1) | 适合独立开发者录产品演示前用的小工具，先盲测两句产品开场，再用四个镜头拍完 30 秒演示。选 A、B，或者都划走。免费测试两句产品开场，不用注册。|
 
 
 ## 在线工具
@@ -471,6 +476,9 @@
 | [IGDataHub](https://igdatahub.com/) | 免费查询任意公开 Instagram 账号的粉丝数、关注数和互动率，适合做海外达人筛选。|
 | [Anagnoraxis 网络检测](https://net.anagnoraxis.com/) | 有时同一台电脑连 Wi-Fi 打不开某个页面，切到手机热点又能用。报障前可以先在两种网络下各做一次快速检查，比较四个站点各自看到的出口，再看五次 HTTPS 响应采样有没有明显波动。需要时再选择 DNS 查询、IPv4 和 IPv6 对照，缩小排查范围。|
 | [vivyTV](https://vivyv.com) | 自己做的一个看番小站，不打广告，没弹窗，打开就能看。|
+| [IAP Break-Even](https://dot1226.github.io/iap-break-even/payback/zh/) | 输入 App 的安装成本、订阅定价、转化率、流失率和商店回款周期，对照单月盈利与现金回本的时间，估算资金缺口。适合开发者在定价、立项和加大投放前做预算。|
+| [Seoul Shelf](https://seoulshelf-tools.pages.dev/?lang=cn) | 韩国自由行行程规划：AI / 随机 / 自己排三种用法，8 个城市现成路线，按天行程板含每站时间、交通时间与车费、天气、预估花费，7 种语言，免费免注册。|
+| [TripShelf](https://tripshelf.pages.dev/?lang=zh-CN) | 14 个国家的一页式行程规划：每国 5 个据点，3–14 天推荐行程，酒店每晚价格估算，最佳旅行月份，免费免注册。|
 
 ## 在线游戏🎮
 
@@ -503,6 +511,7 @@
 | [Poptin MCP](https://github.com/Poptin-LTD/Poptin-MCP) | Poptin MCP 可帮助独立站运营者通过 AI 助手起草营销邮件、按条件筛选受众，并比较现有弹窗和表单的转化表现。营销邮件可先预览和审核，确认后再发送或定时发送。|
 | [AntiDetect Rank](https://bestantidetectbrowser.com/) | 英文指纹浏览器（antidetect browser）比较目录，对比 67 款产品的功能、价格、API/RPA 与数据导出，供跨境电商、社媒营销和多账号运营团队选型参考。比较内容基于各厂商公开文档，不是实测；部分 Visit 链接可能产生联盟佣金，站内已披露。|
 | [BayDL](https://baydl.com/) | Chrome 和 Edge 扩展程序：保存任意 eBay 商品刊登的全尺寸照片和 MP4 视频，导出带 AI 情感分析的反馈，并为其 SEO 评分。|
+| [以色列HS编码关税查询](https://siteflys.com/store/zh/free-tools/hs-duty-lookup.html?utm_source=github-linktre-tools) | 发货到以色列前，输入HS编码即可查看以色列关税和购买税，数据实时来自以色列政府开放数据（data.gov.il），可带入到岸成本计算器估算CIF、关税和18%增值税。浏览器本地运行，免注册，不上传数据，结果仅供参考。|
 
 ## Android应用
 
@@ -510,6 +519,7 @@
 | --- | --- |
 | [LiveBridge](https://play.google.com/store/apps/details?id=local.livebridge.free) | 看外语产品演示或直播时，兼容的播放器如果没有现成字幕，LiveBridge 可以识别正在播放的语音并叠加翻译。遇到陌生的术语，也可以对照刚刚识别出的原文。需要 Android 11 及以上、网络连接，以及允许捕获音频的应用；识别结果和延迟会因环境而异。可免费下载，有自选激励广告和应用内购买。|
 | [4TEEN Wallet](https://4teen.me/app) | 面向 iPhone、iPad 和 Android 的 TRON 自托管钱包。用户可以创建或导入用于签名的钱包、管理 TRX 和支持的 TRC-20 资产，也可以添加只读地址查看余额和交易记录。应用支持扫码填写收款地址，并在签名前展示转账确认信息。|
+| [猛男相册](https://play.google.com/store/apps/details?id=ltd.escapinggravity.stillframe&referrer=utm_source%3Dlinktre%26utm_medium%3Dreferral%26utm_campaign%3Dmr1219) | 旅行拍了十几张同一片日落，留哪张？猛男相册 MachoRoll 帮你在本机选片、自动裁切，保存后可选择清理备选。一次最多 100 张，支持 iPhone、iPad、Mac 和 Android。|
 
 
 ## Ios应用
@@ -518,6 +528,7 @@
 | --- | --- |
 | [Telo Health by BlynkAI](https://telo.blynkai.app/zh/) | Telo 从 Apple 健康同步用户选择共享的睡眠、心率变异性（HRV）和运动记录，用于查看每日状态和回顾健康日志。用户也可以通过 OAuth 授权兼容的 AI 助手，查询已同步的记录，并在 Telo 中撤销授权。|
 | [4TEEN Wallet](https://4teen.me/app) | 面向 iPhone、iPad 和 Android 的 TRON 自托管钱包。用户可以创建或导入用于签名的钱包、管理 TRX 和支持的 TRC-20 资产，也可以添加只读地址查看余额和交易记录。应用支持扫码填写收款地址，并在签名前展示转账确认信息。|
+| [猛男相册](https://apps.apple.com/cn/app/%E7%8C%9B%E7%94%B7%E7%9B%B8%E5%86%8C/id6821314693) | 旅行拍了十几张同一片日落，留哪张？猛男相册 MachoRoll 帮你在本机选片、自动裁切，保存后可选择清理备选。一次最多 100 张，支持 iPhone、iPad、Mac 和 Android。|
 
 ## Windows桌面应用
 
