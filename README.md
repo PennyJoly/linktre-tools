@@ -42,6 +42,8 @@
 | [ChipRank](https://chiprank.mereith.com/) | 中文硬件天梯图。按型号或显存规格搜设备，对比 CPU、显卡或手机，支持填入到手价，也能让 AI 助手通过 MCP 查询。|
 | [AI Make Money · AI 副业对比工具](https://aimakemoney.io/zh/tools/compare-ai-methods?ids=profit-ai-shopify-profit-report,paid-ai-audit-brief&utm_source=linktretools&utm_medium=referral&utm_campaign=field_sharing) | 准备给小商家做第一笔 AI 服务时，可以从 23 个中文案例中挑两三个，并排看谁会买、交付什么、做样品要花多少钱，以及怎么验证结果。|
 | [Gold VM Manager](https://goldvmmanager.com/) | an open-source, free base that runs Claude Code inside isolated Apple Silicon VMs (anti-ban), plus XiaoC ($29 one-time buyout): a sub-agent that lets any agent system (Codex, DeepSeekHarness, etc.) dispatch work into the guest VMs by one sentence.|
+| [生日夜班车](https://birthday-nightbus.deed.page/) | 把三段共同回忆写成三张谜题车票，先发一张图给朋友猜三位票号，猜中再发第二张图揭晓联名生日信。|
+| [uimg](https://uimg.app/) | 在线AI图片工具站，支持文本或者图片生图、AI 滤镜等功能，每天都有免费额度，还可以签到获取额度。|
 
 
 
@@ -480,6 +482,8 @@
 | [Seoul Shelf](https://seoulshelf-tools.pages.dev/?lang=cn) | 韩国自由行行程规划：AI / 随机 / 自己排三种用法，8 个城市现成路线，按天行程板含每站时间、交通时间与车费、天气、预估花费，7 种语言，免费免注册。|
 | [TripShelf](https://tripshelf.pages.dev/?lang=zh-CN) | 14 个国家的一页式行程规划：每国 5 个据点，3–14 天推荐行程，酒店每晚价格估算，最佳旅行月份，免费免注册。|
 | [ChipRank](https://chiprank.mereith.com/) | 中文硬件天梯图。按型号或显存规格搜设备，对比 CPU、显卡或手机，支持填入到手价，也能让 AI 助手通过 MCP 查询。|
+| [生日夜班车](https://birthday-nightbus.deed.page/) | 把三段共同回忆写成三张谜题车票，先发一张图给朋友猜三位票号，猜中再发第二张图揭晓联名生日信。|
+| [uimg](https://uimg.app/) | 在线AI图片工具站，支持文本或者图片生图、AI 滤镜等功能，每天都有免费额度，还可以签到获取额度。|
 
 ## 在线游戏🎮
 
