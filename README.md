@@ -35,16 +35,13 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [以色列HS编码关税查询](https://siteflys.com/store/zh/free-tools/hs-duty-lookup.html?utm_source=github-linktre-tools) | 发货到以色列前，输入HS编码即可查看以色列关税和购买税，数据实时来自以色列政府开放数据（data.gov.il），可带入到岸成本计算器估算CIF、关税和18%增值税。浏览器本地运行，免注册，不上传数据，结果仅供参考。|
-| [First Sale Arena](https://d349gmtlk3a606.cloudfront.net/five.html?lang=zh&src=linktre&demo=dev&plan=1) | 适合独立开发者录产品演示前用的小工具，先盲测两句产品开场，再用四个镜头拍完 30 秒演示。选 A、B，或者都划走。免费测试两句产品开场，不用注册。|
-| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 开源 15 语言医疗健康知识目录、5 套临床/营养 SKILL.md 智能体技能（适配 Claude Code/Cursor/Codex）、41 款浏览器本地隐私计算器，以及免鉴权只读 Remote MCP 服务（https://healthvietnam.com/mcp）。|
-| [字幕核对台](https://srt-review-desk.supcon-fde-9613.chatgpt.site/) | 在浏览器本地对照原文和译文 SRT，按时间码标出数字、单位、专名差异和未配对的字幕。适合做双语产品演示、教程和短视频的创作者。|
-| [猛男相册](https://www.escapinggravity.ltd/machoroll/) | 旅行拍了十几张同一片日落，留哪张？猛男相册 MachoRoll 帮你在本机选片、自动裁切，保存后可选择清理备选。一次最多 100 张，支持 iPhone、iPad、Mac 和 Android。|
-| [Piⁿ](https://github.com/zhexusun10/Pi-n) | 基于 Pi 的本地 AI 编程工作台。修 bug 时在对话旁看代码差异，拉开底部终端就能复跑测试。切到 Compile 后，多个 Pi 可以并行开发接口、页面和后台任务。|
-| [白日梦想家 Story](https://hidaydream.com/?from=linktre) | 写下人物关系和故事开头，自己决定主角的行动，让 AI 接着写其他人的反应，随时存档，换设备也能继续。|
-| [Seoul Shelf](https://seoulshelf-tools.pages.dev/?lang=cn) | 韩国自由行行程规划：AI / 随机 / 自己排三种用法，8 个城市现成路线，按天行程板含每站时间、交通时间与车费、天气、预估花费，7 种语言，免费免注册。|
-| [TripShelf](https://tripshelf.pages.dev/?lang=zh-CN) | 14 个国家的一页式行程规划：每国 5 个据点，3–14 天推荐行程，酒店每晚价格估算，最佳旅行月份，免费免注册。|
-| [IAP Break-Even](https://dot1226.github.io/iap-break-even/payback/zh/) | 输入 App 的安装成本、订阅定价、转化率、流失率和商店回款周期，对照单月盈利与现金回本的时间，估算资金缺口。适合开发者在定价、立项和加大投放前做预算。|
+| [RowReceipt 退订核对](https://a88132100.github.io/RowReceipt/opt-out/#cn) | 把待发送和已退订的两份 CSV 放进浏览器，找出同一个邮箱在不同店铺重复出现的每一行，导出行号报告时不带邮箱。|
+| [CloudPhoneNav](https://cloudphonenav.com/) | Cloud phone comparison and navigation directory (not a cloud-phone vendor), listing features, platforms and published pricing of global cloud phone and hosted-device services for cross-border e-commerce, social media operations and mobile testing teams.|
+| [FeedMCP](https://feedmcp.com/zh/) | 无需登录和 Cookie，让 AI 直接读取小红书、抖音、微信公众号、B站、微博、知乎、TikTok、YouTube、Instagram、X 等 21 个海内外平台公开数据的远程 MCP、REST API 与免费在线工具。|
+| [OneFeedAPI 小红书选题研究](https://github.com/onefeedapi/skills/tree/main/rednote-note-research) | 可按主题整理公开笔记，按笔记编号去重，列出每个主题的样本数、代表笔记和可验证的选题假设。适合想核对选题依据的内容作者。|
+| [ChipRank](https://chiprank.mereith.com/) | 中文硬件天梯图。按型号或显存规格搜设备，对比 CPU、显卡或手机，支持填入到手价，也能让 AI 助手通过 MCP 查询。|
+| [AI Make Money · AI 副业对比工具](https://aimakemoney.io/zh/tools/compare-ai-methods?ids=profit-ai-shopify-profit-report,paid-ai-audit-brief&utm_source=linktretools&utm_medium=referral&utm_campaign=field_sharing) | 准备给小商家做第一笔 AI 服务时，可以从 23 个中文案例中挑两三个，并排看谁会买、交付什么、做样品要花多少钱，以及怎么验证结果。|
+| [Gold VM Manager](https://goldvmmanager.com/) | an open-source, free base that runs Claude Code inside isolated Apple Silicon VMs (anti-ban), plus XiaoC ($29 one-time buyout): a sub-agent that lets any agent system (Codex, DeepSeekHarness, etc.) dispatch work into the guest VMs by one sentence.|
 
 
 
@@ -56,6 +53,9 @@
 | --- | --- |
  [SkillHubs](https://skillhubs.cc) | SkillHubs 是面向各行业、各职业的 AI 工作流集合站，收录结构化的 Markdown Skill，教 Claude Code、Cursor、ChatGPT 等 AI Agent 完成具体任务。|
  | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 开源 15 语言医疗健康知识目录、5 套临床/营养 SKILL.md 智能体技能（适配 Claude Code/Cursor/Codex）、41 款浏览器本地隐私计算器，以及免鉴权只读 Remote MCP 服务。|
+ | [Gold VM Manager](https://goldvmmanager.com/) | an open-source, free base that runs Claude Code inside isolated Apple Silicon VMs (anti-ban), plus XiaoC ($29 one-time buyout): a sub-agent that lets any agent system (Codex, DeepSeekHarness, etc.) dispatch work into the guest VMs by one sentence.|
+ | [OneFeedAPI 小红书选题研究](https://github.com/onefeedapi/skills/tree/main/rednote-note-research) | 可按主题整理公开笔记，按笔记编号去重，列出每个主题的样本数、代表笔记和可验证的选题假设。适合想核对选题依据的内容作者。|
+ | [FeedMCP](https://feedmcp.com/zh/) | 无需登录和 Cookie，让 AI 直接读取小红书、抖音、微信公众号、B站、微博、知乎、TikTok、YouTube、Instagram、X 等 21 个海内外平台公开数据的远程 MCP、REST API 与免费在线工具。|
 
 
 
@@ -479,6 +479,7 @@
 | [IAP Break-Even](https://dot1226.github.io/iap-break-even/payback/zh/) | 输入 App 的安装成本、订阅定价、转化率、流失率和商店回款周期，对照单月盈利与现金回本的时间，估算资金缺口。适合开发者在定价、立项和加大投放前做预算。|
 | [Seoul Shelf](https://seoulshelf-tools.pages.dev/?lang=cn) | 韩国自由行行程规划：AI / 随机 / 自己排三种用法，8 个城市现成路线，按天行程板含每站时间、交通时间与车费、天气、预估花费，7 种语言，免费免注册。|
 | [TripShelf](https://tripshelf.pages.dev/?lang=zh-CN) | 14 个国家的一页式行程规划：每国 5 个据点，3–14 天推荐行程，酒店每晚价格估算，最佳旅行月份，免费免注册。|
+| [ChipRank](https://chiprank.mereith.com/) | 中文硬件天梯图。按型号或显存规格搜设备，对比 CPU、显卡或手机，支持填入到手价，也能让 AI 助手通过 MCP 查询。|
 
 ## 在线游戏🎮
 
@@ -512,6 +513,9 @@
 | [AntiDetect Rank](https://bestantidetectbrowser.com/) | 英文指纹浏览器（antidetect browser）比较目录，对比 67 款产品的功能、价格、API/RPA 与数据导出，供跨境电商、社媒营销和多账号运营团队选型参考。比较内容基于各厂商公开文档，不是实测；部分 Visit 链接可能产生联盟佣金，站内已披露。|
 | [BayDL](https://baydl.com/) | Chrome 和 Edge 扩展程序：保存任意 eBay 商品刊登的全尺寸照片和 MP4 视频，导出带 AI 情感分析的反馈，并为其 SEO 评分。|
 | [以色列HS编码关税查询](https://siteflys.com/store/zh/free-tools/hs-duty-lookup.html?utm_source=github-linktre-tools) | 发货到以色列前，输入HS编码即可查看以色列关税和购买税，数据实时来自以色列政府开放数据（data.gov.il），可带入到岸成本计算器估算CIF、关税和18%增值税。浏览器本地运行，免注册，不上传数据，结果仅供参考。|
+| [AI Make Money · AI 副业对比工具](https://aimakemoney.io/zh/tools/compare-ai-methods?ids=profit-ai-shopify-profit-report,paid-ai-audit-brief&utm_source=linktretools&utm_medium=referral&utm_campaign=field_sharing) | 准备给小商家做第一笔 AI 服务时，可以从 23 个中文案例中挑两三个，并排看谁会买、交付什么、做样品要花多少钱，以及怎么验证结果。|
+| [CloudPhoneNav](https://cloudphonenav.com/) | Cloud phone comparison and navigation directory (not a cloud-phone vendor), listing features, platforms and published pricing of global cloud phone and hosted-device services for cross-border e-commerce, social media operations and mobile testing teams.|
+| [RowReceipt 退订核对](https://a88132100.github.io/RowReceipt/opt-out/#cn) | 把待发送和已退订的两份 CSV 放进浏览器，找出同一个邮箱在不同店铺重复出现的每一行，导出行号报告时不带邮箱。|
 
 ## Android应用
 
