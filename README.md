@@ -55,6 +55,7 @@
 | 站点 | 简介 |
 | --- | --- |
  [SkillHubs](https://skillhubs.cc) | SkillHubs 是面向各行业、各职业的 AI 工作流集合站，收录结构化的 Markdown Skill，教 Claude Code、Cursor、ChatGPT 等 AI Agent 完成具体任务。|
+| [Gold VM Manager](https://goldvmmanager.com/) | 把 Claude Code 关进独立 Apple Silicon 虚拟机的开源免费防封底座（Mac + Win 双端 v1.7.20），配 $29 一次性买断的小 C 子 Agent，一句话把 Codex/任意 Agent 系统接到虚拟客机派单干活。 |
  | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 开源 15 语言医疗健康知识目录、5 套临床/营养 SKILL.md 智能体技能（适配 Claude Code/Cursor/Codex）、41 款浏览器本地隐私计算器，以及免鉴权只读 Remote MCP 服务。|
 
 
