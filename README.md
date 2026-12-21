@@ -35,15 +35,15 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [RowReceipt 退订核对](https://a88132100.github.io/RowReceipt/opt-out/#cn) | 把待发送和已退订的两份 CSV 放进浏览器，找出同一个邮箱在不同店铺重复出现的每一行，导出行号报告时不带邮箱。|
-| [CloudPhoneNav](https://cloudphonenav.com/) | Cloud phone comparison and navigation directory (not a cloud-phone vendor), listing features, platforms and published pricing of global cloud phone and hosted-device services for cross-border e-commerce, social media operations and mobile testing teams.|
-| [FeedMCP](https://feedmcp.com/zh/) | 无需登录和 Cookie，让 AI 直接读取小红书、抖音、微信公众号、B站、微博、知乎、TikTok、YouTube、Instagram、X 等 21 个海内外平台公开数据的远程 MCP、REST API 与免费在线工具。|
-| [OneFeedAPI 小红书选题研究](https://github.com/onefeedapi/skills/tree/main/rednote-note-research) | 可按主题整理公开笔记，按笔记编号去重，列出每个主题的样本数、代表笔记和可验证的选题假设。适合想核对选题依据的内容作者。|
-| [ChipRank](https://chiprank.mereith.com/) | 中文硬件天梯图。按型号或显存规格搜设备，对比 CPU、显卡或手机，支持填入到手价，也能让 AI 助手通过 MCP 查询。|
-| [AI Make Money · AI 副业对比工具](https://aimakemoney.io/zh/tools/compare-ai-methods?ids=profit-ai-shopify-profit-report,paid-ai-audit-brief&utm_source=linktretools&utm_medium=referral&utm_campaign=field_sharing) | 准备给小商家做第一笔 AI 服务时，可以从 23 个中文案例中挑两三个，并排看谁会买、交付什么、做样品要花多少钱，以及怎么验证结果。|
-| [Gold VM Manager](https://goldvmmanager.com/) | an open-source, free base that runs Claude Code inside isolated Apple Silicon VMs (anti-ban), plus XiaoC ($29 one-time buyout): a sub-agent that lets any agent system (Codex, DeepSeekHarness, etc.) dispatch work into the guest VMs by one sentence.|
-| [生日夜班车](https://birthday-nightbus.deed.page/) | 把三段共同回忆写成三张谜题车票，先发一张图给朋友猜三位票号，猜中再发第二张图揭晓联名生日信。|
-| [uimg](https://uimg.app/) | 在线AI图片工具站，支持文本或者图片生图、AI 滤镜等功能，每天都有免费额度，还可以签到获取额度。|
+| [人生窗口期](https://github.com/pkuhanchao-lgtm/LifeWindows) | 一个想转行、家里还有孩子的人，今年先做哪几件事？试试这个 Skill 目录就能看见结果。|
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用.|
+| [Shot Planner](https://nie-studio-tools-shop.fourthwall.com/products/shot-planner-7-image-product-photography-brief?utm_source=linktre_tools&utm_medium=organic&utm_campaign=studio_launch&utm_content=sp1_zh) | 把商品资料整理成七张图的拍摄要求，供卖家和摄影师逐张核对。|
+| [PredictScope](https://predictscope.app/) | 用 AI 研报梳理 Polymarket 和 Kalshi 上的事件规则、正反证据和关键日期。在「聪明钱」看板查看 Polymarket 大额成交和钱包持仓，关注事件后可设置变化提醒。|
+| [同款 YesThis](https://tongkuan.app/agents/) | 给 AI 助手一组英文单词，生成可直接分享的找词游戏。也可以把一段知识点做成带解析的三题小测。|
+| [字卡便當 CueBento](https://a88132100.github.io/RowReceipt/cuebento/#fit) | 导入 SRT 或 WebVTT，检查时间重叠，把选中的三句移到片段开头，试做带音效的透明动态字卡。|
+| [Bitpont AI](https://www.bitpont.com/help/ai-agents/validate-agent-workflows/) | 通过托管的 MCP 服务或 REST API 一次检查多步调用的输入参数，定位需要修改的步骤和字段。|
+| [运单尺 · 同名货主核对练习](https://yundanchi.caleb-y-lyu.chatgpt.site/split) | 两家同名店铺各记 6 元，交换两张运单的归属后，总数和各家小计仍然相同，可以按运单号和货主编号逐行找出差异。|
+| [EtSnap](https://etsnap.com/) | Chrome 和 Edge 扩展程序：下载 Etsy 原始照片和完整视频，将评论导出到 Excel 并附带 AI 情感分析，获取 13 个标签创意和 SEO 评分。|
 
 
 
@@ -58,7 +58,8 @@
  | [Gold VM Manager](https://goldvmmanager.com/) | an open-source, free base that runs Claude Code inside isolated Apple Silicon VMs (anti-ban), plus XiaoC ($29 one-time buyout): a sub-agent that lets any agent system (Codex, DeepSeekHarness, etc.) dispatch work into the guest VMs by one sentence.|
  | [OneFeedAPI 小红书选题研究](https://github.com/onefeedapi/skills/tree/main/rednote-note-research) | 可按主题整理公开笔记，按笔记编号去重，列出每个主题的样本数、代表笔记和可验证的选题假设。适合想核对选题依据的内容作者。|
  | [FeedMCP](https://feedmcp.com/zh/) | 无需登录和 Cookie，让 AI 直接读取小红书、抖音、微信公众号、B站、微博、知乎、TikTok、YouTube、Instagram、X 等 21 个海内外平台公开数据的远程 MCP、REST API 与免费在线工具。|
-
+ | [同款 YesThis](https://tongkuan.app/agents/) | 给 AI 助手一组英文单词，生成可直接分享的找词游戏。也可以把一段知识点做成带解析的三题小测。|
+ | [人生窗口期](https://github.com/pkuhanchao-lgtm/LifeWindows) | 一个想转行、家里还有孩子的人，今年先做哪几件事？试试这个 Skill 目录就能看见结果。|
 
 
 
@@ -146,6 +147,7 @@
 | [Cove](https://github.com/murongg/cove) | 轻量级纯 Go 原生桌面工作区，在隔离的 Git Worktree 中并行运行与审查多个 AI 编程 Agent。|
 | [iAgent](https://ai.iagent.dev/) | 为 Codex 和 Claude Code 提供 API 接入，可用 CC Switch 导入配置，按模型与令牌核对请求用量和扣费。|
 | [Hang a Masterpiece](https://hangamasterpiece.com/) | 上传一张墙面照片，AI 助手 Alba 会识别家具和配色、测量墙面空余空间，推荐公有领域名画以及尺寸、画框和按比例绘制的组合挂画布局，并在你自己的墙上透视预览；没有照片也能用，回答几个问题或向 Alba 描述需求即可。|
+| [PredictScope](https://predictscope.app/) | 用 AI 研报梳理 Polymarket 和 Kalshi 上的事件规则、正反证据和关键日期。在「聪明钱」看板查看 Polymarket 大额成交和钱包持仓，关注事件后可设置变化提醒。|
 
 
 
@@ -419,6 +421,7 @@
 | [MaxGrowth](https://maxgrowth.ai/services/geo.html) | 面向出海品牌与 B2B/消费电子/游戏团队的 GEO（AI 搜索优化）与海外社区营销服务，提供 MaxGrowth Answers 免费免登录诊断与每周 6 大 AI 引擎（ChatGPT、Perplexity、Gemini、豆包、千问、DeepSeek）品牌提及与引用监测（首月 1 站免费免绑卡，公开透明定价）。|
 | [字幕核对台](https://srt-review-desk.supcon-fde-9613.chatgpt.site/) | 在浏览器本地对照原文和译文 SRT，按时间码标出数字、单位、专名差异和未配对的字幕。适合做双语产品演示、教程和短视频的创作者。|
 | [First Sale Arena](https://d349gmtlk3a606.cloudfront.net/five.html?lang=zh&src=linktre&demo=dev&plan=1) | 适合独立开发者录产品演示前用的小工具，先盲测两句产品开场，再用四个镜头拍完 30 秒演示。选 A、B，或者都划走。免费测试两句产品开场，不用注册。|
+| [字卡便當 CueBento](https://a88132100.github.io/RowReceipt/cuebento/#fit) | 导入 SRT 或 WebVTT，检查时间重叠，把选中的三句移到片段开头，试做带音效的透明动态字卡。|
 
 
 ## 在线工具
@@ -484,6 +487,7 @@
 | [ChipRank](https://chiprank.mereith.com/) | 中文硬件天梯图。按型号或显存规格搜设备，对比 CPU、显卡或手机，支持填入到手价，也能让 AI 助手通过 MCP 查询。|
 | [生日夜班车](https://birthday-nightbus.deed.page/) | 把三段共同回忆写成三张谜题车票，先发一张图给朋友猜三位票号，猜中再发第二张图揭晓联名生日信。|
 | [uimg](https://uimg.app/) | 在线AI图片工具站，支持文本或者图片生图、AI 滤镜等功能，每天都有免费额度，还可以签到获取额度。|
+| [Bitpont AI](https://www.bitpont.com/help/ai-agents/validate-agent-workflows/) | 通过托管的 MCP 服务或 REST API 一次检查多步调用的输入参数，定位需要修改的步骤和字段。|
 
 ## 在线游戏🎮
 
@@ -520,6 +524,9 @@
 | [AI Make Money · AI 副业对比工具](https://aimakemoney.io/zh/tools/compare-ai-methods?ids=profit-ai-shopify-profit-report,paid-ai-audit-brief&utm_source=linktretools&utm_medium=referral&utm_campaign=field_sharing) | 准备给小商家做第一笔 AI 服务时，可以从 23 个中文案例中挑两三个，并排看谁会买、交付什么、做样品要花多少钱，以及怎么验证结果。|
 | [CloudPhoneNav](https://cloudphonenav.com/) | Cloud phone comparison and navigation directory (not a cloud-phone vendor), listing features, platforms and published pricing of global cloud phone and hosted-device services for cross-border e-commerce, social media operations and mobile testing teams.|
 | [RowReceipt 退订核对](https://a88132100.github.io/RowReceipt/opt-out/#cn) | 把待发送和已退订的两份 CSV 放进浏览器，找出同一个邮箱在不同店铺重复出现的每一行，导出行号报告时不带邮箱。|
+| [运单尺 · 同名货主核对练习](https://yundanchi.caleb-y-lyu.chatgpt.site/split) | 两家同名店铺各记 6 元，交换两张运单的归属后，总数和各家小计仍然相同，可以按运单号和货主编号逐行找出差异。|
+| [EtSnap](https://etsnap.com/) | Chrome 和 Edge 扩展程序：下载 Etsy 原始照片和完整视频，将评论导出到 Excel 并附带 AI 情感分析，获取 13 个标签创意和 SEO 评分。|
+| [Shot Planner](https://nie-studio-tools-shop.fourthwall.com/products/shot-planner-7-image-product-photography-brief?utm_source=linktre_tools&utm_medium=organic&utm_campaign=studio_launch&utm_content=sp1_zh) | 把商品资料整理成七张图的拍摄要求，供卖家和摄影师逐张核对。|
 
 ## Android应用
 
@@ -554,6 +561,6 @@
 | --- | --- |
 | [Ebb](https://ebbapp.top) | [Ebb 把你的 Mac 一整天的处理器、内存、网络和能耗记在一个时间环上。哪里忙了、是谁、该不该管，往回拖一下就知道]。|
 | [InvisiCopilot 隐翼](https://invisicopilot.com/) | 桌面 AI 面试助手。练习项目介绍时，可以把要点写在本地便签里，让同伴用英语追问，再对照双方的转写记录找出漏答的部分。|
-
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用.|
 
 
