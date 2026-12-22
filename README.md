@@ -35,15 +35,15 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [人生窗口期](https://github.com/pkuhanchao-lgtm/LifeWindows) | 一个想转行、家里还有孩子的人，今年先做哪几件事？试试这个 Skill 目录就能看见结果。|
-| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用.|
-| [Shot Planner](https://nie-studio-tools-shop.fourthwall.com/products/shot-planner-7-image-product-photography-brief?utm_source=linktre_tools&utm_medium=organic&utm_campaign=studio_launch&utm_content=sp1_zh) | 把商品资料整理成七张图的拍摄要求，供卖家和摄影师逐张核对。|
-| [PredictScope](https://predictscope.app/) | 用 AI 研报梳理 Polymarket 和 Kalshi 上的事件规则、正反证据和关键日期。在「聪明钱」看板查看 Polymarket 大额成交和钱包持仓，关注事件后可设置变化提醒。|
-| [同款 YesThis](https://tongkuan.app/agents/) | 给 AI 助手一组英文单词，生成可直接分享的找词游戏。也可以把一段知识点做成带解析的三题小测。|
-| [字卡便當 CueBento](https://a88132100.github.io/RowReceipt/cuebento/#fit) | 导入 SRT 或 WebVTT，检查时间重叠，把选中的三句移到片段开头，试做带音效的透明动态字卡。|
-| [Bitpont AI](https://www.bitpont.com/help/ai-agents/validate-agent-workflows/) | 通过托管的 MCP 服务或 REST API 一次检查多步调用的输入参数，定位需要修改的步骤和字段。|
-| [运单尺 · 同名货主核对练习](https://yundanchi.caleb-y-lyu.chatgpt.site/split) | 两家同名店铺各记 6 元，交换两张运单的归属后，总数和各家小计仍然相同，可以按运单号和货主编号逐行找出差异。|
-| [EtSnap](https://etsnap.com/) | Chrome 和 Edge 扩展程序：下载 Etsy 原始照片和完整视频，将评论导出到 Excel 并附带 AI 情感分析，获取 13 个标签创意和 SEO 评分。|
+| [Termexo](https://github.com/gemron/Termexo) | 把 Claude Code、Codex 和 PowerShell 排在同一工作区。写代码时从悬浮窗看到哪个助手在等输入，点一下就回到对应终端。支持会话交接和 Git 差异查看。|
+| [ProxyVendors](https://proxyvendors.com/) | ProxyVendors 是一个面向开发者、数据采集与跨境多账号团队的代理 IP 比较与选购导航站（非代理厂商）。站内整理了 67 家代理服务商的动态住宅、静态住宅/ISP、数据中心与移动代理公开信息，支持按任务场景与用量对比费用，并配套免费在线出口 IP 检测工具（公网 IP / ASN / DNS / WebRTC / 信誉，https://proxyvendors.com/ip-check ）以及 15 份有原始来源的代理行业执法与通报档案。对比信息基于服务商公开文档整理，并非实测；站内部分跳转链接含联盟披露.|
+| [AI987 轻图批量](https://ai987.my/batch/) | 一次可处理最多 20 张商品图，逐张核对 KB 上限，可保留原像素并打包达标的 JPG，结果里分开列出图片合计和 ZIP 的实际字节数。|
+| [Seele AI](https://www.seeles.ai/) | 独立开发者可以用文字描述玩法，生成可运行的游戏，在浏览器里调整关卡和角色行为，再发布一个网页链接给试玩者。也可以从参考图生成 3D 道具。|
+| [CamPaste](https://campaste.app/?utm_source=linktre&utm_medium=community&utm_campaign=qc_trial) | 查两件退货时，第一件是袖口跳线，第二件是印花偏位。等两件都拍完再去电脑翻照片，容易分不清哪张属于哪一单。可以先在电脑打开第一份售后草稿，用手机浏览器扫码、拍袖口，回到草稿里粘贴并核对，再换下一件。电脑要安装客户端，手机不用装应用，两端可以不在同一 Wi-Fi。|
+| [BatteryHub](https://bigtiger12688.github.io/BatteryHub/zh/) | 在系统托盘查看蓝牙键盘、无线鼠标、耳机等外设的剩余电量。支持部分 2.4 GHz 接收器，可以给不同设备分别设定低电量提醒。|
+| [Adun](https://adun.dev/) | Adun 会检查你的解题思路，然后给你一道新题，让你在没有提示的情况下独立作答。|
+| [镜宠 TwinPet](https://twinpet.ai/zh-hans/) | 用自家猫狗的照片做一个专属桌宠，平时就窝在桌面一角。点它挥手时，它会先坐起来，挥挥爪子，再窝回去，动作之间没有硬切。创建和基础待机免费，额外动作可按次购买，部分可以分享解锁。|
+| [Duet 抖音小红书私信聚合](https://mrjuhe.cn) | 让同时运营抖音和小红书的商家与客服，在同一收件箱查看并回复两平台多账号私信，按平台、账号或未读状态筛选。|
 
 
 
@@ -148,7 +148,8 @@
 | [iAgent](https://ai.iagent.dev/) | 为 Codex 和 Claude Code 提供 API 接入，可用 CC Switch 导入配置，按模型与令牌核对请求用量和扣费。|
 | [Hang a Masterpiece](https://hangamasterpiece.com/) | 上传一张墙面照片，AI 助手 Alba 会识别家具和配色、测量墙面空余空间，推荐公有领域名画以及尺寸、画框和按比例绘制的组合挂画布局，并在你自己的墙上透视预览；没有照片也能用，回答几个问题或向 Alba 描述需求即可。|
 | [PredictScope](https://predictscope.app/) | 用 AI 研报梳理 Polymarket 和 Kalshi 上的事件规则、正反证据和关键日期。在「聪明钱」看板查看 Polymarket 大额成交和钱包持仓，关注事件后可设置变化提醒。|
-
+| [Adun](https://adun.dev/) | Adun 会检查你的解题思路，然后给你一道新题，让你在没有提示的情况下独立作答。|
+| [Seele AI](https://www.seeles.ai/) | 独立开发者可以用文字描述玩法，生成可运行的游戏，在浏览器里调整关卡和角色行为，再发布一个网页链接给试玩者。也可以从参考图生成 3D 道具。|
 
 
 
@@ -208,6 +209,12 @@
 | [Inplain](https://inplain.app) | 把 AI 输出变成可编辑、可分享链接的报告与 PPT；支持导出 PPTX、DOCX、XLSX、PDF，CLI 和 MCP server 开源。|
 | [白日梦想家 Story](https://hidaydream.com/?from=linktre) | 写下人物关系和故事开头，自己决定主角的行动，让 AI 接着写其他人的反应，随时存档，换设备也能继续。|
 | [Piⁿ](https://github.com/zhexusun10/Pi-n) | 基于 Pi 的本地 AI 编程工作台。修 bug 时在对话旁看代码差异，拉开底部终端就能复跑测试。切到 Compile 后，多个 Pi 可以并行开发接口、页面和后台任务。|
+
+## ip代理
+
+| 站点 | 简介 |
+| --- | --- |
+| [ProxyVendors](https://proxyvendors.com/) | ProxyVendors 是一个面向开发者、数据采集与跨境多账号团队的代理 IP 比较与选购导航站（非代理厂商）。站内整理了 67 家代理服务商的动态住宅、静态住宅/ISP、数据中心与移动代理公开信息，支持按任务场景与用量对比费用，并配套免费在线出口 IP 检测工具（公网 IP / ASN / DNS / WebRTC / 信誉，https://proxyvendors.com/ip-check ）以及 15 份有原始来源的代理行业执法与通报档案。对比信息基于服务商公开文档整理，并非实测；站内部分跳转链接含联盟披露.|
 
 ## 独立开发出海--支付工具
 
@@ -422,6 +429,7 @@
 | [字幕核对台](https://srt-review-desk.supcon-fde-9613.chatgpt.site/) | 在浏览器本地对照原文和译文 SRT，按时间码标出数字、单位、专名差异和未配对的字幕。适合做双语产品演示、教程和短视频的创作者。|
 | [First Sale Arena](https://d349gmtlk3a606.cloudfront.net/five.html?lang=zh&src=linktre&demo=dev&plan=1) | 适合独立开发者录产品演示前用的小工具，先盲测两句产品开场，再用四个镜头拍完 30 秒演示。选 A、B，或者都划走。免费测试两句产品开场，不用注册。|
 | [字卡便當 CueBento](https://a88132100.github.io/RowReceipt/cuebento/#fit) | 导入 SRT 或 WebVTT，检查时间重叠，把选中的三句移到片段开头，试做带音效的透明动态字卡。|
+| [Duet 抖音小红书私信聚合](https://mrjuhe.cn) | 让同时运营抖音和小红书的商家与客服，在同一收件箱查看并回复两平台多账号私信，按平台、账号或未读状态筛选。|
 
 
 ## 在线工具
@@ -527,6 +535,8 @@
 | [运单尺 · 同名货主核对练习](https://yundanchi.caleb-y-lyu.chatgpt.site/split) | 两家同名店铺各记 6 元，交换两张运单的归属后，总数和各家小计仍然相同，可以按运单号和货主编号逐行找出差异。|
 | [EtSnap](https://etsnap.com/) | Chrome 和 Edge 扩展程序：下载 Etsy 原始照片和完整视频，将评论导出到 Excel 并附带 AI 情感分析，获取 13 个标签创意和 SEO 评分。|
 | [Shot Planner](https://nie-studio-tools-shop.fourthwall.com/products/shot-planner-7-image-product-photography-brief?utm_source=linktre_tools&utm_medium=organic&utm_campaign=studio_launch&utm_content=sp1_zh) | 把商品资料整理成七张图的拍摄要求，供卖家和摄影师逐张核对。|
+| [CamPaste](https://campaste.app/?utm_source=linktre&utm_medium=community&utm_campaign=qc_trial) | 查两件退货时，第一件是袖口跳线，第二件是印花偏位。等两件都拍完再去电脑翻照片，容易分不清哪张属于哪一单。可以先在电脑打开第一份售后草稿，用手机浏览器扫码、拍袖口，回到草稿里粘贴并核对，再换下一件。电脑要安装客户端，手机不用装应用，两端可以不在同一 Wi-Fi。|
+| [AI987 轻图批量](https://ai987.my/batch/) | 一次可处理最多 20 张商品图，逐张核对 KB 上限，可保留原像素并打包达标的 JPG，结果里分开列出图片合计和 ZIP 的实际字节数。|
 
 ## Android应用
 
@@ -554,6 +564,9 @@
 | [音频转文字](http://xiaogongju68.cn/) | 在 Windows 本地把录音、会议和课程音频转成文字，不上传文件。免费试用转写每个文件的前 2 分钟；歌曲可生成带时间的 SRT 歌词字幕。|
 | [订单表合并器](https://xiaostarfire.com/creators/chenchen-tools/products/excel-order-merge/) | 在本机合并多份 Excel 订单表，按订单号和 SKU 去重。同一商品在两份表里的金额不一致时，单列两笔金额、来源文件和行号，方便回查。¥9.90 一次购买。|
 | [InvisiCopilot 隐翼](https://invisicopilot.com/) | 桌面 AI 面试助手。练习项目介绍时，可以把要点写在本地便签里，让同伴用英语追问，再对照双方的转写记录找出漏答的部分。|
+| [镜宠 TwinPet](https://twinpet.ai/zh-hans/) | 用自家猫狗的照片做一个专属桌宠，平时就窝在桌面一角。点它挥手时，它会先坐起来，挥挥爪子，再窝回去，动作之间没有硬切。创建和基础待机免费，额外动作可按次购买，部分可以分享解锁。|
+| [BatteryHub](https://bigtiger12688.github.io/BatteryHub/zh/) | 在系统托盘查看蓝牙键盘、无线鼠标、耳机等外设的剩余电量。支持部分 2.4 GHz 接收器，可以给不同设备分别设定低电量提醒。|
+| [Termexo](https://github.com/gemron/Termexo) | 把 Claude Code、Codex 和 PowerShell 排在同一工作区。写代码时从悬浮窗看到哪个助手在等输入，点一下就回到对应终端。支持会话交接和 Git 差异查看。|
 
 ## Mac桌面应用
 
@@ -562,5 +575,6 @@
 | [Ebb](https://ebbapp.top) | [Ebb 把你的 Mac 一整天的处理器、内存、网络和能耗记在一个时间环上。哪里忙了、是谁、该不该管，往回拖一下就知道]。|
 | [InvisiCopilot 隐翼](https://invisicopilot.com/) | 桌面 AI 面试助手。练习项目介绍时，可以把要点写在本地便签里，让同伴用英语追问，再对照双方的转写记录找出漏答的部分。|
 | [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用.|
+| [镜宠 TwinPet](https://twinpet.ai/zh-hans/) | 用自家猫狗的照片做一个专属桌宠，平时就窝在桌面一角。点它挥手时，它会先坐起来，挥挥爪子，再窝回去，动作之间没有硬切。创建和基础待机免费，额外动作可按次购买，部分可以分享解锁。|
 
 
