@@ -40,15 +40,15 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [Termexo](https://github.com/gemron/Termexo) | 把 Claude Code、Codex 和 PowerShell 排在同一工作区。写代码时从悬浮窗看到哪个助手在等输入，点一下就回到对应终端。支持会话交接和 Git 差异查看。|
-| [ProxyVendors](https://proxyvendors.com/) | ProxyVendors 是一个面向开发者、数据采集与跨境多账号团队的代理 IP 比较与选购导航站（非代理厂商）。站内整理了 67 家代理服务商的动态住宅、静态住宅/ISP、数据中心与移动代理公开信息，支持按任务场景与用量对比费用，并配套免费在线出口 IP 检测工具（公网 IP / ASN / DNS / WebRTC / 信誉，https://proxyvendors.com/ip-check ）以及 15 份有原始来源的代理行业执法与通报档案。对比信息基于服务商公开文档整理，并非实测；站内部分跳转链接含联盟披露.|
-| [AI987 轻图批量](https://ai987.my/batch/) | 一次可处理最多 20 张商品图，逐张核对 KB 上限，可保留原像素并打包达标的 JPG，结果里分开列出图片合计和 ZIP 的实际字节数。|
-| [Seele AI](https://www.seeles.ai/) | 独立开发者可以用文字描述玩法，生成可运行的游戏，在浏览器里调整关卡和角色行为，再发布一个网页链接给试玩者。也可以从参考图生成 3D 道具。|
-| [CamPaste](https://campaste.app/?utm_source=linktre&utm_medium=community&utm_campaign=qc_trial) | 查两件退货时，第一件是袖口跳线，第二件是印花偏位。等两件都拍完再去电脑翻照片，容易分不清哪张属于哪一单。可以先在电脑打开第一份售后草稿，用手机浏览器扫码、拍袖口，回到草稿里粘贴并核对，再换下一件。电脑要安装客户端，手机不用装应用，两端可以不在同一 Wi-Fi。|
-| [BatteryHub](https://bigtiger12688.github.io/BatteryHub/zh/) | 在系统托盘查看蓝牙键盘、无线鼠标、耳机等外设的剩余电量。支持部分 2.4 GHz 接收器，可以给不同设备分别设定低电量提醒。|
-| [Adun](https://adun.dev/) | Adun 会检查你的解题思路，然后给你一道新题，让你在没有提示的情况下独立作答。|
-| [镜宠 TwinPet](https://twinpet.ai/zh-hans/) | 用自家猫狗的照片做一个专属桌宠，平时就窝在桌面一角。点它挥手时，它会先坐起来，挥挥爪子，再窝回去，动作之间没有硬切。创建和基础待机免费，额外动作可按次购买，部分可以分享解锁。|
-| [Duet 抖音小红书私信聚合](https://mrjuhe.cn) | 让同时运营抖音和小红书的商家与客服，在同一收件箱查看并回复两平台多账号私信，按平台、账号或未读状态筛选。|
+| [XXF Tools](https://xxf.app/) | 无需注册即可在浏览器中比较两份 JSON、生成 TypeScript 接口、将 Java Properties 转为 YAML，或将 MP4 打包为 HLS 播放列表和分片。|
+| [改版清单核对](https://gist.github.com/superbigtomato/0cadd1aab7ad299f41dc888f40279d10#file-readme-md) | 按装配位置离线对照两版清单，找出料号、版本和用量的变化，四种固定样例可免费试用，核对自有表格需另购完整版。|
+| [Google Trends Scraper](https://apify.com/orbots/google-trends-scraper) | 批量查询谷歌趋势（Google Trends）：一次填入关键词列表和多个国家，得到每个国家的热度走势和地区分布，可加选相关飙升词，并导出 CSV、Excel 或 JSON；需注册 Apify 账号，按量付费。|
+| [Seonix](https://seonix.ai) | 检查网站的 SEO 问题，研究关键词，撰写文章并按计划发布到 WordPress、Shopify、Webflow、Ghost 或 Wix。|
+| [小店对账台](https://shopcheck-cn.zhanghuilong0419.chatgpt.site/) | 把订单和收款流水从 Excel 各复制两列，浏览器按单号合并分次付款和退款，找出总额相符却一单多收、另一单少收的情况。|
+| [Tacco](https://tacco.online/) | 把待办、便利签、晾衣绳、截图钉屏、本地录音、牛马计薪器、生日纪念日、随手记、剪贴板历史等小工具聚合在一个贴边悬停即显的面板里，不用挨个装软件、不用记功能在哪个软件里。|
+| [TokenLedger Lite](https://task16873-boop.github.io/tokenledger-lite/) | 填入模型单价和调用量，免费试算每月 API 费用与缓存节省金额，也能在浏览器本地分析 JSONL 用量记录。|
+| [轻画 AI（LightCanvas AI）](https://lightcanvasai.com/zh-hans/?utm_source=linktre) | 免注册免费 AI 生图，从 15 组样图里选一张改中文提示词，也能生成透明背景的商品图和游戏道具，下载 PNG 不加水印。|
+| [知途 · 拾价](https://github.com/hhtower/price-comparison) | 一个帮你省钱的 AI 订阅比价平台，支持 AI 导购、Skill 和 MCP。|
 
 
 
@@ -286,7 +286,7 @@
 | [Sitemap Generator](https://www.linktre.cc/siteDetails/402) | 专注于网站地图生成与数据可视化分析工具 |
 | [出海网站经验总结](https://www.linktre.cc/siteDetails/414) | 从搭建到上线的出海手册全流程指南 |
 | [Vaneform](https://vaneform.com/) | Vaneform 提供网站月访问量估算、流量来源和主要访问国家查询。已有报告可直接查看，访客每天可主动查询 3 次。|
-
+| [Seonix](https://seonix.ai) | 检查网站的 SEO 问题，研究关键词，撰写文章并按计划发布到 WordPress、Shopify、Webflow、Ghost 或 Wix。|
 
 
 ## 独立开发出海--宣传推广
@@ -412,7 +412,7 @@
 | [SciPlot Studio](https://dreamt-deer-waking-fish.github.io/sciplot-studio/) | 免费在线顶刊科研绘图规范配色、中英宋体+Times 混排与 600 DPI Python 源码生成器（MIT 开源）。|
 | [ChatTable](https://github.com/Garyxie-ing/chattable) | 把 GPT、DeepSeek、Claude 等多个 AI 拉上同一张桌子群聊讨论，开完会出结果（会议模式 + 自动纪要/投票）。|
 | [Hearl](https://hearl.org/) | 监听 X、Reddit、HN 的产品讨论并跟进到闭环：AI 判断是否相关、是否需要回复和紧急程度，每条对话可指定负责人和截止时间，有免费版，代码 MIT 开源。|
-
+| [知途 · 拾价](https://github.com/hhtower/price-comparison) | 一个帮你省钱的 AI 订阅比价平台，支持 AI 导购、Skill 和 MCP。|
 
 ## 媒体运营
 
@@ -501,6 +501,11 @@
 | [生日夜班车](https://birthday-nightbus.deed.page/) | 把三段共同回忆写成三张谜题车票，先发一张图给朋友猜三位票号，猜中再发第二张图揭晓联名生日信。|
 | [uimg](https://uimg.app/) | 在线AI图片工具站，支持文本或者图片生图、AI 滤镜等功能，每天都有免费额度，还可以签到获取额度。|
 | [Bitpont AI](https://www.bitpont.com/help/ai-agents/validate-agent-workflows/) | 通过托管的 MCP 服务或 REST API 一次检查多步调用的输入参数，定位需要修改的步骤和字段。|
+| [XXF Tools](https://xxf.app/) | 无需注册即可在浏览器中比较两份 JSON、生成 TypeScript 接口、将 Java Properties 转为 YAML，或将 MP4 打包为 HLS 播放列表和分片。|
+| [改版清单核对](https://gist.github.com/superbigtomato/0cadd1aab7ad299f41dc888f40279d10#file-readme-md) | 按装配位置离线对照两版清单，找出料号、版本和用量的变化，四种固定样例可免费试用，核对自有表格需另购完整版。|
+| [小店对账台](https://shopcheck-cn.zhanghuilong0419.chatgpt.site/) | 把订单和收款流水从 Excel 各复制两列，浏览器按单号合并分次付款和退款，找出总额相符却一单多收、另一单少收的情况。|
+| [TokenLedger Lite](https://task16873-boop.github.io/tokenledger-lite/) | 填入模型单价和调用量，免费试算每月 API 费用与缓存节省金额，也能在浏览器本地分析 JSONL 用量记录。|
+| [轻画 AI（LightCanvas AI）](https://lightcanvasai.com/zh-hans/?utm_source=linktre) | 免注册免费 AI 生图，从 15 组样图里选一张改中文提示词，也能生成透明背景的商品图和游戏道具，下载 PNG 不加水印。|
 
 ## 在线游戏🎮
 
@@ -542,6 +547,7 @@
 | [Shot Planner](https://nie-studio-tools-shop.fourthwall.com/products/shot-planner-7-image-product-photography-brief?utm_source=linktre_tools&utm_medium=organic&utm_campaign=studio_launch&utm_content=sp1_zh) | 把商品资料整理成七张图的拍摄要求，供卖家和摄影师逐张核对。|
 | [CamPaste](https://campaste.app/?utm_source=linktre&utm_medium=community&utm_campaign=qc_trial) | 查两件退货时，第一件是袖口跳线，第二件是印花偏位。等两件都拍完再去电脑翻照片，容易分不清哪张属于哪一单。可以先在电脑打开第一份售后草稿，用手机浏览器扫码、拍袖口，回到草稿里粘贴并核对，再换下一件。电脑要安装客户端，手机不用装应用，两端可以不在同一 Wi-Fi。|
 | [AI987 轻图批量](https://ai987.my/batch/) | 一次可处理最多 20 张商品图，逐张核对 KB 上限，可保留原像素并打包达标的 JPG，结果里分开列出图片合计和 ZIP 的实际字节数。|
+| [Google Trends Scraper](https://apify.com/orbots/google-trends-scraper) | 批量查询谷歌趋势（Google Trends）：一次填入关键词列表和多个国家，得到每个国家的热度走势和地区分布，可加选相关飙升词，并导出 CSV、Excel 或 JSON；需注册 Apify 账号，按量付费。|
 
 ## Android应用
 
@@ -572,6 +578,7 @@
 | [镜宠 TwinPet](https://twinpet.ai/zh-hans/) | 用自家猫狗的照片做一个专属桌宠，平时就窝在桌面一角。点它挥手时，它会先坐起来，挥挥爪子，再窝回去，动作之间没有硬切。创建和基础待机免费，额外动作可按次购买，部分可以分享解锁。|
 | [BatteryHub](https://bigtiger12688.github.io/BatteryHub/zh/) | 在系统托盘查看蓝牙键盘、无线鼠标、耳机等外设的剩余电量。支持部分 2.4 GHz 接收器，可以给不同设备分别设定低电量提醒。|
 | [Termexo](https://github.com/gemron/Termexo) | 把 Claude Code、Codex 和 PowerShell 排在同一工作区。写代码时从悬浮窗看到哪个助手在等输入，点一下就回到对应终端。支持会话交接和 Git 差异查看。|
+| [Tacco](https://tacco.online/) | 把待办、便利签、晾衣绳、截图钉屏、本地录音、牛马计薪器、生日纪念日、随手记、剪贴板历史等小工具聚合在一个贴边悬停即显的面板里，不用挨个装软件、不用记功能在哪个软件里。|
 
 ## Mac桌面应用
 
@@ -581,5 +588,6 @@
 | [InvisiCopilot 隐翼](https://invisicopilot.com/) | 桌面 AI 面试助手。练习项目介绍时，可以把要点写在本地便签里，让同伴用英语追问，再对照双方的转写记录找出漏答的部分。|
 | [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用.|
 | [镜宠 TwinPet](https://twinpet.ai/zh-hans/) | 用自家猫狗的照片做一个专属桌宠，平时就窝在桌面一角。点它挥手时，它会先坐起来，挥挥爪子，再窝回去，动作之间没有硬切。创建和基础待机免费，额外动作可按次购买，部分可以分享解锁。|
+| [Tacco](https://tacco.online/) | 把待办、便利签、晾衣绳、截图钉屏、本地录音、牛马计薪器、生日纪念日、随手记、剪贴板历史等小工具聚合在一个贴边悬停即显的面板里，不用挨个装软件、不用记功能在哪个软件里。|
 
 
