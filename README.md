@@ -4,7 +4,7 @@
 本仓库为主要围绕独立开发者技术工具、AI产品、跨境电商、自媒体人办公辅助工具进行收录，持续整理中......
 收录的站点均为NoFollow，如需Follow权重传递，商业推广，请发送至邮箱📮：c2500338766@icloud.com，备注：商业合作
 
-新增Skills、Ios应用、Android应用、windows桌面应用、mac桌面应用、IP代理板块，欢迎踊跃提交！
+新增AI工具导航、Skills、Ios应用、Android应用、windows桌面应用、mac桌面应用、IP代理板块，欢迎踊跃提交！
 
 欢迎提交 issues 进行收录更新，每日持续关注。
 
@@ -40,15 +40,20 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [XXF Tools](https://xxf.app/) | 无需注册即可在浏览器中比较两份 JSON、生成 TypeScript 接口、将 Java Properties 转为 YAML，或将 MP4 打包为 HLS 播放列表和分片。|
-| [改版清单核对](https://gist.github.com/superbigtomato/0cadd1aab7ad299f41dc888f40279d10#file-readme-md) | 按装配位置离线对照两版清单，找出料号、版本和用量的变化，四种固定样例可免费试用，核对自有表格需另购完整版。|
-| [Google Trends Scraper](https://apify.com/orbots/google-trends-scraper) | 批量查询谷歌趋势（Google Trends）：一次填入关键词列表和多个国家，得到每个国家的热度走势和地区分布，可加选相关飙升词，并导出 CSV、Excel 或 JSON；需注册 Apify 账号，按量付费。|
-| [Seonix](https://seonix.ai) | 检查网站的 SEO 问题，研究关键词，撰写文章并按计划发布到 WordPress、Shopify、Webflow、Ghost 或 Wix。|
-| [小店对账台](https://shopcheck-cn.zhanghuilong0419.chatgpt.site/) | 把订单和收款流水从 Excel 各复制两列，浏览器按单号合并分次付款和退款，找出总额相符却一单多收、另一单少收的情况。|
-| [Tacco](https://tacco.online/) | 把待办、便利签、晾衣绳、截图钉屏、本地录音、牛马计薪器、生日纪念日、随手记、剪贴板历史等小工具聚合在一个贴边悬停即显的面板里，不用挨个装软件、不用记功能在哪个软件里。|
-| [TokenLedger Lite](https://task16873-boop.github.io/tokenledger-lite/) | 填入模型单价和调用量，免费试算每月 API 费用与缓存节省金额，也能在浏览器本地分析 JSONL 用量记录。|
-| [轻画 AI（LightCanvas AI）](https://lightcanvasai.com/zh-hans/?utm_source=linktre) | 免注册免费 AI 生图，从 15 组样图里选一张改中文提示词，也能生成透明背景的商品图和游戏道具，下载 PNG 不加水印。|
-| [知途 · 拾价](https://github.com/hhtower/price-comparison) | 一个帮你省钱的 AI 订阅比价平台，支持 AI 导购、Skill 和 MCP。|
+| [KKB.ai](https://kkb.ai/zh) | 按用途和价格筛选 AI 工具，可在中、英、日三语间切换，也可免费提交自己的作品供编辑审核。|
+| [LeanFPS](https://leanfps.com/) | 在 Windows 上记录游戏每一帧的耗时。改画质前后各跑一遍同一段路，对照平均帧率、1% Low 和慢帧集中出现的位置。|
+| [Bopbop](https://www.bopbop.toys/) | 14 款免费互动玩具，能戳肥皂泡、洗赛车、敲蛋壳。用手指或鼠标就能玩，支持关闭声音，无需登录。|
+| [字幕快照](https://shot.o9k.cn/) | 从 B 站或抖音视频中选几句原话，保留第一帧画面，把后面的字幕拼成长图，长对话可手动分页。|
+| [分类淘](https://chabijia.com/?from=linktre) | 淘宝/天猫、京东、拼多多下单前查隐藏优惠券与购物返利的网购工具，另含饿了么/美团外卖红包；免注册可看，iOS / 安卓 / 网页版都能用，基础功能免费（返利来自商家联盟佣金，比例 App 内明示，不承诺收益；新人免单限首单/金额上限/品类，以活动页为准）。|
+| [Caption Pace 字幕摘录](https://jsksjosk199-lang.github.io/caption-pace/notes/?lang=zh) | 导入访谈或课程的 SRT、WebVTT 字幕，搜到一句原话就能存成 PNG 卡片，勾选多句可导出带时间戳的 Markdown 或 TXT 笔记。|
+| [Tool Index](https://toolindex.net/submit) | AI 工具、SaaS 和开发者软件目录，可以提交自己的产品。免费收录需要在你的网站放一个回链，大约排队八周；付费收录从 19.99 美元起，一次性付费，不需要回链。|
+| [LynxFlow AI 工具导航](https://www.lynxflow.co/) | 人工精选 410 款中英双语 AI 工具（20 个分类、每日自动巡检链接、开放 JSON 数据接口、免登录零付费墙）。|
+| [Tablify](https://tablify.tech/) | 从可选择文字的 PDF 报价单提取表格，支持导出 Excel 或 CSV，方便按货号核对供应商调价。|
+| [AI多多网](https://aiduoduo.cc) | 汇总全网正规卡网和第三方渠道的 ChatGPT、Claude、Gemini、Grok 会员公开报价，按低价排序直接对比，附带订阅算账工具与开源 API 检测 CLI。|
+| [MikroTik MCP](https://mikrotik-mcp.usestrict.dev) | 用 AI 客户端查 WireGuard 和 OpenVPN，通过 Memory 找回上次保存的网关关系，用预先开启的 Flight Recorder 回看故障前后的接口状态。|
+| [一卖 ERP](https://onesellerp.com/about.html?utm_source=linktre-tools&utm_medium=directory&utm_campaign=tk-sku-1224) | TikTok Shop 卖家可在同一后台按店核对订单规格和件数，绑店运营全免费，店铺数量不限，手动上架、管库存和打单发货也免费，可选 AI 另计。|
+| [CountRelay 两仓盘点练习](https://countrelay.deed.page/stocktake-test-zh.html) | 用两种商品、两个仓库的四行模拟记录，演示为什么按商品、按仓和全店的五个合计都对，逐行复点却各差两件。|
+| [Better-Auth](https://better-auth.com/) | 我觉得的前端里最好的认证授权集成框架 |
 
 
 
@@ -66,6 +71,13 @@
  | [同款 YesThis](https://tongkuan.app/agents/) | 给 AI 助手一组英文单词，生成可直接分享的找词游戏。也可以把一段知识点做成带解析的三题小测。|
  | [人生窗口期](https://github.com/pkuhanchao-lgtm/LifeWindows) | 一个想转行、家里还有孩子的人，今年先做哪几件事？试试这个 Skill 目录就能看见结果。|
 
+
+## AI工具导航
+
+| 站点 | 简介 |
+| --- | --- |
+| [LynxFlow AI 工具导航](https://www.lynxflow.co/) | 人工精选 410 款中英双语 AI 工具（20 个分类、每日自动巡检链接、开放 JSON 数据接口、免登录零付费墙）。|
+| [KKB.ai](https://kkb.ai/zh) | 按用途和价格筛选 AI 工具，可在中、英、日三语间切换，也可免费提交自己的作品供编辑审核。|
 
 
 ## 国外热门AI产品
@@ -155,7 +167,7 @@
 | [PredictScope](https://predictscope.app/) | 用 AI 研报梳理 Polymarket 和 Kalshi 上的事件规则、正反证据和关键日期。在「聪明钱」看板查看 Polymarket 大额成交和钱包持仓，关注事件后可设置变化提醒。|
 | [Adun](https://adun.dev/) | Adun 会检查你的解题思路，然后给你一道新题，让你在没有提示的情况下独立作答。|
 | [Seele AI](https://www.seeles.ai/) | 独立开发者可以用文字描述玩法，生成可运行的游戏，在浏览器里调整关卡和角色行为，再发布一个网页链接给试玩者。也可以从参考图生成 3D 道具。|
-
+| [MikroTik MCP](https://mikrotik-mcp.usestrict.dev) | 用 AI 客户端查 WireGuard 和 OpenVPN，通过 Memory 找回上次保存的网关关系，用预先开启的 Flight Recorder 回看故障前后的接口状态。|
 
 
 ## 国内热门AI产品
@@ -307,6 +319,7 @@
 | [听说了吗？（AnyMesgs）](https://anymesgs.com) | 用人话讲明白 AI 热点；中英日，附原文与 RSS，文章免费读。|
 | [Yesaas](https://yesaas.com/) | 刚发布网站的开发者，输入域名就能免费创建一个带官网直链的资料页，把这个页面分享给读者，邀请他们在实际试用后留下评论。|
 | [SeedTopic](https://seedtopic.com/home) | 面向独立开发者、出海 SaaS/AI 产品与跨境电商的自助 Reddit 营销与版规预检平台，发帖前自动检查目标 Subreddit 版规、Flair 与报价，提供独立登出态公网可见性核验与 48 小时删帖自动退分，按次积分无订阅。|
+| [Tool Index](https://toolindex.net/submit) | AI 工具、SaaS 和开发者软件目录，可以提交自己的产品。免费收录需要在你的网站放一个回链，大约排队八周；付费收录从 19.99 美元起，一次性付费，不需要回链。|
 
 ## 独立开发出海--数据库
 
@@ -329,6 +342,7 @@
 
 | 站点 | 简介 |
 | --- | --- |
+| [Better-Auth](https://better-auth.com/) | 我觉得的前端里最好的认证授权集成框架 |
 | [Clerk](https://www.linktre.cc/siteDetails/297) | 免费用户 5000 MAU |
 | [Logto](https://www.linktre.cc/siteDetails/298) | 登录鉴权，有云端版和开源的私有化部署版 |
 
@@ -435,7 +449,8 @@
 | [First Sale Arena](https://d349gmtlk3a606.cloudfront.net/five.html?lang=zh&src=linktre&demo=dev&plan=1) | 适合独立开发者录产品演示前用的小工具，先盲测两句产品开场，再用四个镜头拍完 30 秒演示。选 A、B，或者都划走。免费测试两句产品开场，不用注册。|
 | [字卡便當 CueBento](https://a88132100.github.io/RowReceipt/cuebento/#fit) | 导入 SRT 或 WebVTT，检查时间重叠，把选中的三句移到片段开头，试做带音效的透明动态字卡。|
 | [Duet 抖音小红书私信聚合](https://mrjuhe.cn) | 让同时运营抖音和小红书的商家与客服，在同一收件箱查看并回复两平台多账号私信，按平台、账号或未读状态筛选。|
-
+| [Caption Pace 字幕摘录](https://jsksjosk199-lang.github.io/caption-pace/notes/?lang=zh) | 导入访谈或课程的 SRT、WebVTT 字幕，搜到一句原话就能存成 PNG 卡片，勾选多句可导出带时间戳的 Markdown 或 TXT 笔记。|
+| [字幕快照](https://shot.o9k.cn/) | 从 B 站或抖音视频中选几句原话，保留第一帧画面，把后面的字幕拼成长图，长对话可手动分页。|
 
 ## 在线工具
 
@@ -506,12 +521,15 @@
 | [小店对账台](https://shopcheck-cn.zhanghuilong0419.chatgpt.site/) | 把订单和收款流水从 Excel 各复制两列，浏览器按单号合并分次付款和退款，找出总额相符却一单多收、另一单少收的情况。|
 | [TokenLedger Lite](https://task16873-boop.github.io/tokenledger-lite/) | 填入模型单价和调用量，免费试算每月 API 费用与缓存节省金额，也能在浏览器本地分析 JSONL 用量记录。|
 | [轻画 AI（LightCanvas AI）](https://lightcanvasai.com/zh-hans/?utm_source=linktre) | 免注册免费 AI 生图，从 15 组样图里选一张改中文提示词，也能生成透明背景的商品图和游戏道具，下载 PNG 不加水印。|
+| [AI多多网](https://aiduoduo.cc) | 汇总全网正规卡网和第三方渠道的 ChatGPT、Claude、Gemini、Grok 会员公开报价，按低价排序直接对比，附带订阅算账工具与开源 API 检测 CLI。|
+| [分类淘](https://chabijia.com/?from=linktre) | 淘宝/天猫、京东、拼多多下单前查隐藏优惠券与购物返利的网购工具，另含饿了么/美团外卖红包；免注册可看，iOS / 安卓 / 网页版都能用，基础功能免费（返利来自商家联盟佣金，比例 App 内明示，不承诺收益；新人免单限首单/金额上限/品类，以活动页为准）。|
 
 ## 在线游戏🎮
 
 | 站点 | 简介 |
 | --- | --- |
 | [Ant Games](https://antgames.ai/) | 总部位于新加坡的免费浏览器游戏站点，无需下载即可在网页中直接游玩.|
+| [Bopbop](https://www.bopbop.toys/) | 14 款免费互动玩具，能戳肥皂泡、洗赛车、敲蛋壳。用手指或鼠标就能玩，支持关闭声音，无需登录。|
 
 ## 跨境电商
 
@@ -548,6 +566,9 @@
 | [CamPaste](https://campaste.app/?utm_source=linktre&utm_medium=community&utm_campaign=qc_trial) | 查两件退货时，第一件是袖口跳线，第二件是印花偏位。等两件都拍完再去电脑翻照片，容易分不清哪张属于哪一单。可以先在电脑打开第一份售后草稿，用手机浏览器扫码、拍袖口，回到草稿里粘贴并核对，再换下一件。电脑要安装客户端，手机不用装应用，两端可以不在同一 Wi-Fi。|
 | [AI987 轻图批量](https://ai987.my/batch/) | 一次可处理最多 20 张商品图，逐张核对 KB 上限，可保留原像素并打包达标的 JPG，结果里分开列出图片合计和 ZIP 的实际字节数。|
 | [Google Trends Scraper](https://apify.com/orbots/google-trends-scraper) | 批量查询谷歌趋势（Google Trends）：一次填入关键词列表和多个国家，得到每个国家的热度走势和地区分布，可加选相关飙升词，并导出 CSV、Excel 或 JSON；需注册 Apify 账号，按量付费。|
+| [一卖 ERP](https://onesellerp.com/about.html?utm_source=linktre-tools&utm_medium=directory&utm_campaign=tk-sku-1224) | TikTok Shop 卖家可在同一后台按店核对订单规格和件数，绑店运营全免费，店铺数量不限，手动上架、管库存和打单发货也免费，可选 AI 另计。|
+| [CountRelay 两仓盘点练习](https://countrelay.deed.page/stocktake-test-zh.html) | 用两种商品、两个仓库的四行模拟记录，演示为什么按商品、按仓和全店的五个合计都对，逐行复点却各差两件。|
+| [Tablify](https://tablify.tech/) | 从可选择文字的 PDF 报价单提取表格，支持导出 Excel 或 CSV，方便按货号核对供应商调价。|
 
 ## Android应用
 
@@ -579,6 +600,7 @@
 | [BatteryHub](https://bigtiger12688.github.io/BatteryHub/zh/) | 在系统托盘查看蓝牙键盘、无线鼠标、耳机等外设的剩余电量。支持部分 2.4 GHz 接收器，可以给不同设备分别设定低电量提醒。|
 | [Termexo](https://github.com/gemron/Termexo) | 把 Claude Code、Codex 和 PowerShell 排在同一工作区。写代码时从悬浮窗看到哪个助手在等输入，点一下就回到对应终端。支持会话交接和 Git 差异查看。|
 | [Tacco](https://tacco.online/) | 把待办、便利签、晾衣绳、截图钉屏、本地录音、牛马计薪器、生日纪念日、随手记、剪贴板历史等小工具聚合在一个贴边悬停即显的面板里，不用挨个装软件、不用记功能在哪个软件里。|
+| [LeanFPS](https://leanfps.com/) | 在 Windows 上记录游戏每一帧的耗时。改画质前后各跑一遍同一段路，对照平均帧率、1% Low 和慢帧集中出现的位置。|
 
 ## Mac桌面应用
 
