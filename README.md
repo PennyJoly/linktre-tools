@@ -40,20 +40,14 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [KKB.ai](https://kkb.ai/zh) | 按用途和价格筛选 AI 工具，可在中、英、日三语间切换，也可免费提交自己的作品供编辑审核。|
-| [LeanFPS](https://leanfps.com/) | 在 Windows 上记录游戏每一帧的耗时。改画质前后各跑一遍同一段路，对照平均帧率、1% Low 和慢帧集中出现的位置。|
-| [Bopbop](https://www.bopbop.toys/) | 14 款免费互动玩具，能戳肥皂泡、洗赛车、敲蛋壳。用手指或鼠标就能玩，支持关闭声音，无需登录。|
-| [字幕快照](https://shot.o9k.cn/) | 从 B 站或抖音视频中选几句原话，保留第一帧画面，把后面的字幕拼成长图，长对话可手动分页。|
-| [分类淘](https://chabijia.com/?from=linktre) | 淘宝/天猫、京东、拼多多下单前查隐藏优惠券与购物返利的网购工具，另含饿了么/美团外卖红包；免注册可看，iOS / 安卓 / 网页版都能用，基础功能免费（返利来自商家联盟佣金，比例 App 内明示，不承诺收益；新人免单限首单/金额上限/品类，以活动页为准）。|
-| [Caption Pace 字幕摘录](https://jsksjosk199-lang.github.io/caption-pace/notes/?lang=zh) | 导入访谈或课程的 SRT、WebVTT 字幕，搜到一句原话就能存成 PNG 卡片，勾选多句可导出带时间戳的 Markdown 或 TXT 笔记。|
-| [Tool Index](https://toolindex.net/submit) | AI 工具、SaaS 和开发者软件目录，可以提交自己的产品。免费收录需要在你的网站放一个回链，大约排队八周；付费收录从 19.99 美元起，一次性付费，不需要回链。|
-| [LynxFlow AI 工具导航](https://www.lynxflow.co/) | 人工精选 410 款中英双语 AI 工具（20 个分类、每日自动巡检链接、开放 JSON 数据接口、免登录零付费墙）。|
-| [Tablify](https://tablify.tech/) | 从可选择文字的 PDF 报价单提取表格，支持导出 Excel 或 CSV，方便按货号核对供应商调价。|
-| [AI多多网](https://aiduoduo.cc) | 汇总全网正规卡网和第三方渠道的 ChatGPT、Claude、Gemini、Grok 会员公开报价，按低价排序直接对比，附带订阅算账工具与开源 API 检测 CLI。|
-| [MikroTik MCP](https://mikrotik-mcp.usestrict.dev) | 用 AI 客户端查 WireGuard 和 OpenVPN，通过 Memory 找回上次保存的网关关系，用预先开启的 Flight Recorder 回看故障前后的接口状态。|
-| [一卖 ERP](https://onesellerp.com/about.html?utm_source=linktre-tools&utm_medium=directory&utm_campaign=tk-sku-1224) | TikTok Shop 卖家可在同一后台按店核对订单规格和件数，绑店运营全免费，店铺数量不限，手动上架、管库存和打单发货也免费，可选 AI 另计。|
-| [CountRelay 两仓盘点练习](https://countrelay.deed.page/stocktake-test-zh.html) | 用两种商品、两个仓库的四行模拟记录，演示为什么按商品、按仓和全店的五个合计都对，逐行复点却各差两件。|
-| [Better-Auth](https://better-auth.com/) | 我觉得的前端里最好的认证授权集成框架 |
+| [波场交易失败原因查询](https://docs.tronergy.io/docs/guides/check-transaction) | 粘贴波场（TRON）交易哈希，查看交易为什么失败、花了多少 TRX、应该怎么改；免费，在浏览器中运行，不用登录，也不用连接钱包，页面为英文。|
+| [ExportFerry Vendor](https://exportferry.com/vendor-bill-file-matching/#zh) | 两家供应商都发来 invoice.pdf 时，用账单 CSV 里记录的路径和本机 PDF 目录逐笔核对，标出缺件和只对上了文件名的项目，避免只凭文件名配错账。|
+| [Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/google-takeout-json-zh) | 在浏览器本地核对 Google 相册导出的照片文件名和 JSON，标出重名冲突、缺失和待复核项，按城市对照拍摄时间。|
+| [黑客松日历](https://hackathon.51winwin.com/) | 免费的中文黑客松赛事目录，可筛选国内和全球线上比赛，查看报名截止日、作品提交时间、赛事简介及官方入口，浏览无需注册。|
+| [免费单号检查](https://shipment-id-check.mighty-dill-8092.chatgpt.site/#sample) | 发货表第 3 行的 000082 在仓库回传表第 2 行变成了 82，可以先用明细 ID P-02 找到对应行，再把两个单号粘进网页逐字核对。|
+| [Proxy Workbench](https://proxyworkbench.com/) | 一款免费的开源 VPN 与免费代理工具，支持 Windows、macOS、Linux 和 Android；公开服务器由第三方运营，不保证匿名性或任何地区的连接可用性。|
+| [NeuLume OCR](https://ocr.neulume.ai/developers/) | 专注视频硬字幕提取（SRT/WebVTT）与单批最高 1,000 张图片批量 OCR（XLSX/JSONL），提供在线 API v1 与本地 stdio MCP 连接器。|
+| [卡网大全](https://github.com/charleslee8266/cardnav-web) | 免费浏览的 AI 账号与官方订阅比价导航，聚合 1,000+ 商家、5 万+ 商品报价、46 个地区官方订阅月费参考、550+ 模型能力排行，以及避坑指南和 IP 纯净度检测等实用工具；仅做信息聚合，不参与交易。|
 
 
 
@@ -78,6 +72,7 @@
 | --- | --- |
 | [LynxFlow AI 工具导航](https://www.lynxflow.co/) | 人工精选 410 款中英双语 AI 工具（20 个分类、每日自动巡检链接、开放 JSON 数据接口、免登录零付费墙）。|
 | [KKB.ai](https://kkb.ai/zh) | 按用途和价格筛选 AI 工具，可在中、英、日三语间切换，也可免费提交自己的作品供编辑审核。|
+
 
 
 ## 国外热门AI产品
@@ -226,6 +221,7 @@
 | [Inplain](https://inplain.app) | 把 AI 输出变成可编辑、可分享链接的报告与 PPT；支持导出 PPTX、DOCX、XLSX、PDF，CLI 和 MCP server 开源。|
 | [白日梦想家 Story](https://hidaydream.com/?from=linktre) | 写下人物关系和故事开头，自己决定主角的行动，让 AI 接着写其他人的反应，随时存档，换设备也能继续。|
 | [Piⁿ](https://github.com/zhexusun10/Pi-n) | 基于 Pi 的本地 AI 编程工作台。修 bug 时在对话旁看代码差异，拉开底部终端就能复跑测试。切到 Compile 后，多个 Pi 可以并行开发接口、页面和后台任务。|
+| [NeuLume OCR](https://ocr.neulume.ai/developers/) | 专注视频硬字幕提取（SRT/WebVTT）与单批最高 1,000 张图片批量 OCR（XLSX/JSONL），提供在线 API v1 与本地 stdio MCP 连接器。|
 
 ## ip代理
 
@@ -427,6 +423,7 @@
 | [ChatTable](https://github.com/Garyxie-ing/chattable) | 把 GPT、DeepSeek、Claude 等多个 AI 拉上同一张桌子群聊讨论，开完会出结果（会议模式 + 自动纪要/投票）。|
 | [Hearl](https://hearl.org/) | 监听 X、Reddit、HN 的产品讨论并跟进到闭环：AI 判断是否相关、是否需要回复和紧急程度，每条对话可指定负责人和截止时间，有免费版，代码 MIT 开源。|
 | [知途 · 拾价](https://github.com/hhtower/price-comparison) | 一个帮你省钱的 AI 订阅比价平台，支持 AI 导购、Skill 和 MCP。|
+| [卡网大全](https://github.com/charleslee8266/cardnav-web) | 免费浏览的 AI 账号与官方订阅比价导航，聚合 1,000+ 商家、5 万+ 商品报价、46 个地区官方订阅月费参考、550+ 模型能力排行，以及避坑指南和 IP 纯净度检测等实用工具；仅做信息聚合，不参与交易。|
 
 ## 媒体运营
 
@@ -523,6 +520,9 @@
 | [轻画 AI（LightCanvas AI）](https://lightcanvasai.com/zh-hans/?utm_source=linktre) | 免注册免费 AI 生图，从 15 组样图里选一张改中文提示词，也能生成透明背景的商品图和游戏道具，下载 PNG 不加水印。|
 | [AI多多网](https://aiduoduo.cc) | 汇总全网正规卡网和第三方渠道的 ChatGPT、Claude、Gemini、Grok 会员公开报价，按低价排序直接对比，附带订阅算账工具与开源 API 检测 CLI。|
 | [分类淘](https://chabijia.com/?from=linktre) | 淘宝/天猫、京东、拼多多下单前查隐藏优惠券与购物返利的网购工具，另含饿了么/美团外卖红包；免注册可看，iOS / 安卓 / 网页版都能用，基础功能免费（返利来自商家联盟佣金，比例 App 内明示，不承诺收益；新人免单限首单/金额上限/品类，以活动页为准）。|
+| [黑客松日历](https://hackathon.51winwin.com/) | 免费的中文黑客松赛事目录，可筛选国内和全球线上比赛，查看报名截止日、作品提交时间、赛事简介及官方入口，浏览无需注册。|
+| [Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/google-takeout-json-zh) | 在浏览器本地核对 Google 相册导出的照片文件名和 JSON，标出重名冲突、缺失和待复核项，按城市对照拍摄时间。|
+| [波场交易失败原因查询](https://docs.tronergy.io/docs/guides/check-transaction) | 粘贴波场（TRON）交易哈希，查看交易为什么失败、花了多少 TRX、应该怎么改；免费，在浏览器中运行，不用登录，也不用连接钱包，页面为英文。|
 
 ## 在线游戏🎮
 
@@ -569,6 +569,8 @@
 | [一卖 ERP](https://onesellerp.com/about.html?utm_source=linktre-tools&utm_medium=directory&utm_campaign=tk-sku-1224) | TikTok Shop 卖家可在同一后台按店核对订单规格和件数，绑店运营全免费，店铺数量不限，手动上架、管库存和打单发货也免费，可选 AI 另计。|
 | [CountRelay 两仓盘点练习](https://countrelay.deed.page/stocktake-test-zh.html) | 用两种商品、两个仓库的四行模拟记录，演示为什么按商品、按仓和全店的五个合计都对，逐行复点却各差两件。|
 | [Tablify](https://tablify.tech/) | 从可选择文字的 PDF 报价单提取表格，支持导出 Excel 或 CSV，方便按货号核对供应商调价。|
+| [免费单号检查](https://shipment-id-check.mighty-dill-8092.chatgpt.site/#sample) | 发货表第 3 行的 000082 在仓库回传表第 2 行变成了 82，可以先用明细 ID P-02 找到对应行，再把两个单号粘进网页逐字核对。|
+| [ExportFerry Vendor](https://exportferry.com/vendor-bill-file-matching/#zh) | 两家供应商都发来 invoice.pdf 时，用账单 CSV 里记录的路径和本机 PDF 目录逐笔核对，标出缺件和只对上了文件名的项目，避免只凭文件名配错账。|
 
 ## Android应用
 
@@ -577,6 +579,7 @@
 | [LiveBridge](https://play.google.com/store/apps/details?id=local.livebridge.free) | 看外语产品演示或直播时，兼容的播放器如果没有现成字幕，LiveBridge 可以识别正在播放的语音并叠加翻译。遇到陌生的术语，也可以对照刚刚识别出的原文。需要 Android 11 及以上、网络连接，以及允许捕获音频的应用；识别结果和延迟会因环境而异。可免费下载，有自选激励广告和应用内购买。|
 | [4TEEN Wallet](https://4teen.me/app) | 面向 iPhone、iPad 和 Android 的 TRON 自托管钱包。用户可以创建或导入用于签名的钱包、管理 TRX 和支持的 TRC-20 资产，也可以添加只读地址查看余额和交易记录。应用支持扫码填写收款地址，并在签名前展示转账确认信息。|
 | [猛男相册](https://play.google.com/store/apps/details?id=ltd.escapinggravity.stillframe&referrer=utm_source%3Dlinktre%26utm_medium%3Dreferral%26utm_campaign%3Dmr1219) | 旅行拍了十几张同一片日落，留哪张？猛男相册 MachoRoll 帮你在本机选片、自动裁切，保存后可选择清理备选。一次最多 100 张，支持 iPhone、iPad、Mac 和 Android。|
+| [Proxy Workbench](https://proxyworkbench.com/) | 一款免费的开源 VPN 与免费代理工具，支持 Windows、macOS、Linux 和 Android；公开服务器由第三方运营，不保证匿名性或任何地区的连接可用性。|
 
 
 ## Ios应用
@@ -586,6 +589,7 @@
 | [Telo Health by BlynkAI](https://telo.blynkai.app/zh/) | Telo 从 Apple 健康同步用户选择共享的睡眠、心率变异性（HRV）和运动记录，用于查看每日状态和回顾健康日志。用户也可以通过 OAuth 授权兼容的 AI 助手，查询已同步的记录，并在 Telo 中撤销授权。|
 | [4TEEN Wallet](https://4teen.me/app) | 面向 iPhone、iPad 和 Android 的 TRON 自托管钱包。用户可以创建或导入用于签名的钱包、管理 TRX 和支持的 TRC-20 资产，也可以添加只读地址查看余额和交易记录。应用支持扫码填写收款地址，并在签名前展示转账确认信息。|
 | [猛男相册](https://apps.apple.com/cn/app/%E7%8C%9B%E7%94%B7%E7%9B%B8%E5%86%8C/id6821314693) | 旅行拍了十几张同一片日落，留哪张？猛男相册 MachoRoll 帮你在本机选片、自动裁切，保存后可选择清理备选。一次最多 100 张，支持 iPhone、iPad、Mac 和 Android。|
+| [Proxy Workbench](https://proxyworkbench.com/) | 一款免费的开源 VPN 与免费代理工具，支持 Windows、macOS、Linux 和 Android；公开服务器由第三方运营，不保证匿名性或任何地区的连接可用性。|
 
 ## Windows桌面应用
 
@@ -601,6 +605,7 @@
 | [Termexo](https://github.com/gemron/Termexo) | 把 Claude Code、Codex 和 PowerShell 排在同一工作区。写代码时从悬浮窗看到哪个助手在等输入，点一下就回到对应终端。支持会话交接和 Git 差异查看。|
 | [Tacco](https://tacco.online/) | 把待办、便利签、晾衣绳、截图钉屏、本地录音、牛马计薪器、生日纪念日、随手记、剪贴板历史等小工具聚合在一个贴边悬停即显的面板里，不用挨个装软件、不用记功能在哪个软件里。|
 | [LeanFPS](https://leanfps.com/) | 在 Windows 上记录游戏每一帧的耗时。改画质前后各跑一遍同一段路，对照平均帧率、1% Low 和慢帧集中出现的位置。|
+| [Proxy Workbench](https://proxyworkbench.com/) | 一款免费的开源 VPN 与免费代理工具，支持 Windows、macOS、Linux 和 Android；公开服务器由第三方运营，不保证匿名性或任何地区的连接可用性。|
 
 ## Mac桌面应用
 
@@ -611,5 +616,6 @@
 | [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用.|
 | [镜宠 TwinPet](https://twinpet.ai/zh-hans/) | 用自家猫狗的照片做一个专属桌宠，平时就窝在桌面一角。点它挥手时，它会先坐起来，挥挥爪子，再窝回去，动作之间没有硬切。创建和基础待机免费，额外动作可按次购买，部分可以分享解锁。|
 | [Tacco](https://tacco.online/) | 把待办、便利签、晾衣绳、截图钉屏、本地录音、牛马计薪器、生日纪念日、随手记、剪贴板历史等小工具聚合在一个贴边悬停即显的面板里，不用挨个装软件、不用记功能在哪个软件里。|
+| [Proxy Workbench](https://proxyworkbench.com/) | 一款免费的开源 VPN 与免费代理工具，支持 Windows、macOS、Linux 和 Android；公开服务器由第三方运营，不保证匿名性或任何地区的连接可用性。|
 
 
