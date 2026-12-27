@@ -40,10 +40,10 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [波场交易失败原因查询](https://docs.tronergy.io/docs/guides/check-transaction) | 粘贴波场（TRON）交易哈希，查看交易为什么失败、花了多少 TRX、应该怎么改；免费，在浏览器中运行，不用登录，也不用连接钱包，页面为英文。|
-| [ExportFerry Vendor](https://exportferry.com/vendor-bill-file-matching/#zh) | 两家供应商都发来 invoice.pdf 时，用账单 CSV 里记录的路径和本机 PDF 目录逐笔核对，标出缺件和只对上了文件名的项目，避免只凭文件名配错账。|
-| [Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/google-takeout-json-zh) | 在浏览器本地核对 Google 相册导出的照片文件名和 JSON，标出重名冲突、缺失和待复核项，按城市对照拍摄时间。|
-| [黑客松日历](https://hackathon.51winwin.com/) | 免费的中文黑客松赛事目录，可筛选国内和全球线上比赛，查看报名截止日、作品提交时间、赛事简介及官方入口，浏览无需注册。|
+| [skydive_worker 飞书图片与附件检查](https://octer-ai.github.io/skydive_worker/check-files/zh.html) | 把截图和录屏一起拖进网页，按 skydive_worker 的飞书发送规则，逐件看哪些能发图片、哪些要改发附件、哪些需要先压缩。|
+| [uvim](https://www.uvim.app/) | 免费开源的 Mac 菜单栏应用，为文本输入框提供系统级 Vim 模式，在备忘录、浏览器网页等处按 Esc 即可用 Vim 命令编辑文字。|
+| [软件席位阶梯报价核对](https://www.workbuddy.cn/share/asset?shareCode=WJpXAasHGLWXXJv17qXbna&sig=LJpJPowvf06OUC1F) | 粘贴脱敏的软件席位报价，核对阶梯价、买赠、扩容和续费，在确认的采购范围内比较哪种买法总价更低。|
+| [IsIPOK](https://isipok.com/?utm_source=github&utm_medium=linktre_tools) | 多源交叉排查 IP 归属与信誉的工具，把多家数据库、BGP 上游机房占比、跨区广播声明、PTR 反向解析与 15 源公开黑名单摊在一页，支持一次对比 20 个 IP 及一键隐藏 IP。|
 | [免费单号检查](https://shipment-id-check.mighty-dill-8092.chatgpt.site/#sample) | 发货表第 3 行的 000082 在仓库回传表第 2 行变成了 82，可以先用明细 ID P-02 找到对应行，再把两个单号粘进网页逐字核对。|
 | [Proxy Workbench](https://proxyworkbench.com/) | 一款免费的开源 VPN 与免费代理工具，支持 Windows、macOS、Linux 和 Android；公开服务器由第三方运营，不保证匿名性或任何地区的连接可用性。|
 | [NeuLume OCR](https://ocr.neulume.ai/developers/) | 专注视频硬字幕提取（SRT/WebVTT）与单批最高 1,000 张图片批量 OCR（XLSX/JSONL），提供在线 API v1 与本地 stdio MCP 连接器。|
@@ -64,7 +64,7 @@
  | [FeedMCP](https://feedmcp.com/zh/) | 无需登录和 Cookie，让 AI 直接读取小红书、抖音、微信公众号、B站、微博、知乎、TikTok、YouTube、Instagram、X 等 21 个海内外平台公开数据的远程 MCP、REST API 与免费在线工具。|
  | [同款 YesThis](https://tongkuan.app/agents/) | 给 AI 助手一组英文单词，生成可直接分享的找词游戏。也可以把一段知识点做成带解析的三题小测。|
  | [人生窗口期](https://github.com/pkuhanchao-lgtm/LifeWindows) | 一个想转行、家里还有孩子的人，今年先做哪几件事？试试这个 Skill 目录就能看见结果。|
-
+ | [软件席位阶梯报价核对](https://www.workbuddy.cn/share/asset?shareCode=WJpXAasHGLWXXJv17qXbna&sig=LJpJPowvf06OUC1F) | 粘贴脱敏的软件席位报价，核对阶梯价、买赠、扩容和续费，在确认的采购范围内比较哪种买法总价更低。|
 
 ## AI工具导航
 
@@ -240,6 +240,11 @@
 | [TronixRent](https://tronix.rent/zh/tron-energy-api) | 开发钱包时，同样是转一笔 USDT，界面上不宜只显示一个固定的 TRX 手续费。Energy 对应合约执行，Bandwidth 对应交易数据。我们的公开接口按场景分别给出两项资源的估算，便于在确认页面解释费用。估算不是链上最终扣费，实际消耗以交易回执为准。|
 
 
+## 独立开发出海--网络诊断
+
+| 站点 | 简介 |
+| --- | --- |
+| [IsIPOK](https://isipok.com/?utm_source=github&utm_medium=linktre_tools) | 多源交叉排查 IP 归属与信誉的工具，把多家数据库、BGP 上游机房占比、跨区广播声明、PTR 反向解析与 15 源公开黑名单摊在一页，支持一次对比 20 个 IP 及一键隐藏 IP。|
 
 ## 独立开发出海--部署与托管
 
@@ -448,6 +453,7 @@
 | [Duet 抖音小红书私信聚合](https://mrjuhe.cn) | 让同时运营抖音和小红书的商家与客服，在同一收件箱查看并回复两平台多账号私信，按平台、账号或未读状态筛选。|
 | [Caption Pace 字幕摘录](https://jsksjosk199-lang.github.io/caption-pace/notes/?lang=zh) | 导入访谈或课程的 SRT、WebVTT 字幕，搜到一句原话就能存成 PNG 卡片，勾选多句可导出带时间戳的 Markdown 或 TXT 笔记。|
 | [字幕快照](https://shot.o9k.cn/) | 从 B 站或抖音视频中选几句原话，保留第一帧画面，把后面的字幕拼成长图，长对话可手动分页。|
+| [skydive_worker 飞书图片与附件检查](https://octer-ai.github.io/skydive_worker/check-files/zh.html) | 把截图和录屏一起拖进网页，按 skydive_worker 的飞书发送规则，逐件看哪些能发图片、哪些要改发附件、哪些需要先压缩。|
 
 ## 在线工具
 
@@ -617,5 +623,6 @@
 | [镜宠 TwinPet](https://twinpet.ai/zh-hans/) | 用自家猫狗的照片做一个专属桌宠，平时就窝在桌面一角。点它挥手时，它会先坐起来，挥挥爪子，再窝回去，动作之间没有硬切。创建和基础待机免费，额外动作可按次购买，部分可以分享解锁。|
 | [Tacco](https://tacco.online/) | 把待办、便利签、晾衣绳、截图钉屏、本地录音、牛马计薪器、生日纪念日、随手记、剪贴板历史等小工具聚合在一个贴边悬停即显的面板里，不用挨个装软件、不用记功能在哪个软件里。|
 | [Proxy Workbench](https://proxyworkbench.com/) | 一款免费的开源 VPN 与免费代理工具，支持 Windows、macOS、Linux 和 Android；公开服务器由第三方运营，不保证匿名性或任何地区的连接可用性。|
+| [uvim](https://www.uvim.app/) | 免费开源的 Mac 菜单栏应用，为文本输入框提供系统级 Vim 模式，在备忘录、浏览器网页等处按 Esc 即可用 Vim 命令编辑文字。|
 
 
