@@ -48,7 +48,13 @@
 | [数卡星球 Shuka Planet](https://shukaplanet.com/) | 免费的 AI 订阅公开报价比价与付款排障信息站，按日整理 ChatGPT Plus、Claude、Gemini、Grok、Cursor 等订阅的市场报价，逐条标注交付方式（直充/卡密/成品号）、质保口径、样本量与更新时间，并披露自营店条目，不做付费排名。|
 | [AIGC Ultra Prompt](https://prompt.aigcultra.com/) | 通过真实生成样片比较不同模型的镜头运动，支持提示词复制和格式转换，无需注册。|
 | [稿清单 · 改稿费计算器](https://www.covolv.cn/gaoqingdan.html) | 按约定免费轮次和实际修改进度，计算本次剪辑、设计改稿应加收的费用，并生成可复制的客户确认文字。|
-
+| [Route Canvas](https://github.com/wlgljh/route-canvas) | 把 SQLite 副本里的列连到 GET 请求参数和返回字段，改一个仓库代号就能对照两地库存、查看对应 SQL，还能导出可单独运行的 Python 查询脚本。|
+| [搜盘岛年会流程与预算试算器](https://soupandao.top/r/event-sheet#trial) | 改晚餐时长就能看到几点散场，按参加人数估算费用，还能分别保存来宾节目单和预算图。|
+| [buymeatokens](https://buymeatokens.com) | 开源（AGPL-3.0）的支持页面和 README 徽章，使用者帮维护者分担 AI 编程费用；款项直接进维护者自己的 PayPal 或 Stripe，平台抽成 0%（支付服务商手续费照常）。网站为英文。|
+| [库位复点助手](https://sku-label-print.grey-bud-2177.chatgpt.site/recheck) | 账面和实盘都是 26 件，点选两个库位就能看出同一货号在一处少了 2 件、另一处多了 2 件，还能免费打印不带参考数量的 A4 复点样单。|
+| [GavinAI Token 计算器](https://www.gavinai.xyz/tools/token-counter) | 浏览器本地计算中文、英文和代码的 Token，免费免登录，支持 o200k_base 与 cl100k_base 两种分词方式，不上传输入文本。|
+| [箱算簿](https://xiangsuanbu.joviallobster1024.chatgpt.site/) | 外贸跟单员填入单件尺寸、重量和订单量，用仓库现有纸箱和运价比较同一货号的分箱费用，复制不含成本明细的客户报价。|
+| [Prism](https://thamaraiselvans2005.github.io/prism/) | 独立开发者可以在浏览器里切换语言和字号，对比结账按钮的截断与换行效果，也可以在本地核对两份 JSON 语言包是否缺少键或占位符。|
 
 
 
@@ -429,6 +435,7 @@
 | [Hearl](https://hearl.org/) | 监听 X、Reddit、HN 的产品讨论并跟进到闭环：AI 判断是否相关、是否需要回复和紧急程度，每条对话可指定负责人和截止时间，有免费版，代码 MIT 开源。|
 | [知途 · 拾价](https://github.com/hhtower/price-comparison) | 一个帮你省钱的 AI 订阅比价平台，支持 AI 导购、Skill 和 MCP。|
 | [卡网大全](https://github.com/charleslee8266/cardnav-web) | 免费浏览的 AI 账号与官方订阅比价导航，聚合 1,000+ 商家、5 万+ 商品报价、46 个地区官方订阅月费参考、550+ 模型能力排行，以及避坑指南和 IP 纯净度检测等实用工具；仅做信息聚合，不参与交易。|
+| [buymeatokens](https://buymeatokens.com) | 开源（AGPL-3.0）的支持页面和 README 徽章，使用者帮维护者分担 AI 编程费用；款项直接进维护者自己的 PayPal 或 Stripe，平台抽成 0%（支付服务商手续费照常）。网站为英文。|
 
 ## 媒体运营
 
@@ -531,6 +538,9 @@
 | [Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/google-takeout-json-zh) | 在浏览器本地核对 Google 相册导出的照片文件名和 JSON，标出重名冲突、缺失和待复核项，按城市对照拍摄时间。|
 | [波场交易失败原因查询](https://docs.tronergy.io/docs/guides/check-transaction) | 粘贴波场（TRON）交易哈希，查看交易为什么失败、花了多少 TRX、应该怎么改；免费，在浏览器中运行，不用登录，也不用连接钱包，页面为英文。|
 | [稿清单 · 改稿费计算器](https://www.covolv.cn/gaoqingdan.html) | 按约定免费轮次和实际修改进度，计算本次剪辑、设计改稿应加收的费用，并生成可复制的客户确认文字。|
+| [搜盘岛年会流程与预算试算器](https://soupandao.top/r/event-sheet#trial) | 改晚餐时长就能看到几点散场，按参加人数估算费用，还能分别保存来宾节目单和预算图。|
+| [GavinAI Token 计算器](https://www.gavinai.xyz/tools/token-counter) | 浏览器本地计算中文、英文和代码的 Token，免费免登录，支持 o200k_base 与 cl100k_base 两种分词方式，不上传输入文本。|
+| [Prism](https://thamaraiselvans2005.github.io/prism/) | 独立开发者可以在浏览器里切换语言和字号，对比结账按钮的截断与换行效果，也可以在本地核对两份 JSON 语言包是否缺少键或占位符。|
 
 ## 在线游戏🎮
 
@@ -579,6 +589,8 @@
 | [Tablify](https://tablify.tech/) | 从可选择文字的 PDF 报价单提取表格，支持导出 Excel 或 CSV，方便按货号核对供应商调价。|
 | [免费单号检查](https://shipment-id-check.mighty-dill-8092.chatgpt.site/#sample) | 发货表第 3 行的 000082 在仓库回传表第 2 行变成了 82，可以先用明细 ID P-02 找到对应行，再把两个单号粘进网页逐字核对。|
 | [ExportFerry Vendor](https://exportferry.com/vendor-bill-file-matching/#zh) | 两家供应商都发来 invoice.pdf 时，用账单 CSV 里记录的路径和本机 PDF 目录逐笔核对，标出缺件和只对上了文件名的项目，避免只凭文件名配错账。|
+| [库位复点助手](https://sku-label-print.grey-bud-2177.chatgpt.site/recheck) | 账面和实盘都是 26 件，点选两个库位就能看出同一货号在一处少了 2 件、另一处多了 2 件，还能免费打印不带参考数量的 A4 复点样单。|
+| [箱算簿](https://xiangsuanbu.joviallobster1024.chatgpt.site/) | 外贸跟单员填入单件尺寸、重量和订单量，用仓库现有纸箱和运价比较同一货号的分箱费用，复制不含成本明细的客户报价。|
 
 ## Android应用
 
@@ -614,6 +626,7 @@
 | [Tacco](https://tacco.online/) | 把待办、便利签、晾衣绳、截图钉屏、本地录音、牛马计薪器、生日纪念日、随手记、剪贴板历史等小工具聚合在一个贴边悬停即显的面板里，不用挨个装软件、不用记功能在哪个软件里。|
 | [LeanFPS](https://leanfps.com/) | 在 Windows 上记录游戏每一帧的耗时。改画质前后各跑一遍同一段路，对照平均帧率、1% Low 和慢帧集中出现的位置。|
 | [Proxy Workbench](https://proxyworkbench.com/) | 一款免费的开源 VPN 与免费代理工具，支持 Windows、macOS、Linux 和 Android；公开服务器由第三方运营，不保证匿名性或任何地区的连接可用性。|
+| [Route Canvas](https://github.com/wlgljh/route-canvas) | 把 SQLite 副本里的列连到 GET 请求参数和返回字段，改一个仓库代号就能对照两地库存、查看对应 SQL，还能导出可单独运行的 Python 查询脚本。|
 
 ## Mac桌面应用
 
