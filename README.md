@@ -44,10 +44,10 @@
 | [uvim](https://www.uvim.app/) | 免费开源的 Mac 菜单栏应用，为文本输入框提供系统级 Vim 模式，在备忘录、浏览器网页等处按 Esc 即可用 Vim 命令编辑文字。|
 | [软件席位阶梯报价核对](https://www.workbuddy.cn/share/asset?shareCode=WJpXAasHGLWXXJv17qXbna&sig=LJpJPowvf06OUC1F) | 粘贴脱敏的软件席位报价，核对阶梯价、买赠、扩容和续费，在确认的采购范围内比较哪种买法总价更低。|
 | [IsIPOK](https://isipok.com/?utm_source=github&utm_medium=linktre_tools) | 多源交叉排查 IP 归属与信誉的工具，把多家数据库、BGP 上游机房占比、跨区广播声明、PTR 反向解析与 15 源公开黑名单摊在一页，支持一次对比 20 个 IP 及一键隐藏 IP。|
-| [免费单号检查](https://shipment-id-check.mighty-dill-8092.chatgpt.site/#sample) | 发货表第 3 行的 000082 在仓库回传表第 2 行变成了 82，可以先用明细 ID P-02 找到对应行，再把两个单号粘进网页逐字核对。|
-| [Proxy Workbench](https://proxyworkbench.com/) | 一款免费的开源 VPN 与免费代理工具，支持 Windows、macOS、Linux 和 Android；公开服务器由第三方运营，不保证匿名性或任何地区的连接可用性。|
-| [NeuLume OCR](https://ocr.neulume.ai/developers/) | 专注视频硬字幕提取（SRT/WebVTT）与单批最高 1,000 张图片批量 OCR（XLSX/JSONL），提供在线 API v1 与本地 stdio MCP 连接器。|
-| [卡网大全](https://github.com/charleslee8266/cardnav-web) | 免费浏览的 AI 账号与官方订阅比价导航，聚合 1,000+ 商家、5 万+ 商品报价、46 个地区官方订阅月费参考、550+ 模型能力排行，以及避坑指南和 IP 纯净度检测等实用工具；仅做信息聚合，不参与交易。|
+| [PulseRadar 商家口碑助手](https://yuqing.honghongshu.cn/) | 用品牌名、门店名或产品词查小红书和抖音上的公开讨论，对照原帖排除同名干扰，按风险等级筛出要先核实的内容。|
+| [数卡星球 Shuka Planet](https://shukaplanet.com/) | 免费的 AI 订阅公开报价比价与付款排障信息站，按日整理 ChatGPT Plus、Claude、Gemini、Grok、Cursor 等订阅的市场报价，逐条标注交付方式（直充/卡密/成品号）、质保口径、样本量与更新时间，并披露自营店条目，不做付费排名。|
+| [AIGC Ultra Prompt](https://prompt.aigcultra.com/) | 通过真实生成样片比较不同模型的镜头运动，支持提示词复制和格式转换，无需注册。|
+| [稿清单 · 改稿费计算器](https://www.covolv.cn/gaoqingdan.html) | 按约定免费轮次和实际修改进度，计算本次剪辑、设计改稿应加收的费用，并生成可复制的客户确认文字。|
 
 
 
@@ -72,7 +72,7 @@
 | --- | --- |
 | [LynxFlow AI 工具导航](https://www.lynxflow.co/) | 人工精选 410 款中英双语 AI 工具（20 个分类、每日自动巡检链接、开放 JSON 数据接口、免登录零付费墙）。|
 | [KKB.ai](https://kkb.ai/zh) | 按用途和价格筛选 AI 工具，可在中、英、日三语间切换，也可免费提交自己的作品供编辑审核。|
-
+| [数卡星球 Shuka Planet](https://shukaplanet.com/) | 免费的 AI 订阅公开报价比价与付款排障信息站，按日整理 ChatGPT Plus、Claude、Gemini、Grok、Cursor 等订阅的市场报价，逐条标注交付方式（直充/卡密/成品号）、质保口径、样本量与更新时间，并披露自营店条目，不做付费排名。|
 
 
 ## 国外热门AI产品
@@ -163,7 +163,7 @@
 | [Adun](https://adun.dev/) | Adun 会检查你的解题思路，然后给你一道新题，让你在没有提示的情况下独立作答。|
 | [Seele AI](https://www.seeles.ai/) | 独立开发者可以用文字描述玩法，生成可运行的游戏，在浏览器里调整关卡和角色行为，再发布一个网页链接给试玩者。也可以从参考图生成 3D 道具。|
 | [MikroTik MCP](https://mikrotik-mcp.usestrict.dev) | 用 AI 客户端查 WireGuard 和 OpenVPN，通过 Memory 找回上次保存的网关关系，用预先开启的 Flight Recorder 回看故障前后的接口状态。|
-
+| [AIGC Ultra Prompt](https://prompt.aigcultra.com/) | 通过真实生成样片比较不同模型的镜头运动，支持提示词复制和格式转换，无需注册。|
 
 ## 国内热门AI产品
 
@@ -454,6 +454,7 @@
 | [Caption Pace 字幕摘录](https://jsksjosk199-lang.github.io/caption-pace/notes/?lang=zh) | 导入访谈或课程的 SRT、WebVTT 字幕，搜到一句原话就能存成 PNG 卡片，勾选多句可导出带时间戳的 Markdown 或 TXT 笔记。|
 | [字幕快照](https://shot.o9k.cn/) | 从 B 站或抖音视频中选几句原话，保留第一帧画面，把后面的字幕拼成长图，长对话可手动分页。|
 | [skydive_worker 飞书图片与附件检查](https://octer-ai.github.io/skydive_worker/check-files/zh.html) | 把截图和录屏一起拖进网页，按 skydive_worker 的飞书发送规则，逐件看哪些能发图片、哪些要改发附件、哪些需要先压缩。|
+| [PulseRadar 商家口碑助手](https://yuqing.honghongshu.cn/) | 用品牌名、门店名或产品词查小红书和抖音上的公开讨论，对照原帖排除同名干扰，按风险等级筛出要先核实的内容。|
 
 ## 在线工具
 
@@ -529,6 +530,7 @@
 | [黑客松日历](https://hackathon.51winwin.com/) | 免费的中文黑客松赛事目录，可筛选国内和全球线上比赛，查看报名截止日、作品提交时间、赛事简介及官方入口，浏览无需注册。|
 | [Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/google-takeout-json-zh) | 在浏览器本地核对 Google 相册导出的照片文件名和 JSON，标出重名冲突、缺失和待复核项，按城市对照拍摄时间。|
 | [波场交易失败原因查询](https://docs.tronergy.io/docs/guides/check-transaction) | 粘贴波场（TRON）交易哈希，查看交易为什么失败、花了多少 TRX、应该怎么改；免费，在浏览器中运行，不用登录，也不用连接钱包，页面为英文。|
+| [稿清单 · 改稿费计算器](https://www.covolv.cn/gaoqingdan.html) | 按约定免费轮次和实际修改进度，计算本次剪辑、设计改稿应加收的费用，并生成可复制的客户确认文字。|
 
 ## 在线游戏🎮
 
