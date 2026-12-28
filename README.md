@@ -79,6 +79,7 @@
 | [LynxFlow AI 工具导航](https://www.lynxflow.co/) | 人工精选 410 款中英双语 AI 工具（20 个分类、每日自动巡检链接、开放 JSON 数据接口、免登录零付费墙）。|
 | [KKB.ai](https://kkb.ai/zh) | 按用途和价格筛选 AI 工具，可在中、英、日三语间切换，也可免费提交自己的作品供编辑审核。|
 | [数卡星球 Shuka Planet](https://shukaplanet.com/) | 免费的 AI 订阅公开报价比价与付款排障信息站，按日整理 ChatGPT Plus、Claude、Gemini、Grok、Cursor 等订阅的市场报价，逐条标注交付方式（直充/卡密/成品号）、质保口径、样本量与更新时间，并披露自营店条目，不做付费排名。|
+| [WarpNav 曲速导航](https://warpnav.com/) | 按用途整理 AI 工具与 GitHub 开源项目的中文导航站，附软件使用指南与技术科普。 |
 
 
 ## 国外热门AI产品
