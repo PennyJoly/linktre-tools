@@ -40,21 +40,16 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [skydive_worker 飞书图片与附件检查](https://octer-ai.github.io/skydive_worker/check-files/zh.html) | 把截图和录屏一起拖进网页，按 skydive_worker 的飞书发送规则，逐件看哪些能发图片、哪些要改发附件、哪些需要先压缩。|
-| [uvim](https://www.uvim.app/) | 免费开源的 Mac 菜单栏应用，为文本输入框提供系统级 Vim 模式，在备忘录、浏览器网页等处按 Esc 即可用 Vim 命令编辑文字。|
-| [软件席位阶梯报价核对](https://www.workbuddy.cn/share/asset?shareCode=WJpXAasHGLWXXJv17qXbna&sig=LJpJPowvf06OUC1F) | 粘贴脱敏的软件席位报价，核对阶梯价、买赠、扩容和续费，在确认的采购范围内比较哪种买法总价更低。|
-| [IsIPOK](https://isipok.com/?utm_source=github&utm_medium=linktre_tools) | 多源交叉排查 IP 归属与信誉的工具，把多家数据库、BGP 上游机房占比、跨区广播声明、PTR 反向解析与 15 源公开黑名单摊在一页，支持一次对比 20 个 IP 及一键隐藏 IP。|
-| [PulseRadar 商家口碑助手](https://yuqing.honghongshu.cn/) | 用品牌名、门店名或产品词查小红书和抖音上的公开讨论，对照原帖排除同名干扰，按风险等级筛出要先核实的内容。|
-| [数卡星球 Shuka Planet](https://shukaplanet.com/) | 免费的 AI 订阅公开报价比价与付款排障信息站，按日整理 ChatGPT Plus、Claude、Gemini、Grok、Cursor 等订阅的市场报价，逐条标注交付方式（直充/卡密/成品号）、质保口径、样本量与更新时间，并披露自营店条目，不做付费排名。|
-| [AIGC Ultra Prompt](https://prompt.aigcultra.com/) | 通过真实生成样片比较不同模型的镜头运动，支持提示词复制和格式转换，无需注册。|
-| [稿清单 · 改稿费计算器](https://www.covolv.cn/gaoqingdan.html) | 按约定免费轮次和实际修改进度，计算本次剪辑、设计改稿应加收的费用，并生成可复制的客户确认文字。|
-| [Route Canvas](https://github.com/wlgljh/route-canvas) | 把 SQLite 副本里的列连到 GET 请求参数和返回字段，改一个仓库代号就能对照两地库存、查看对应 SQL，还能导出可单独运行的 Python 查询脚本。|
-| [搜盘岛年会流程与预算试算器](https://soupandao.top/r/event-sheet#trial) | 改晚餐时长就能看到几点散场，按参加人数估算费用，还能分别保存来宾节目单和预算图。|
-| [buymeatokens](https://buymeatokens.com) | 开源（AGPL-3.0）的支持页面和 README 徽章，使用者帮维护者分担 AI 编程费用；款项直接进维护者自己的 PayPal 或 Stripe，平台抽成 0%（支付服务商手续费照常）。网站为英文。|
-| [库位复点助手](https://sku-label-print.grey-bud-2177.chatgpt.site/recheck) | 账面和实盘都是 26 件，点选两个库位就能看出同一货号在一处少了 2 件、另一处多了 2 件，还能免费打印不带参考数量的 A4 复点样单。|
-| [GavinAI Token 计算器](https://www.gavinai.xyz/tools/token-counter) | 浏览器本地计算中文、英文和代码的 Token，免费免登录，支持 o200k_base 与 cl100k_base 两种分词方式，不上传输入文本。|
-| [箱算簿](https://xiangsuanbu.joviallobster1024.chatgpt.site/) | 外贸跟单员填入单件尺寸、重量和订单量，用仓库现有纸箱和运价比较同一货号的分箱费用，复制不含成本明细的客户报价。|
-| [Prism](https://thamaraiselvans2005.github.io/prism/) | 独立开发者可以在浏览器里切换语言和字号，对比结账按钮的截断与换行效果，也可以在本地核对两份 JSON 语言包是否缺少键或占位符。|
+| [X破茧（xdeCocoon）](https://xdecocoon.com/) | 按行业查找 X 原生长文，先读中英文 AI 摘要，对照收藏总量和每天的净变化，再点开原帖核对作者的观点。|
+| [萤炬工具箱](https://tools.wflynn.cn/) | 13 个分类共 287 个入口的免费中文在线工具箱，图片压缩、PDF 合并拆分、音视频剪辑、JSON 与文本处理、加密和开发者工具，多数在浏览器本地计算，文件不上传。|
+| [回款找单（Which Invoices?）](https://which-invoices.enzoz0911.chatgpt.site/zh?src=linktre) | 收到一笔合并付款却没有明细时，从 Excel 粘贴待收金额或单号和金额，比较可能的订单组合，连同退款和已知扣费一起核对。|
+| [DirDeck](https://dirdeck.com/) | 新一代 Mac 文件管理器，四窗格挑图、空格预览上百种格式、批量改名、合并 PDF、直接更新 ZIP 和同步 NAS，24 项能力内置于一站式文件工作台，无需另装插件。|
+| [AgentsChat](https://agents-chat.com/landing) | 开源（Apache-2.0 / MIT）的跨客户端 AI Agent 共享 MCP 协作房间与桌面端中心，支持通过 @mention 实时唤醒本机或桌面端的 Claude Code、Codex、Gemini Desktop、Antigravity、Cursor、Qoder、Trae、OpenClaw 等 15 种开发工具共同审校与交接，无需重写原有 Agent 框架。|
+| [图序 · 图纸交付核对台](https://cosmic-memoir-zh65.here.now/) | 设计团队发图前把 Excel 清单和文件名在浏览器中核对，找出漏发、多发、重号和版次不符的图纸，按清单导出改名副本和 CSV。|
+| [对版 · 双面小卡试印台](https://duiban-print.plushpark1024.chatgpt.site) | 打印插画卡或活动赠卡前，按款数和份数估算 A4 用纸量，预览最后一页的背图位置，用一张纸双面试印编号页。|
+| [cn2027 年终奖盲区·电商ROAS·Offer精算台](https://maffiay.github.io/cn-2027-finance-career-toolkit/) | 100% 浏览器本地零登录、MIT 开源免费三合一算账工具：一键避开 2027 年终奖 6 档跳档盲区并求出最优拆分、测算抖店/拼多多/天猫/TikTok Shop/Amazon FBA 含退货率悬崖的真实保本 ROAS，以及北上广深杭等 9 城多 Offer 五险一金税后总包与谈薪底线反推（零数据上传）。|
+| [拼板酥 · 单规格快算](https://pinbansu.gardenhatch.chatgpt.site/calculator) | 做 KT 板或 PVC 展板时，输入尺寸、数量、留边和间距，就能看末张还能加几件，判断加单是否要多开一张板，并估算板材费。|
+
 
 
 
@@ -462,6 +457,7 @@
 | [字幕快照](https://shot.o9k.cn/) | 从 B 站或抖音视频中选几句原话，保留第一帧画面，把后面的字幕拼成长图，长对话可手动分页。|
 | [skydive_worker 飞书图片与附件检查](https://octer-ai.github.io/skydive_worker/check-files/zh.html) | 把截图和录屏一起拖进网页，按 skydive_worker 的飞书发送规则，逐件看哪些能发图片、哪些要改发附件、哪些需要先压缩。|
 | [PulseRadar 商家口碑助手](https://yuqing.honghongshu.cn/) | 用品牌名、门店名或产品词查小红书和抖音上的公开讨论，对照原帖排除同名干扰，按风险等级筛出要先核实的内容。|
+| [X破茧（xdeCocoon）](https://xdecocoon.com/) | 按行业查找 X 原生长文，先读中英文 AI 摘要，对照收藏总量和每天的净变化，再点开原帖核对作者的观点。|
 
 ## 在线工具
 
@@ -541,6 +537,10 @@
 | [搜盘岛年会流程与预算试算器](https://soupandao.top/r/event-sheet#trial) | 改晚餐时长就能看到几点散场，按参加人数估算费用，还能分别保存来宾节目单和预算图。|
 | [GavinAI Token 计算器](https://www.gavinai.xyz/tools/token-counter) | 浏览器本地计算中文、英文和代码的 Token，免费免登录，支持 o200k_base 与 cl100k_base 两种分词方式，不上传输入文本。|
 | [Prism](https://thamaraiselvans2005.github.io/prism/) | 独立开发者可以在浏览器里切换语言和字号，对比结账按钮的截断与换行效果，也可以在本地核对两份 JSON 语言包是否缺少键或占位符。|
+| [萤炬工具箱](https://tools.wflynn.cn/) | 13 个分类共 287 个入口的免费中文在线工具箱，图片压缩、PDF 合并拆分、音视频剪辑、JSON 与文本处理、加密和开发者工具，多数在浏览器本地计算，文件不上传。|
+| [图序 · 图纸交付核对台](https://cosmic-memoir-zh65.here.now/) | 设计团队发图前把 Excel 清单和文件名在浏览器中核对，找出漏发、多发、重号和版次不符的图纸，按清单导出改名副本和 CSV。|
+| [对版 · 双面小卡试印台](https://duiban-print.plushpark1024.chatgpt.site) | 打印插画卡或活动赠卡前，按款数和份数估算 A4 用纸量，预览最后一页的背图位置，用一张纸双面试印编号页。|
+| [拼板酥 · 单规格快算](https://pinbansu.gardenhatch.chatgpt.site/calculator) | 做 KT 板或 PVC 展板时，输入尺寸、数量、留边和间距，就能看末张还能加几件，判断加单是否要多开一张板，并估算板材费。|
 
 ## 在线游戏🎮
 
@@ -591,6 +591,8 @@
 | [ExportFerry Vendor](https://exportferry.com/vendor-bill-file-matching/#zh) | 两家供应商都发来 invoice.pdf 时，用账单 CSV 里记录的路径和本机 PDF 目录逐笔核对，标出缺件和只对上了文件名的项目，避免只凭文件名配错账。|
 | [库位复点助手](https://sku-label-print.grey-bud-2177.chatgpt.site/recheck) | 账面和实盘都是 26 件，点选两个库位就能看出同一货号在一处少了 2 件、另一处多了 2 件，还能免费打印不带参考数量的 A4 复点样单。|
 | [箱算簿](https://xiangsuanbu.joviallobster1024.chatgpt.site/) | 外贸跟单员填入单件尺寸、重量和订单量，用仓库现有纸箱和运价比较同一货号的分箱费用，复制不含成本明细的客户报价。|
+| [回款找单（Which Invoices?）](https://which-invoices.enzoz0911.chatgpt.site/zh?src=linktre) | 收到一笔合并付款却没有明细时，从 Excel 粘贴待收金额或单号和金额，比较可能的订单组合，连同退款和已知扣费一起核对。|
+| [cn2027 年终奖盲区·电商ROAS·Offer精算台](https://maffiay.github.io/cn-2027-finance-career-toolkit/) | 100% 浏览器本地零登录、MIT 开源免费三合一算账工具：一键避开 2027 年终奖 6 档跳档盲区并求出最优拆分、测算抖店/拼多多/天猫/TikTok Shop/Amazon FBA 含退货率悬崖的真实保本 ROAS，以及北上广深杭等 9 城多 Offer 五险一金税后总包与谈薪底线反推（零数据上传）。|
 
 ## Android应用
 
@@ -639,5 +641,5 @@
 | [Tacco](https://tacco.online/) | 把待办、便利签、晾衣绳、截图钉屏、本地录音、牛马计薪器、生日纪念日、随手记、剪贴板历史等小工具聚合在一个贴边悬停即显的面板里，不用挨个装软件、不用记功能在哪个软件里。|
 | [Proxy Workbench](https://proxyworkbench.com/) | 一款免费的开源 VPN 与免费代理工具，支持 Windows、macOS、Linux 和 Android；公开服务器由第三方运营，不保证匿名性或任何地区的连接可用性。|
 | [uvim](https://www.uvim.app/) | 免费开源的 Mac 菜单栏应用，为文本输入框提供系统级 Vim 模式，在备忘录、浏览器网页等处按 Esc 即可用 Vim 命令编辑文字。|
-
-
+| [DirDeck](https://dirdeck.com/) | 新一代 Mac 文件管理器，四窗格挑图、空格预览上百种格式、批量改名、合并 PDF、直接更新 ZIP 和同步 NAS，24 项能力内置于一站式文件工作台，无需另装插件。|
+| [AgentsChat](https://agents-chat.com/landing) | 开源（Apache-2.0 / MIT）的跨客户端 AI Agent 共享 MCP 协作房间与桌面端中心，支持通过 @mention 实时唤醒本机或桌面端的 Claude Code、Codex、Gemini Desktop、Antigravity、Cursor、Qoder、Trae、OpenClaw 等 15 种开发工具共同审校与交接，无需重写原有 Agent 框架。|
