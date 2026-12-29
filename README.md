@@ -305,6 +305,8 @@
 
 ## 独立开发出海--宣传推广
 
+- [RankInPublic](https://rankinpublic.xyz/agents) - DR 55 独立开发出海产品发布平台，免费提交，支持零认证 Agent API (`POST /api/agent/submit`) 与远程 MCP (`https://rankinpublic.xyz/api/mcp`)，可免费解锁永久 dofollow 外链。
+
 | 站点 | 简介 |
 | --- | --- |
 | [Product Hunt](https://www.linktre.cc/siteDetails/288) | 新产品主打阵地，发布后其他导航站回来爬取，首选发布地 |
