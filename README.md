@@ -224,6 +224,9 @@
 | [Piⁿ](https://github.com/zhexusun10/Pi-n) | 基于 Pi 的本地 AI 编程工作台。修 bug 时在对话旁看代码差异，拉开底部终端就能复跑测试。切到 Compile 后，多个 Pi 可以并行开发接口、页面和后台任务。|
 | [NeuLume OCR](https://ocr.neulume.ai/developers/) | 专注视频硬字幕提取（SRT/WebVTT）与单批最高 1,000 张图片批量 OCR（XLSX/JSONL），提供在线 API v1 与本地 stdio MCP 连接器。|
 
+| [净影 VidTidy](https://vidtidy.cn) | 在线 AI 视频工具：清理自有素材的硬字幕、水印与 Logo，文案提取、画质修复、AI 图片/视频鉴伪（痕迹参考）、老照片修复与证件照换底共十三工具，注册送 50 积分、按积分计费，另有 API 与远程 MCP。 |
+| [TokenFind AI算力站](https://tokenfind.cn) | AI API 免费额度与价格对比导航，对比各平台免费额度与 API 价格后直达官网领取，不卖代充。 |
+
 ## ip代理
 
 | 站点 | 简介 |
@@ -541,6 +544,10 @@
 | [图序 · 图纸交付核对台](https://cosmic-memoir-zh65.here.now/) | 设计团队发图前把 Excel 清单和文件名在浏览器中核对，找出漏发、多发、重号和版次不符的图纸，按清单导出改名副本和 CSV。|
 | [对版 · 双面小卡试印台](https://duiban-print.plushpark1024.chatgpt.site) | 打印插画卡或活动赠卡前，按款数和份数估算 A4 用纸量，预览最后一页的背图位置，用一张纸双面试印编号页。|
 | [拼板酥 · 单规格快算](https://pinbansu.gardenhatch.chatgpt.site/calculator) | 做 KT 板或 PVC 展板时，输入尺寸、数量、留边和间距，就能看末张还能加几件，判断加单是否要多开一张板，并估算板材费。|
+
+| [号码通查](https://zangxixitech.cn) | 免费查询手机号是否被标记为骚扰/诈骗并提供官方申诉指引，标记清除按次收费。 |
+| [号通查](https://524900.xyz) | 号码二要素验证与法人号码核验的提交前格式预检工具，只查材料格式、不下记录是否一致的结论。 |
+| [练学宝 SkillXM](https://skillxm.cn) | 小学教学工具：口算、拼音、汉字描红字帖等练习生成与打印，核心工具免费免注册，会员不限次导出。 |
 
 ## 在线游戏🎮
 
