@@ -40,23 +40,25 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [Print3DPricing](https://print3dpricing.com/etsy-3d-print-pricing/) | Etsy 卖家输入打印耗材、工时、包装、运费和目标利润率，就能比较自然订单与站外广告订单各自需要的售价。|
-| [LobbyClip](https://www.lobbyclip.com/) | 把朋友、情侣或宠物照片变成1–15秒双人互动AI短视频，提供480p/720p MP4下载。|
-| [Flashroom](https://apps.apple.com/cn/app/flashroom-%E5%A4%8D%E5%8F%A4%E5%A4%A7%E5%A4%B4%E8%B4%B4-%E8%83%B6%E7%89%87%E7%9B%B8%E6%9C%BA/id6813983439) | 把手机架好，按一次快门回到朋友身边，跟着倒计时拍四张合照，存成一条长照片或 2×2 四宫格。|
-| [齐图](https://qitu-sku.arphyiii.workers.dev/) | 把 Excel 货号列和待交付的主图放在一起，按文件名找出缺图、多图、清单外图片和尺寸不合格的款式，导出 CSV 给摄影或运营补齐。|
-| [清单印社 · 补货工作台](https://paperquote-studio.subtlehinny65.chatgpt.site/restock-zh) | 按销量、现货、预留和在途量计算缺口，在预算内按箱规与起订量分配采购额，再为每家供应商生成不含进价的订货草稿。|
-| [按键时代](https://xianliflc.github.io/java_port_games/) | 老 Java (J2ME) 手机游戏的非官方移植版，浏览器里直接玩，并修复原版缺陷、优化画面和操作、增加新内容。|
-| [ArcadeSlip 单文件检查](https://arcadeslip.mickey.games/one-file?lang=zh) | 只把 HTML 发给朋友，游戏里的小螃蟹怎么不见了？这个工具在本机标出可能漏带的图片、音频、脚本和联网引用，告诉你回哪一行找。|
-| [Sofia](https://www.sofia-post.com/en) | 自媒体人办公辅助工具。商家通过 WhatsApp 发来商品照片，Sofia 起草文案，由用户修改并确认发布计划。操作示例。每个社交网络每月可免费发布四条内容，付费方案按门店计费。|
-| [WinHarbor](https://winharbor.hikariserver.com/) | Linux 用户可以通过 Wine 在兼容的 Windows 编辑器中修改本地文件，还能把一组文件和各自的打开方式存为一个桌面快捷方式。|
-| [BulkMail](https://bulkmail.dev/zh/) | 给开发者用的邮件发送 API，用自己的域名发验证码、账号通知和订单邮件，自动 DKIM 签名，每封信能查投递结果。免费版每天 5 封、每月 150 封，付费版每月 14 美元 5 万封。|
-| [号码通查](https://zangxixitech.cn) | 免费查询手机号是否被标记为骚扰/诈骗并提供官方申诉指引，标记清除按次收费。 |
-| [号通查](https://524900.xyz) | 号码二要素验证与法人号码核验的提交前格式预检工具，只查材料格式、不下记录是否一致的结论。 |
-| [练学宝 SkillXM](https://skillxm.cn) | 小学教学工具：口算、拼音、汉字描红字帖等练习生成与打印，核心工具免费免注册，会员不限次导出。 |
-| [净影 VidTidy](https://vidtidy.cn) | 在线 AI 视频工具：清理自有素材的硬字幕、水印与 Logo，文案提取、画质修复、AI 图片/视频鉴伪（痕迹参考）、老照片修复与证件照换底共十三工具，注册送 50 积分、按积分计费，另有 API 与远程 MCP。 |
-| [TokenFind AI算力站](https://tokenfind.cn) | AI API 免费额度与价格对比导航，对比各平台免费额度与 API 价格后直达官网领取，不卖代充。 |
-| [WarpNav 曲速导航](https://warpnav.com/) | 按用途整理 AI 工具与 GitHub 开源项目的中文导航站，附软件使用指南与技术科普。 |
-
+| [海拔海外退件试修回本计算器](https://hbgsc.com/guides/returns-refurbishment-costs/?utm_source=linktre_tools&utm_medium=referral&utm_campaign=repair_yield#repair-yield) | 给已向海外买家换新、需要处理退回设备的硬件品牌和众筹团队使用。输入退件数、检测人工、修好与未修好各自的配件费和回收额，可以比较按现状处理和整批试修的净回收额。以页面上的 20 台退件为例，如果未修好的每台也耗用 5 美元配件，修好 8 台持平，9 台才多回收。免费，无需登录，试算金额只在浏览器内计算。|
+| [DeskSprite](https://desksprite.com) | 免费的桌面宠物应用，AI 伙伴常驻桌面，会回应点击、跟随光标，在你专注工作时安静打盹；还可以上传照片生成自己的 AI 宠物。|
+| [魔偶AI](https://www.moouai.com/) | 在一张中文 AI 画布上拆分剧本、规划分镜，并参考角色图或商品图生成画面、短视频与配音。|
+| [换家寄 · 快递月结保底试算](https://sen2450yang.github.io/parcel-break-even/) | 比较两家快递的单价、月保底与固定费，算清每月发多少票应该换哪家，能找出先便宜、后变贵、再反转的区间。|
+| [箱算 · 外贸装箱与运费试算](https://xiangsuankit.summershen09.chatgpt.site/) | 外贸跟单员可按自家箱规比较单款商品的装箱成本，也可以在模拟订单里把两箱外高从 314 毫米改成 315 毫米，查看运费多出 8 元的原因。|
+| [请上台 · 轻量版](https://paperpantry-stage.workspace-779197.chatgpt.site) | 粘贴 2–30 个昵称，主持人按空格键逐轮点名，已抽过的人不再入选，还能按人数试算入场券和桌牌要备多少张 A4 纸。|
+| [爆护指数](https://baohu.opentunnel.asia/) | 按钓点和目标鱼查未来 7 天的出钓时段，可比较鲫鱼、鲤鱼早上和中午的天气条件，钓完能记下空军和渔获，免费且无需注册。|
+| [逐票清](https://zhupiaoqing.mccray7.chatgpt.site/) | 把发往国内集货仓的发货表和快递账单按运单号对齐，找出重号、漏单和金额差异，还能按省份首重、续重规则重算运费。|
+| [Buy Button Check](https://waycheck-labs.xiayi-3251.chatgpt.site/buy-button-check?lang=zh) | 把公开商品页的 HTML 拖进浏览器，输入购买按钮文字和正确网址，就能找出同名按钮里仍然指向旧款的链接，文件在本地处理。|
+| [PageFacet](https://pagefacet.dev/tools) | 单次调用返回桌面（1440×900）与移动端（390×844）网页截图、纯净 Markdown、Open Graph 元数据、ComputedDesign 设计令牌与 DNS/TLS 站点检查结果，并提供 5 个免登录免费网页工具和托管 MCP 服务。|
+| [桔子桥接（Juzi MCP Bridge）](https://github.com/shenbushou/juzi_bridge) | 通过本机 VS Code 启动 MCP 服务，让兼容的网页 AI 查找代码引用、修改文件并在项目终端跑测试，开发者可以在编辑器里核对改动和测试输出。 |
+| [栖光工作室](https://51909058-cpu.github.io/ai-state-dock/?lang=zh#waiting) | 将 Codex、Claude Code、Gemini CLI 等本机工具的状态汇集到一间 2.5D 桌面小屋，住客头上的气泡会标出谁在等你确认。 |
+| [OpenKit](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/openkit) | 在 iPhone 或 iPad 上打开 ZIP、常见未加密 RAR 和 7z，按文件名或类型筛出几份 PDF，单独提取并保留原文件夹。 |
+| [数安视频水印](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/spectrummark) | 将同一条样片发给多位客户时，在 iPhone 输入每位收件人的姓名，一批最多导出 10 份不同署名的 MP4。 |
+| [Blinkeep · 好合照](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/blinkeep) | 家人没在同一瞬间笑？录约 3 秒视频，Blinkeep 在本机从不同帧挑出每个人的真实笑容，合成一张合照，也可以手动调整。 |
+| [单单有据 · 快递账单差额核对工具](https://dandan-trial.timelybracelet64.chatgpt.site/offline) | 按省份和首续重协议价逐票复算，找出在账单合计里相互抵消的运费差额。 |
+| [GitSteam](https://gitsteam.51winwin.com/) | 先看运行演示，再读上手指南和原仓库，用五种语言发现 GitHub 上的创意项目。 |
+| [RankInPublic](https://rankinpublic.xyz/agents) | DR 55, free launch directory + keyless Agent API & MCP。 |
+| [Kasaro](https://kasaro.com/zh-hans/) | Kasaro 提供住宅代理，适合收集公开网页资料和监测价格。统一价每 GB 0.30 美元，用多少付多少，没有月费，已购买的额度不会过期，覆盖 150 多个国家，支持 HTTP / HTTPS / SOCKS5。IP 来自自愿分享连接的设备用户。 |
 
 ## Skills
 
@@ -170,6 +172,7 @@
 | [MikroTik MCP](https://mikrotik-mcp.usestrict.dev) | 用 AI 客户端查 WireGuard 和 OpenVPN，通过 Memory 找回上次保存的网关关系，用预先开启的 Flight Recorder 回看故障前后的接口状态。|
 | [AIGC Ultra Prompt](https://prompt.aigcultra.com/) | 通过真实生成样片比较不同模型的镜头运动，支持提示词复制和格式转换，无需注册。|
 | [LobbyClip](https://www.lobbyclip.com/) | 把朋友、情侣或宠物照片变成1–15秒双人互动AI短视频，提供480p/720p MP4下载。|
+| [PageFacet](https://pagefacet.dev/tools) | 单次调用返回桌面（1440×900）与移动端（390×844）网页截图、纯净 Markdown、Open Graph 元数据、ComputedDesign 设计令牌与 DNS/TLS 站点检查结果，并提供 5 个免登录免费网页工具和托管 MCP 服务。|
 
 ## 国内热门AI产品
 
@@ -228,12 +231,14 @@
 | [白日梦想家 Story](https://hidaydream.com/?from=linktre) | 写下人物关系和故事开头，自己决定主角的行动，让 AI 接着写其他人的反应，随时存档，换设备也能继续。|
 | [Piⁿ](https://github.com/zhexusun10/Pi-n) | 基于 Pi 的本地 AI 编程工作台。修 bug 时在对话旁看代码差异，拉开底部终端就能复跑测试。切到 Compile 后，多个 Pi 可以并行开发接口、页面和后台任务。|
 | [NeuLume OCR](https://ocr.neulume.ai/developers/) | 专注视频硬字幕提取（SRT/WebVTT）与单批最高 1,000 张图片批量 OCR（XLSX/JSONL），提供在线 API v1 与本地 stdio MCP 连接器。|
+| [魔偶AI](https://www.moouai.com/) | 在一张中文 AI 画布上拆分剧本、规划分镜，并参考角色图或商品图生成画面、短视频与配音。|
 
 ## ip代理
 
 | 站点 | 简介 |
 | --- | --- |
 | [ProxyVendors](https://proxyvendors.com/) | ProxyVendors 是一个面向开发者、数据采集与跨境多账号团队的代理 IP 比较与选购导航站（非代理厂商）。站内整理了 67 家代理服务商的动态住宅、静态住宅/ISP、数据中心与移动代理公开信息，支持按任务场景与用量对比费用，并配套免费在线出口 IP 检测工具（公网 IP / ASN / DNS / WebRTC / 信誉，https://proxyvendors.com/ip-check ）以及 15 份有原始来源的代理行业执法与通报档案。对比信息基于服务商公开文档整理，并非实测；站内部分跳转链接含联盟披露.|
+| [Kasaro](https://kasaro.com/zh-hans/) | Kasaro 提供住宅代理，适合收集公开网页资料和监测价格。统一价每 GB 0.30 美元，用多少付多少，没有月费，已购买的额度不会过期，覆盖 150 多个国家，支持 HTTP / HTTPS / SOCKS5。IP 来自自愿分享连接的设备用户。 |
 
 ## 独立开发出海--支付工具
 
@@ -327,6 +332,8 @@
 | [Yesaas](https://yesaas.com/) | 刚发布网站的开发者，输入域名就能免费创建一个带官网直链的资料页，把这个页面分享给读者，邀请他们在实际试用后留下评论。|
 | [SeedTopic](https://seedtopic.com/home) | 面向独立开发者、出海 SaaS/AI 产品与跨境电商的自助 Reddit 营销与版规预检平台，发帖前自动检查目标 Subreddit 版规、Flair 与报价，提供独立登出态公网可见性核验与 48 小时删帖自动退分，按次积分无订阅。|
 | [Tool Index](https://toolindex.net/submit) | AI 工具、SaaS 和开发者软件目录，可以提交自己的产品。免费收录需要在你的网站放一个回链，大约排队八周；付费收录从 19.99 美元起，一次性付费，不需要回链。|
+| [GitSteam](https://gitsteam.51winwin.com/) | 先看运行演示，再读上手指南和原仓库，用五种语言发现 GitHub 上的创意项目。 |
+| [RankInPublic](https://rankinpublic.xyz/agents) | DR 55, free launch directory + keyless Agent API & MCP。 |
 
 ## 独立开发出海--数据库
 
@@ -438,6 +445,7 @@
 | [卡网大全](https://github.com/charleslee8266/cardnav-web) | 免费浏览的 AI 账号与官方订阅比价导航，聚合 1,000+ 商家、5 万+ 商品报价、46 个地区官方订阅月费参考、550+ 模型能力排行，以及避坑指南和 IP 纯净度检测等实用工具；仅做信息聚合，不参与交易。|
 | [buymeatokens](https://buymeatokens.com) | 开源（AGPL-3.0）的支持页面和 README 徽章，使用者帮维护者分担 AI 编程费用；款项直接进维护者自己的 PayPal 或 Stripe，平台抽成 0%（支付服务商手续费照常）。网站为英文。|
 | [WinHarbor](https://winharbor.hikariserver.com/) | Linux 用户可以通过 Wine 在兼容的 Windows 编辑器中修改本地文件，还能把一组文件和各自的打开方式存为一个桌面快捷方式。|
+| [桔子桥接（Juzi MCP Bridge）](https://github.com/shenbushou/juzi_bridge) | 通过本机 VS Code 启动 MCP 服务，让兼容的网页 AI 查找代码引用、修改文件并在项目终端跑测试，开发者可以在编辑器里核对改动和测试输出。 |
 
 ## 媒体运营
 
@@ -555,6 +563,10 @@
 | [练学宝 SkillXM](https://skillxm.cn) | 小学教学工具：口算、拼音、汉字描红字帖等练习生成与打印，核心工具免费免注册，会员不限次导出。 |
 | [净影 VidTidy](https://vidtidy.cn) | 在线 AI 视频工具：清理自有素材的硬字幕、水印与 Logo，文案提取、画质修复、AI 图片/视频鉴伪（痕迹参考）、老照片修复与证件照换底共十三工具，注册送 50 积分、按积分计费，另有 API 与远程 MCP。 |
 | [TokenFind AI算力站](https://tokenfind.cn) | AI API 免费额度与价格对比导航，对比各平台免费额度与 API 价格后直达官网领取，不卖代充。 |
+| [换家寄 · 快递月结保底试算](https://sen2450yang.github.io/parcel-break-even/) | 比较两家快递的单价、月保底与固定费，算清每月发多少票应该换哪家，能找出先便宜、后变贵、再反转的区间。|
+| [请上台 · 轻量版](https://paperpantry-stage.workspace-779197.chatgpt.site) | 粘贴 2–30 个昵称，主持人按空格键逐轮点名，已抽过的人不再入选，还能按人数试算入场券和桌牌要备多少张 A4 纸。|
+| [爆护指数](https://baohu.opentunnel.asia/) | 按钓点和目标鱼查未来 7 天的出钓时段，可比较鲫鱼、鲤鱼早上和中午的天气条件，钓完能记下空军和渔获，免费且无需注册。|
+| [Buy Button Check](https://waycheck-labs.xiayi-3251.chatgpt.site/buy-button-check?lang=zh) | 把公开商品页的 HTML 拖进浏览器，输入购买按钮文字和正确网址，就能找出同名按钮里仍然指向旧款的链接，文件在本地处理。|
 
 ## 在线游戏🎮
 
@@ -611,6 +623,10 @@
 | [Print3DPricing](https://print3dpricing.com/etsy-3d-print-pricing/) | Etsy 卖家输入打印耗材、工时、包装、运费和目标利润率，就能比较自然订单与站外广告订单各自需要的售价。|
 | [齐图](https://qitu-sku.arphyiii.workers.dev/) | 把 Excel 货号列和待交付的主图放在一起，按文件名找出缺图、多图、清单外图片和尺寸不合格的款式，导出 CSV 给摄影或运营补齐。|
 | [清单印社 · 补货工作台](https://paperquote-studio.subtlehinny65.chatgpt.site/restock-zh) | 按销量、现货、预留和在途量计算缺口，在预算内按箱规与起订量分配采购额，再为每家供应商生成不含进价的订货草稿。|
+| [海拔海外退件试修回本计算器](https://hbgsc.com/guides/returns-refurbishment-costs/?utm_source=linktre_tools&utm_medium=referral&utm_campaign=repair_yield#repair-yield) | 给已向海外买家换新、需要处理退回设备的硬件品牌和众筹团队使用。输入退件数、检测人工、修好与未修好各自的配件费和回收额，可以比较按现状处理和整批试修的净回收额。以页面上的 20 台退件为例，如果未修好的每台也耗用 5 美元配件，修好 8 台持平，9 台才多回收。免费，无需登录，试算金额只在浏览器内计算。|
+| [箱算 · 外贸装箱与运费试算](https://xiangsuankit.summershen09.chatgpt.site/) | 外贸跟单员可按自家箱规比较单款商品的装箱成本，也可以在模拟订单里把两箱外高从 314 毫米改成 315 毫米，查看运费多出 8 元的原因。|
+| [逐票清](https://zhupiaoqing.mccray7.chatgpt.site/) | 把发往国内集货仓的发货表和快递账单按运单号对齐，找出重号、漏单和金额差异，还能按省份首重、续重规则重算运费。|
+| [单单有据 · 快递账单差额核对工具](https://dandan-trial.timelybracelet64.chatgpt.site/offline) | 按省份和首续重协议价逐票复算，找出在账单合计里相互抵消的运费差额。 |
 
 ## Android应用
 
@@ -631,6 +647,9 @@
 | [猛男相册](https://apps.apple.com/cn/app/%E7%8C%9B%E7%94%B7%E7%9B%B8%E5%86%8C/id6821314693) | 旅行拍了十几张同一片日落，留哪张？猛男相册 MachoRoll 帮你在本机选片、自动裁切，保存后可选择清理备选。一次最多 100 张，支持 iPhone、iPad、Mac 和 Android。|
 | [Proxy Workbench](https://proxyworkbench.com/) | 一款免费的开源 VPN 与免费代理工具，支持 Windows、macOS、Linux 和 Android；公开服务器由第三方运营，不保证匿名性或任何地区的连接可用性。|
 | [Flashroom](https://apps.apple.com/cn/app/flashroom-%E5%A4%8D%E5%8F%A4%E5%A4%A7%E5%A4%B4%E8%B4%B4-%E8%83%B6%E7%89%87%E7%9B%B8%E6%9C%BA/id6813983439) | 把手机架好，按一次快门回到朋友身边，跟着倒计时拍四张合照，存成一条长照片或 2×2 四宫格。|
+| [OpenKit](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/openkit) | 在 iPhone 或 iPad 上打开 ZIP、常见未加密 RAR 和 7z，按文件名或类型筛出几份 PDF，单独提取并保留原文件夹。 |
+| [数安视频水印](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/spectrummark) | 将同一条样片发给多位客户时，在 iPhone 输入每位收件人的姓名，一批最多导出 10 份不同署名的 MP4。 |
+| [Blinkeep · 好合照](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/blinkeep) | 家人没在同一瞬间笑？录约 3 秒视频，Blinkeep 在本机从不同帧挑出每个人的真实笑容，合成一张合照，也可以手动调整。 |
 
 ## Windows桌面应用
 
@@ -648,6 +667,8 @@
 | [LeanFPS](https://leanfps.com/) | 在 Windows 上记录游戏每一帧的耗时。改画质前后各跑一遍同一段路，对照平均帧率、1% Low 和慢帧集中出现的位置。|
 | [Proxy Workbench](https://proxyworkbench.com/) | 一款免费的开源 VPN 与免费代理工具，支持 Windows、macOS、Linux 和 Android；公开服务器由第三方运营，不保证匿名性或任何地区的连接可用性。|
 | [Route Canvas](https://github.com/wlgljh/route-canvas) | 把 SQLite 副本里的列连到 GET 请求参数和返回字段，改一个仓库代号就能对照两地库存、查看对应 SQL，还能导出可单独运行的 Python 查询脚本。|
+| [DeskSprite](https://desksprite.com) | 免费的桌面宠物应用，AI 伙伴常驻桌面，会回应点击、跟随光标，在你专注工作时安静打盹；还可以上传照片生成自己的 AI 宠物。|
+| [栖光工作室](https://51909058-cpu.github.io/ai-state-dock/?lang=zh#waiting) | 将 Codex、Claude Code、Gemini CLI 等本机工具的状态汇集到一间 2.5D 桌面小屋，住客头上的气泡会标出谁在等你确认。 |
 
 ## Mac桌面应用
 
@@ -662,3 +683,4 @@
 | [uvim](https://www.uvim.app/) | 免费开源的 Mac 菜单栏应用，为文本输入框提供系统级 Vim 模式，在备忘录、浏览器网页等处按 Esc 即可用 Vim 命令编辑文字。|
 | [DirDeck](https://dirdeck.com/) | 新一代 Mac 文件管理器，四窗格挑图、空格预览上百种格式、批量改名、合并 PDF、直接更新 ZIP 和同步 NAS，24 项能力内置于一站式文件工作台，无需另装插件。|
 | [AgentsChat](https://agents-chat.com/landing) | 开源（Apache-2.0 / MIT）的跨客户端 AI Agent 共享 MCP 协作房间与桌面端中心，支持通过 @mention 实时唤醒本机或桌面端的 Claude Code、Codex、Gemini Desktop、Antigravity、Cursor、Qoder、Trae、OpenClaw 等 15 种开发工具共同审校与交接，无需重写原有 Agent 框架。|
+| [DeskSprite](https://desksprite.com) | 免费的桌面宠物应用，AI 伙伴常驻桌面，会回应点击、跟随光标，在你专注工作时安静打盹；还可以上传照片生成自己的 AI 宠物。|
