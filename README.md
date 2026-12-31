@@ -53,12 +53,6 @@
 | [采购比价试算台](https://caigou-bijia.sunxiaochuan777.chatgpt.site/) | 输入原单可减金额、新货款和运费，算出拆单能省多少钱，也能按餐数比较两家整箱采购成本，或用六种耗材试算三家供货的七种组合。 |
 | [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) | 免费欧盟包装 EPR 成本计算器：按国家算注册+授权代表+申报全包价（德国 €149/年、法国 €190/年、西班牙 €199/年），免注册，适合往欧盟发货的跨境卖家做合规预算。 |
 | [电商订单自查台](https://gist.github.com/Cedar15243/58b600680f357c84262612df0118ba97) | 同一笔订单来了两条通知，先查采购端有几张单。下载 ZIP，解压后用浏览器打开 order-audit.html，切换「通知重发」和「重复采购」两个虚构样例，就能看到同一事件重发和出现第二个采购号的区别。也可粘贴脱敏记录，核对规格、件数和运单回传。 |
-| [OpenKit](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/openkit) | 在 iPhone 或 iPad 上打开 ZIP、常见未加密 RAR 和 7z，按文件名或类型筛出几份 PDF，单独提取并保留原文件夹。 |
-| [数安视频水印](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/spectrummark) | 将同一条样片发给多位客户时，在 iPhone 输入每位收件人的姓名，一批最多导出 10 份不同署名的 MP4。 |
-| [Blinkeep · 好合照](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/blinkeep) | 家人没在同一瞬间笑？录约 3 秒视频，Blinkeep 在本机从不同帧挑出每个人的真实笑容，合成一张合照，也可以手动调整。 |
-| [单单有据 · 快递账单差额核对工具](https://dandan-trial.timelybracelet64.chatgpt.site/offline) | 按省份和首续重协议价逐票复算，找出在账单合计里相互抵消的运费差额。 |
-| [GitSteam](https://gitsteam.51winwin.com/) | 先看运行演示，再读上手指南和原仓库，用五种语言发现 GitHub 上的创意项目。 |
-| [RankInPublic](https://rankinpublic.xyz/agents) | DR 55, free launch directory + keyless Agent API & MCP。 |
 | [Kasaro](https://kasaro.com/zh-hans/) | Kasaro 提供住宅代理，适合收集公开网页资料和监测价格。统一价每 GB 0.30 美元，用多少付多少，没有月费，已购买的额度不会过期，覆盖 150 多个国家，支持 HTTP / HTTPS / SOCKS5。IP 来自自愿分享连接的设备用户。 |
 
 ## Skills
