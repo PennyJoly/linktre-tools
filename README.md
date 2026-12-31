@@ -40,18 +40,19 @@
 
 | 站点 | 简介 |
 | --- | --- |
-| [海拔海外退件试修回本计算器](https://hbgsc.com/guides/returns-refurbishment-costs/?utm_source=linktre_tools&utm_medium=referral&utm_campaign=repair_yield#repair-yield) | 给已向海外买家换新、需要处理退回设备的硬件品牌和众筹团队使用。输入退件数、检测人工、修好与未修好各自的配件费和回收额，可以比较按现状处理和整批试修的净回收额。以页面上的 20 台退件为例，如果未修好的每台也耗用 5 美元配件，修好 8 台持平，9 台才多回收。免费，无需登录，试算金额只在浏览器内计算。|
-| [DeskSprite](https://desksprite.com) | 免费的桌面宠物应用，AI 伙伴常驻桌面，会回应点击、跟随光标，在你专注工作时安静打盹；还可以上传照片生成自己的 AI 宠物。|
-| [魔偶AI](https://www.moouai.com/) | 在一张中文 AI 画布上拆分剧本、规划分镜，并参考角色图或商品图生成画面、短视频与配音。|
-| [换家寄 · 快递月结保底试算](https://sen2450yang.github.io/parcel-break-even/) | 比较两家快递的单价、月保底与固定费，算清每月发多少票应该换哪家，能找出先便宜、后变贵、再反转的区间。|
-| [箱算 · 外贸装箱与运费试算](https://xiangsuankit.summershen09.chatgpt.site/) | 外贸跟单员可按自家箱规比较单款商品的装箱成本，也可以在模拟订单里把两箱外高从 314 毫米改成 315 毫米，查看运费多出 8 元的原因。|
-| [请上台 · 轻量版](https://paperpantry-stage.workspace-779197.chatgpt.site) | 粘贴 2–30 个昵称，主持人按空格键逐轮点名，已抽过的人不再入选，还能按人数试算入场券和桌牌要备多少张 A4 纸。|
-| [爆护指数](https://baohu.opentunnel.asia/) | 按钓点和目标鱼查未来 7 天的出钓时段，可比较鲫鱼、鲤鱼早上和中午的天气条件，钓完能记下空军和渔获，免费且无需注册。|
-| [逐票清](https://zhupiaoqing.mccray7.chatgpt.site/) | 把发往国内集货仓的发货表和快递账单按运单号对齐，找出重号、漏单和金额差异，还能按省份首重、续重规则重算运费。|
-| [Buy Button Check](https://waycheck-labs.xiayi-3251.chatgpt.site/buy-button-check?lang=zh) | 把公开商品页的 HTML 拖进浏览器，输入购买按钮文字和正确网址，就能找出同名按钮里仍然指向旧款的链接，文件在本地处理。|
-| [PageFacet](https://pagefacet.dev/tools) | 单次调用返回桌面（1440×900）与移动端（390×844）网页截图、纯净 Markdown、Open Graph 元数据、ComputedDesign 设计令牌与 DNS/TLS 站点检查结果，并提供 5 个免登录免费网页工具和托管 MCP 服务。|
-| [桔子桥接（Juzi MCP Bridge）](https://github.com/shenbushou/juzi_bridge) | 通过本机 VS Code 启动 MCP 服务，让兼容的网页 AI 查找代码引用、修改文件并在项目终端跑测试，开发者可以在编辑器里核对改动和测试输出。 |
-| [栖光工作室](https://51909058-cpu.github.io/ai-state-dock/?lang=zh#waiting) | 将 Codex、Claude Code、Gemini CLI 等本机工具的状态汇集到一间 2.5D 桌面小屋，住客头上的气泡会标出谁在等你确认。 |
+| [Sidefill](https://sidefill.vercel.app/?utm_source=linktre_tools_pennyjoly&utm_medium=distro&utm_campaign=distro_261228) | 在 iPhone Duo 外屏用 Safari 看手机网页时，侧边 84 pt 控制栏会让页面在 382 pt 处截断；Sidefill 将网页延伸至整块 466 pt 外屏宽度，并把靠近控制栏的链接、菜单和固定按钮移回可点击位置。|
+| [Vault Rewind](https://vault-rewind.comet-mink-8698.chatgpt.site/syncthing-conflict-files?utm_source=linktre&utm_medium=editorial&utm_campaign=conflict_check) | 在浏览器本地将 Obsidian 冲突副本和原件配对，筛出内容不同、原件缺失及设置文件冲突的项目。|
+| [发前查](https://faqiancha.acutecargo256.chatgpt.site/) | 用虚构的 Word、Excel、PPT 样稿免费练习查找旧客户名和隐藏内容，可打印外发清单，另有付费离线版批量检查自己的文件。|
+| [帧尺](https://framecheck-pcm.acutecargo256.chatgpt.site/) | 免费试算 PCM 分包字节数、时长和尾包，付费开发版可按 20 毫秒分帧离线检查 16 kHz 单声道有符号 16 位小端 PCM，附 Kotlin 源码。|
+| [Driver Driver](https://github.com/chosen-man/driver-driver/blob/main/docs/start/zh-Hans.md) | 跟踪开发者在 GitHub 上发布的 GPU 驱动，按开发者分文件夹保存，还能记下每款游戏用哪个版本运行得好。|
+| [TabRetake](https://github.com/gnawbit/tabretake#agent-skill) | 让 Claude Code、Codex 等编程助手重放保存的网页操作，检查关键步骤，再在本地生成 README 动图和 9:16 演示视频。|
+| [XPilot](https://xpilot.one/) | 面向 X（Twitter）内容研究与选题的网页工具站，提供 7 个实时热榜（飙升榜、低粉爆款、热门长文、涨粉博主等）、跨榜创作台，以及 24 套爆款开头钩子工作台、高级搜索生成器、280 加权字数检查和 43 款 X 工具目录，另配 Chrome 侧栏插件。|
+| [数字标签连续编号](https://excel-serial-rows.lihaopeng94.chatgpt.site/) | 小店印货架号，填起始号和张数，可排两批并保留号码开头的 0，下载只有一列号码的 Excel 或 A4 标签 PDF。|
+| [供应商交期确认](https://invoice-row-check.reassuringpineapple64.chatgpt.site/po-date-check-zh) | 对照同一批货的两次回复，计算预计发货或到货日期的变化，遇到不同口径时生成中英文邮件，帮跟单员向供应商问清楚。|
+| [12happy](https://www.12hpy.com/zh/free-uptime-monitoring?utm_source=linktre-tools&utm_medium=list&utm_campaign=world-china) | 面向出海独立站和 SaaS 的网站监控，网站打不开时通过邮件、Slack、Discord 或 Telegram 通知你。免费版最多可添加 50 个监控项，每 5 分钟从境外检测一次，允许商用。|
+| [采购比价试算台](https://caigou-bijia.sunxiaochuan777.chatgpt.site/) | 输入原单可减金额、新货款和运费，算出拆单能省多少钱，也能按餐数比较两家整箱采购成本，或用六种耗材试算三家供货的七种组合。 |
+| [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) | 免费欧盟包装 EPR 成本计算器：按国家算注册+授权代表+申报全包价（德国 €149/年、法国 €190/年、西班牙 €199/年），免注册，适合往欧盟发货的跨境卖家做合规预算。 |
+| [电商订单自查台](https://gist.github.com/Cedar15243/58b600680f357c84262612df0118ba97) | 同一笔订单来了两条通知，先查采购端有几张单。下载 ZIP，解压后用浏览器打开 order-audit.html，切换「通知重发」和「重复采购」两个虚构样例，就能看到同一事件重发和出现第二个采购号的区别。也可粘贴脱敏记录，核对规格、件数和运单回传。 |
 | [OpenKit](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/openkit) | 在 iPhone 或 iPad 上打开 ZIP、常见未加密 RAR 和 7z，按文件名或类型筛出几份 PDF，单独提取并保留原文件夹。 |
 | [数安视频水印](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/spectrummark) | 将同一条样片发给多位客户时，在 iPhone 输入每位收件人的姓名，一批最多导出 10 份不同署名的 MP4。 |
 | [Blinkeep · 好合照](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/blinkeep) | 家人没在同一瞬间笑？录约 3 秒视频，Blinkeep 在本机从不同帧挑出每个人的真实笑容，合成一张合照，也可以手动调整。 |
@@ -72,6 +73,7 @@
  | [同款 YesThis](https://tongkuan.app/agents/) | 给 AI 助手一组英文单词，生成可直接分享的找词游戏。也可以把一段知识点做成带解析的三题小测。|
  | [人生窗口期](https://github.com/pkuhanchao-lgtm/LifeWindows) | 一个想转行、家里还有孩子的人，今年先做哪几件事？试试这个 Skill 目录就能看见结果。|
  | [软件席位阶梯报价核对](https://www.workbuddy.cn/share/asset?shareCode=WJpXAasHGLWXXJv17qXbna&sig=LJpJPowvf06OUC1F) | 粘贴脱敏的软件席位报价，核对阶梯价、买赠、扩容和续费，在确认的采购范围内比较哪种买法总价更低。|
+ | [TabRetake](https://github.com/gnawbit/tabretake#agent-skill) | 让 Claude Code、Codex 等编程助手重放保存的网页操作，检查关键步骤，再在本地生成 README 动图和 9:16 演示视频。|
 
 ## AI工具导航
 
@@ -256,6 +258,7 @@
 | 站点 | 简介 |
 | --- | --- |
 | [IsIPOK](https://isipok.com/?utm_source=github&utm_medium=linktre_tools) | 多源交叉排查 IP 归属与信誉的工具，把多家数据库、BGP 上游机房占比、跨区广播声明、PTR 反向解析与 15 源公开黑名单摊在一页，支持一次对比 20 个 IP 及一键隐藏 IP。|
+| [12happy](https://www.12hpy.com/zh/free-uptime-monitoring?utm_source=linktre-tools&utm_medium=list&utm_campaign=world-china) | 面向出海独立站和 SaaS 的网站监控，网站打不开时通过邮件、Slack、Discord 或 Telegram 通知你。免费版最多可添加 50 个监控项，每 5 分钟从境外检测一次，允许商用。|
 
 ## 独立开发出海--部署与托管
 
@@ -474,6 +477,7 @@
 | [PulseRadar 商家口碑助手](https://yuqing.honghongshu.cn/) | 用品牌名、门店名或产品词查小红书和抖音上的公开讨论，对照原帖排除同名干扰，按风险等级筛出要先核实的内容。|
 | [X破茧（xdeCocoon）](https://xdecocoon.com/) | 按行业查找 X 原生长文，先读中英文 AI 摘要，对照收藏总量和每天的净变化，再点开原帖核对作者的观点。|
 | [Sofia](https://www.sofia-post.com/en) | 自媒体人办公辅助工具。商家通过 WhatsApp 发来商品照片，Sofia 起草文案，由用户修改并确认发布计划。操作示例。每个社交网络每月可免费发布四条内容，付费方案按门店计费。|
+| [XPilot](https://xpilot.one/) | 面向 X（Twitter）内容研究与选题的网页工具站，提供 7 个实时热榜（飙升榜、低粉爆款、热门长文、涨粉博主等）、跨榜创作台，以及 24 套爆款开头钩子工作台、高级搜索生成器、280 加权字数检查和 43 款 X 工具目录，另配 Chrome 侧栏插件。|
 
 ## 在线工具
 
@@ -567,6 +571,11 @@
 | [请上台 · 轻量版](https://paperpantry-stage.workspace-779197.chatgpt.site) | 粘贴 2–30 个昵称，主持人按空格键逐轮点名，已抽过的人不再入选，还能按人数试算入场券和桌牌要备多少张 A4 纸。|
 | [爆护指数](https://baohu.opentunnel.asia/) | 按钓点和目标鱼查未来 7 天的出钓时段，可比较鲫鱼、鲤鱼早上和中午的天气条件，钓完能记下空军和渔获，免费且无需注册。|
 | [Buy Button Check](https://waycheck-labs.xiayi-3251.chatgpt.site/buy-button-check?lang=zh) | 把公开商品页的 HTML 拖进浏览器，输入购买按钮文字和正确网址，就能找出同名按钮里仍然指向旧款的链接，文件在本地处理。|
+| [Vault Rewind](https://vault-rewind.comet-mink-8698.chatgpt.site/syncthing-conflict-files?utm_source=linktre&utm_medium=editorial&utm_campaign=conflict_check) | 在浏览器本地将 Obsidian 冲突副本和原件配对，筛出内容不同、原件缺失及设置文件冲突的项目。|
+| [发前查](https://faqiancha.acutecargo256.chatgpt.site/) | 用虚构的 Word、Excel、PPT 样稿免费练习查找旧客户名和隐藏内容，可打印外发清单，另有付费离线版批量检查自己的文件。|
+| [帧尺](https://framecheck-pcm.acutecargo256.chatgpt.site/) | 免费试算 PCM 分包字节数、时长和尾包，付费开发版可按 20 毫秒分帧离线检查 16 kHz 单声道有符号 16 位小端 PCM，附 Kotlin 源码。|
+| [数字标签连续编号](https://excel-serial-rows.lihaopeng94.chatgpt.site/) | 小店印货架号，填起始号和张数，可排两批并保留号码开头的 0，下载只有一列号码的 Excel 或 A4 标签 PDF。|
+| [采购比价试算台](https://caigou-bijia.sunxiaochuan777.chatgpt.site/) | 输入原单可减金额、新货款和运费，算出拆单能省多少钱，也能按餐数比较两家整箱采购成本，或用六种耗材试算三家供货的七种组合。 |
 
 ## 在线游戏🎮
 
@@ -627,6 +636,9 @@
 | [箱算 · 外贸装箱与运费试算](https://xiangsuankit.summershen09.chatgpt.site/) | 外贸跟单员可按自家箱规比较单款商品的装箱成本，也可以在模拟订单里把两箱外高从 314 毫米改成 315 毫米，查看运费多出 8 元的原因。|
 | [逐票清](https://zhupiaoqing.mccray7.chatgpt.site/) | 把发往国内集货仓的发货表和快递账单按运单号对齐，找出重号、漏单和金额差异，还能按省份首重、续重规则重算运费。|
 | [单单有据 · 快递账单差额核对工具](https://dandan-trial.timelybracelet64.chatgpt.site/offline) | 按省份和首续重协议价逐票复算，找出在账单合计里相互抵消的运费差额。 |
+| [供应商交期确认](https://invoice-row-check.reassuringpineapple64.chatgpt.site/po-date-check-zh) | 对照同一批货的两次回复，计算预计发货或到货日期的变化，遇到不同口径时生成中英文邮件，帮跟单员向供应商问清楚。|
+| [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) | 免费欧盟包装 EPR 成本计算器：按国家算注册+授权代表+申报全包价（德国 €149/年、法国 €190/年、西班牙 €199/年），免注册，适合往欧盟发货的跨境卖家做合规预算。 |
+| [电商订单自查台](https://gist.github.com/Cedar15243/58b600680f357c84262612df0118ba97) | 同一笔订单来了两条通知，先查采购端有几张单。下载 ZIP，解压后用浏览器打开 order-audit.html，切换「通知重发」和「重复采购」两个虚构样例，就能看到同一事件重发和出现第二个采购号的区别。也可粘贴脱敏记录，核对规格、件数和运单回传。 |
 
 ## Android应用
 
@@ -636,7 +648,7 @@
 | [4TEEN Wallet](https://4teen.me/app) | 面向 iPhone、iPad 和 Android 的 TRON 自托管钱包。用户可以创建或导入用于签名的钱包、管理 TRX 和支持的 TRC-20 资产，也可以添加只读地址查看余额和交易记录。应用支持扫码填写收款地址，并在签名前展示转账确认信息。|
 | [猛男相册](https://play.google.com/store/apps/details?id=ltd.escapinggravity.stillframe&referrer=utm_source%3Dlinktre%26utm_medium%3Dreferral%26utm_campaign%3Dmr1219) | 旅行拍了十几张同一片日落，留哪张？猛男相册 MachoRoll 帮你在本机选片、自动裁切，保存后可选择清理备选。一次最多 100 张，支持 iPhone、iPad、Mac 和 Android。|
 | [Proxy Workbench](https://proxyworkbench.com/) | 一款免费的开源 VPN 与免费代理工具，支持 Windows、macOS、Linux 和 Android；公开服务器由第三方运营，不保证匿名性或任何地区的连接可用性。|
-
+| [Driver Driver](https://github.com/chosen-man/driver-driver/blob/main/docs/start/zh-Hans.md) | 跟踪开发者在 GitHub 上发布的 GPU 驱动，按开发者分文件夹保存，还能记下每款游戏用哪个版本运行得好。|
 
 ## Ios应用
 
@@ -650,6 +662,7 @@
 | [OpenKit](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/openkit) | 在 iPhone 或 iPad 上打开 ZIP、常见未加密 RAR 和 7z，按文件名或类型筛出几份 PDF，单独提取并保留原文件夹。 |
 | [数安视频水印](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/spectrummark) | 将同一条样片发给多位客户时，在 iPhone 输入每位收件人的姓名，一批最多导出 10 份不同署名的 MP4。 |
 | [Blinkeep · 好合照](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/blinkeep) | 家人没在同一瞬间笑？录约 3 秒视频，Blinkeep 在本机从不同帧挑出每个人的真实笑容，合成一张合照，也可以手动调整。 |
+| [Sidefill](https://sidefill.vercel.app/?utm_source=linktre_tools_pennyjoly&utm_medium=distro&utm_campaign=distro_261228) | 在 iPhone Duo 外屏用 Safari 看手机网页时，侧边 84 pt 控制栏会让页面在 382 pt 处截断；Sidefill 将网页延伸至整块 466 pt 外屏宽度，并把靠近控制栏的链接、菜单和固定按钮移回可点击位置。|
 
 ## Windows桌面应用
 
