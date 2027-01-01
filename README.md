@@ -577,7 +577,7 @@
 | --- | --- |
 | [Ant Games](https://antgames.ai/) | 总部位于新加坡的免费浏览器游戏站点，无需下载即可在网页中直接游玩.|
 | [Bopbop](https://www.bopbop.toys/) | 14 款免费互动玩具，能戳肥皂泡、洗赛车、敲蛋壳。用手指或鼠标就能玩，支持关闭声音，无需登录。|
-| [按键时代](https://xianliflc.github.io/java_port_games/) | 老 Java (J2ME) 手机游戏的非官方移植版，浏览器里直接玩，并修复原版缺陷、优化画面和操作、增加新内容。|
+| [按键时代](https://xianliflc.github.io/java_port_games/) | 老 Java (J2ME) 手机游戏的非官方多平台移植版（Windows、macOS、Linux、Android、网页），可下载也可在线玩，并修复原版缺陷、优化画面和操作、增加新内容。|
 
 ## 跨境电商
 
